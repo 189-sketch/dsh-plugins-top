@@ -27,7 +27,7 @@
         "free-model",
         "llm-provider"
       ],
-      "updatedAt": "2026-11-28T15:01:13.000Z"
+      "updatedAt": "2026-11-29T05:17:59.000Z"
     },
     {
       "id": "tw93/Mole",
@@ -131,7 +131,7 @@
         "market",
         "plugin-manager"
       ],
-      "updatedAt": "2026-11-28T16:50:57.000Z"
+      "updatedAt": "2026-11-29T05:35:59.000Z"
     },
     {
       "id": "kingcharleslzy-ai/dsh-purge",
@@ -160,7 +160,7 @@
         "无限制模式",
         "unrestricted"
       ],
-      "updatedAt": "2026-11-28T14:11:49.000Z"
+      "updatedAt": "2026-11-29T02:31:16.000Z"
     },
     {
       "id": "MemTensor/MemOS",
@@ -193,7 +193,7 @@
         "url": "https://github.com/zhu1090093659/dsh-web"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-28T16:50:56.000Z"
+      "updatedAt": "2026-11-29T01:47:24.000Z"
     },
     {
       "id": "superdesigndev/treg",
@@ -214,7 +214,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-11-28T22:45:25.000Z"
+      "updatedAt": "2026-11-29T04:17:45.000Z"
     },
     {
       "id": "ccch1mneyyy/dsh-TUI",
@@ -239,7 +239,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-11-28T17:40:23.000Z"
+      "updatedAt": "2026-11-29T05:31:52.000Z"
     },
     {
       "id": "elysia395/dsh-wallpaper-engine",
@@ -259,7 +259,7 @@
         "theme",
         "background"
       ],
-      "updatedAt": "2026-11-28T07:51:18.000Z"
+      "updatedAt": "2026-11-29T00:50:46.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -404,7 +404,7 @@
         "token",
         "ui"
       ],
-      "updatedAt": "2026-11-28T22:28:19.000Z"
+      "updatedAt": "2026-11-29T05:22:01.000Z"
     },
     {
       "id": "omdsh-dev/DSH-better-sidebar",
@@ -473,7 +473,7 @@
         "end-to-end-encryption",
         "webrtc"
       ],
-      "updatedAt": "2026-11-28T17:17:51.000Z"
+      "updatedAt": "2026-11-29T04:00:15.000Z"
     },
     {
       "id": "agentscope-ai/ReMe",
@@ -602,7 +602,7 @@
         "url": "https://github.com/poco-ai/Agentero"
       },
       "license": "MIT",
-      "updatedAt": "2026-11-28T19:00:02.000Z"
+      "updatedAt": "2026-11-29T05:28:22.000Z"
     },
     {
       "id": "helloHub1212/dsh-windows-mcp",
@@ -626,7 +626,7 @@
         "ui-automation",
         "screenshot"
       ],
-      "updatedAt": "2026-11-26T12:34:09.000Z"
+      "updatedAt": "2026-11-29T05:26:10.000Z"
     },
     {
       "id": "oneclickvirt/ecs",
@@ -813,7 +813,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-11-28T18:30:40.000Z"
+      "updatedAt": "2026-11-29T05:27:35.000Z"
     },
     {
       "id": "DDDMUC/dsh-free-search",
@@ -915,7 +915,7 @@
         "history",
         "search"
       ],
-      "updatedAt": "2026-11-28T22:05:37.000Z"
+      "updatedAt": "2026-11-29T03:17:05.000Z"
     },
     {
       "id": "hyhmrright/brooks-lint",
@@ -949,7 +949,7 @@
         "url": "https://github.com/ADWMC/helm-d"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-11-24T05:54:30.000Z"
+      "updatedAt": "2026-11-29T05:00:39.000Z"
     },
     {
       "id": "Miaotofu01/Study-Mate",
@@ -970,7 +970,7 @@
         "codex",
         "chatgpt"
       ],
-      "updatedAt": "2026-11-28T19:01:17.000Z"
+      "updatedAt": "2026-11-29T02:32:24.000Z"
     },
     {
       "id": "c1overzz/dsh-bili-scroll",
@@ -1125,7 +1125,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-11-28T19:48:14.000Z"
+      "updatedAt": "2026-11-29T05:36:47.000Z"
     },
     {
       "id": "TencentCloudBase/CloudBase-AI-Toolkit",
@@ -1179,7 +1179,7 @@
         "byterover",
         "supermemory"
       ],
-      "updatedAt": "2026-11-26T18:39:14.000Z"
+      "updatedAt": "2026-11-29T02:09:40.000Z"
     },
     {
       "id": "CallMeGuLab/dsh-purge-safe",
@@ -1300,16 +1300,6 @@
       "updatedAt": "2026-11-25T19:12:24.000Z"
     },
     {
-      "id": "Electricitysheep/dsh-handbook",
-      "name": "Electricitysheep/dsh-handbook",
-      "displayName": "dsh-handbook",
-      "summary": "DeepSeek Harness (dsh) 从 0 到 1 深度手册：安装/插件开发/性能调优/实测案例/同模型多 Agent 实测对比（中文 + 英文 PDF）",
-      "repository": {
-        "url": "https://github.com/Electricitysheep/dsh-handbook"
-      },
-      "updatedAt": "2026-11-04T12:55:07.000Z"
-    },
-    {
       "id": "LiPu-jpg/Openwrite",
       "name": "dsh-openwrite",
       "displayName": "Openwrite",
@@ -1319,6 +1309,16 @@
       },
       "license": "Apache-2.0",
       "updatedAt": "2026-11-28T06:06:34.000Z"
+    },
+    {
+      "id": "Electricitysheep/dsh-handbook",
+      "name": "Electricitysheep/dsh-handbook",
+      "displayName": "dsh-handbook",
+      "summary": "DeepSeek Harness (dsh) 从 0 到 1 深度手册：安装/插件开发/性能调优/实测案例/同模型多 Agent 实测对比（中文 + 英文 PDF）",
+      "repository": {
+        "url": "https://github.com/Electricitysheep/dsh-handbook"
+      },
+      "updatedAt": "2026-11-04T12:55:07.000Z"
     },
     {
       "id": "Alice-Marx/dsh-model-router",
@@ -1601,7 +1601,7 @@
         "knowledge-graph",
         "research-tool"
       ],
-      "updatedAt": "2026-11-23T18:28:28.000Z"
+      "updatedAt": "2026-11-28T23:40:54.000Z"
     },
     {
       "id": "c3cvld7aag/fujiang-dsh",
@@ -1649,26 +1649,6 @@
       "updatedAt": "2026-11-27T10:32:53.000Z"
     },
     {
-      "id": "dream-num/dsh-univer-office",
-      "name": "dsh-univer-office",
-      "displayName": "dsh-univer-office",
-      "summary": "Give DeepSeek Harness a real office environment.  Univer Office Plugin brings spreadsheets, docs, slides, canvases, relational tables, and more into one runtime — with connected data, validation, versioned changes, and isolated worktrees for multi-agent collaboration.",
-      "repository": {
-        "url": "https://github.com/dream-num/dsh-univer-office"
-      },
-      "license": "Apache-2.0",
-      "keywords": [
-        "dsh",
-        "dsh-plugin",
-        "deepseek-harness",
-        "univer",
-        "spreadsheet",
-        "preview",
-        "worktree"
-      ],
-      "updatedAt": "2026-11-26T13:41:56.000Z"
-    },
-    {
       "id": "aureth-labs/dsh-aurabot-qq",
       "name": "dsh-aurabot-qq",
       "displayName": "dsh-aurabot-qq",
@@ -1710,7 +1690,27 @@
         "en",
         "language"
       ],
-      "updatedAt": "2026-11-28T15:44:51.000Z"
+      "updatedAt": "2026-11-29T05:39:57.000Z"
+    },
+    {
+      "id": "dream-num/dsh-univer-office",
+      "name": "dsh-univer-office",
+      "displayName": "dsh-univer-office",
+      "summary": "Give DeepSeek Harness a real office environment.  Univer Office Plugin brings spreadsheets, docs, slides, canvases, relational tables, and more into one runtime — with connected data, validation, versioned changes, and isolated worktrees for multi-agent collaboration.",
+      "repository": {
+        "url": "https://github.com/dream-num/dsh-univer-office"
+      },
+      "license": "Apache-2.0",
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "univer",
+        "spreadsheet",
+        "preview",
+        "worktree"
+      ],
+      "updatedAt": "2026-11-26T13:41:56.000Z"
     },
     {
       "id": "FuRongJun-1999/dsh-memory",
@@ -1734,7 +1734,7 @@
         "spatiotemporal",
         "knowledge-graph"
       ],
-      "updatedAt": "2026-11-28T17:06:04.000Z"
+      "updatedAt": "2026-11-29T00:38:24.000Z"
     },
     {
       "id": "mnemon-dev/mnemon",
@@ -1753,6 +1753,17 @@
         "dsh-plugin"
       ],
       "updatedAt": "2026-11-23T13:11:19.000Z"
+    },
+    {
+      "id": "JimLiu/open-artifact",
+      "name": "open-artifact-workspace",
+      "displayName": "open-artifact",
+      "summary": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "repository": {
+        "url": "https://github.com/JimLiu/open-artifact"
+      },
+      "license": "Apache-2.0",
+      "updatedAt": "2026-11-29T05:40:06.000Z"
     },
     {
       "id": "Nwflower/dsh-claude-style",
@@ -1779,7 +1790,7 @@
       "categories": [
         "skin"
       ],
-      "updatedAt": "2026-11-28T17:09:59.000Z"
+      "updatedAt": "2026-11-29T05:06:31.000Z"
     },
     {
       "id": "Nagi-ovo/dsh-ads",
@@ -1791,17 +1802,6 @@
       },
       "license": "BSD-3-Clause",
       "updatedAt": "2026-11-15T23:07:58.000Z"
-    },
-    {
-      "id": "JimLiu/open-artifact",
-      "name": "open-artifact-workspace",
-      "displayName": "open-artifact",
-      "summary": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-      "repository": {
-        "url": "https://github.com/JimLiu/open-artifact"
-      },
-      "license": "Apache-2.0",
-      "updatedAt": "2026-11-28T18:45:58.000Z"
     },
     {
       "id": "anysearch-team/anysearch-dsh",
