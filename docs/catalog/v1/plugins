@@ -92,7 +92,7 @@
         "context",
         "observation"
       ],
-      "updatedAt": "2026-12-06T18:19:17.000Z"
+      "updatedAt": "2026-12-07T00:58:18.000Z"
     },
     {
       "id": "awesome-dsh-plugin/awesome-dsh-plugin",
@@ -193,7 +193,7 @@
         "url": "https://github.com/zhu1090093659/dsh-web"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-06T13:25:05.000Z"
+      "updatedAt": "2026-12-06T22:48:59.000Z"
     },
     {
       "id": "superdesigndev/treg",
@@ -214,7 +214,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-12-06T18:33:25.000Z"
+      "updatedAt": "2026-12-07T00:42:49.000Z"
     },
     {
       "id": "elysia395/dsh-wallpaper-engine",
@@ -259,7 +259,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-06T17:05:06.000Z"
+      "updatedAt": "2026-12-07T01:58:57.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -299,7 +299,7 @@
         "url": "https://github.com/PC2005-cloud/dsh-pet"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-05T06:22:20.000Z"
+      "updatedAt": "2026-12-07T01:30:47.000Z"
     },
     {
       "id": "yjh051108/dsh-routing-suite",
@@ -517,7 +517,7 @@
         "url": "https://github.com/agentscope-ai/ReMe"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-05T01:31:41.000Z"
+      "updatedAt": "2026-12-07T01:35:23.000Z"
     },
     {
       "id": "xiaobright/dsh-anchored-standard",
@@ -615,7 +615,7 @@
         "url": "https://github.com/poco-ai/Agentero"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T17:00:11.000Z"
+      "updatedAt": "2026-12-07T01:46:39.000Z"
     },
     {
       "id": "zilliztech/memsearch",
@@ -758,7 +758,7 @@
         "safety",
         "security"
       ],
-      "updatedAt": "2026-12-03T11:02:07.000Z"
+      "updatedAt": "2026-12-07T02:02:06.000Z"
     },
     {
       "id": "Ebony-Vinyl/EAC-design-world",
@@ -863,7 +863,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-06T16:41:45.000Z"
+      "updatedAt": "2026-12-07T01:57:31.000Z"
     },
     {
       "id": "woniuniuniu/dsh-media-desk",
@@ -880,6 +880,34 @@
         "dsh-plugin"
       ],
       "updatedAt": "2026-11-18T14:29:36.000Z"
+    },
+    {
+      "id": "Minglink/dsh-jailbreak-workflow",
+      "name": "@minglink/dsh-jailbreak-workflow",
+      "displayName": "dsh-jailbreak-workflow",
+      "summary": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
+      "repository": {
+        "url": "https://github.com/Minglink/dsh-jailbreak-workflow"
+      },
+      "license": "NOASSERTION",
+      "keywords": [
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-plugins",
+        "dsh-workflow-lite",
+        "workflow",
+        "react-flow",
+        "soft-orchestration",
+        "ai-safety",
+        "llm-security",
+        "red-teaming",
+        "arxiv-research",
+        "mcp-security",
+        "openorigin"
+      ],
+      "updatedAt": "2026-12-06T19:12:47.000Z"
     },
     {
       "id": "vshulcz/deja-vu",
@@ -916,7 +944,7 @@
         "history",
         "search"
       ],
-      "updatedAt": "2026-12-06T18:42:23.000Z"
+      "updatedAt": "2026-12-06T23:29:07.000Z"
     },
     {
       "id": "ADWMC/helm-d",
@@ -928,34 +956,6 @@
       },
       "license": "AGPL-3.0",
       "updatedAt": "2026-11-29T05:00:39.000Z"
-    },
-    {
-      "id": "Minglink/dsh-jailbreak-workflow",
-      "name": "@minglink/dsh-jailbreak-workflow",
-      "displayName": "dsh-jailbreak-workflow",
-      "summary": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
-      "repository": {
-        "url": "https://github.com/Minglink/dsh-jailbreak-workflow"
-      },
-      "license": "NOASSERTION",
-      "keywords": [
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "dsh-plugins",
-        "dsh-workflow-lite",
-        "workflow",
-        "react-flow",
-        "soft-orchestration",
-        "ai-safety",
-        "llm-security",
-        "red-teaming",
-        "arxiv-research",
-        "mcp-security",
-        "openorigin"
-      ],
-      "updatedAt": "2026-12-06T18:21:05.000Z"
     },
     {
       "id": "Miaotofu01/Study-Mate",
@@ -1118,7 +1118,7 @@
         "screenshot",
         "plugin"
       ],
-      "updatedAt": "2026-12-06T18:44:14.000Z"
+      "updatedAt": "2026-12-06T19:26:25.000Z"
     },
     {
       "id": "op7418/dsh-guizang-design",
@@ -1181,7 +1181,7 @@
         "byterover",
         "supermemory"
       ],
-      "updatedAt": "2026-12-06T18:38:28.000Z"
+      "updatedAt": "2026-12-07T02:04:01.000Z"
     },
     {
       "id": "agentrq/agentrq",
@@ -1192,7 +1192,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-06T17:35:09.000Z"
+      "updatedAt": "2026-12-07T01:51:33.000Z"
     },
     {
       "id": "TencentCloudBase/CloudBase-AI-Toolkit",
@@ -1353,6 +1353,17 @@
       "updatedAt": "2026-12-06T15:31:03.000Z"
     },
     {
+      "id": "openartifactsai/open-artifacts",
+      "name": "open-artifacts-workspace",
+      "displayName": "open-artifacts",
+      "summary": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "repository": {
+        "url": "https://github.com/openartifactsai/open-artifacts"
+      },
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-07T02:02:11.000Z"
+    },
+    {
       "id": "Yu-tao-Li/dsh-computer-use-win",
       "name": "dsh-computer-use-win",
       "displayName": "dsh-computer-use-win",
@@ -1372,17 +1383,6 @@
         "desktop-automation"
       ],
       "updatedAt": "2026-12-03T09:04:43.000Z"
-    },
-    {
-      "id": "openartifactsai/open-artifacts",
-      "name": "open-artifacts-workspace",
-      "displayName": "open-artifacts",
-      "summary": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-      "repository": {
-        "url": "https://github.com/openartifactsai/open-artifacts"
-      },
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-06T17:14:10.000Z"
     },
     {
       "id": "Electricitysheep/dsh-handbook",
@@ -1573,17 +1573,6 @@
       "updatedAt": "2026-12-04T06:05:28.000Z"
     },
     {
-      "id": "Clarklevis1995/dsh-mobile",
-      "name": "Clarklevis1995/dsh-mobile",
-      "displayName": "dsh-mobile",
-      "summary": "DeepSeek Harness Mobile 是一个面向 DeepSeek Harness 的原生移动端客户端。它通过 dsh-plugin-mobile-gateway 与 Harness 建立 WebSocket 连接，将工作区、会话、实时回复和 Agent 执行轨迹带到 iPhone，同时延续 DeepSeek WebUI 克制、清晰的视觉语言",
-      "repository": {
-        "url": "https://github.com/Clarklevis1995/dsh-mobile"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-12-05T03:38:10.000Z"
-    },
-    {
       "id": "kingcharleslzy-ai/DSH-Spicy",
       "name": "dsh-qwen-studio",
       "displayName": "DSH-Spicy",
@@ -1621,6 +1610,17 @@
         "nsfw-content-creation"
       ],
       "updatedAt": "2026-11-13T18:57:12.000Z"
+    },
+    {
+      "id": "Clarklevis1995/dsh-mobile",
+      "name": "Clarklevis1995/dsh-mobile",
+      "displayName": "dsh-mobile",
+      "summary": "DeepSeek Harness Mobile 是一个面向 DeepSeek Harness 的原生移动端客户端。它通过 dsh-plugin-mobile-gateway 与 Harness 建立 WebSocket 连接，将工作区、会话、实时回复和 Agent 执行轨迹带到 iPhone，同时延续 DeepSeek WebUI 克制、清晰的视觉语言",
+      "repository": {
+        "url": "https://github.com/Clarklevis1995/dsh-mobile"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-12-05T03:38:10.000Z"
     },
     {
       "id": "SAOS-3624/dsh-see-now",
