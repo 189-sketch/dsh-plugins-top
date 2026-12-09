@@ -10,7 +10,7 @@
         "url": "https://github.com/tt-a1i/archify"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-08T16:59:35.000Z"
+      "updatedAt": "2026-12-09T05:55:56.000Z"
     },
     {
       "id": "Ebony-Vinyl/dsh-our-free-model",
@@ -27,7 +27,7 @@
         "free-model",
         "llm-provider"
       ],
-      "updatedAt": "2026-12-08T13:09:17.000Z"
+      "updatedAt": "2026-12-09T12:47:28.000Z"
     },
     {
       "id": "tw93/Mole",
@@ -38,7 +38,7 @@
         "url": "https://github.com/tw93/Mole"
       },
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-09T00:02:01.000Z"
+      "updatedAt": "2026-12-09T12:05:28.000Z"
     },
     {
       "id": "alchaincyf/nuwa-skill",
@@ -160,7 +160,7 @@
         "market",
         "plugin-manager"
       ],
-      "updatedAt": "2026-12-08T18:23:40.000Z"
+      "updatedAt": "2026-12-09T08:59:59.000Z"
     },
     {
       "id": "MemTensor/MemOS",
@@ -171,7 +171,7 @@
         "url": "https://github.com/MemTensor/MemOS"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-08T07:11:47.000Z"
+      "updatedAt": "2026-12-09T10:38:56.000Z"
     },
     {
       "id": "Tencent/BrowserSkill",
@@ -214,7 +214,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-12-09T00:50:33.000Z"
+      "updatedAt": "2026-12-09T14:19:37.000Z"
     },
     {
       "id": "elysia395/dsh-wallpaper-engine",
@@ -234,7 +234,7 @@
         "theme",
         "background"
       ],
-      "updatedAt": "2026-12-07T09:21:11.000Z"
+      "updatedAt": "2026-12-09T14:24:42.000Z"
     },
     {
       "id": "ccch1mneyyy/dsh-TUI",
@@ -259,7 +259,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-09T00:33:50.000Z"
+      "updatedAt": "2026-12-09T13:02:02.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -270,7 +270,7 @@
         "url": "https://github.com/plastic-labs/honcho"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-08T22:41:55.000Z"
+      "updatedAt": "2026-12-09T14:36:02.000Z"
     },
     {
       "id": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
@@ -299,7 +299,7 @@
         "url": "https://github.com/PC2005-cloud/dsh-pet"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-07T03:34:06.000Z"
+      "updatedAt": "2026-12-09T03:09:18.000Z"
     },
     {
       "id": "yjh051108/dsh-routing-suite",
@@ -341,7 +341,7 @@
         "diagram",
         "ste100"
       ],
-      "updatedAt": "2026-12-08T13:50:08.000Z"
+      "updatedAt": "2026-12-09T09:26:29.000Z"
     },
     {
       "id": "mmparko/dsh-purge",
@@ -404,7 +404,7 @@
         "token",
         "ui"
       ],
-      "updatedAt": "2026-12-08T21:59:18.000Z"
+      "updatedAt": "2026-12-09T13:41:49.000Z"
     },
     {
       "id": "omdsh-dev/DSH-better-sidebar",
@@ -415,7 +415,7 @@
         "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-07T11:46:47.000Z"
+      "updatedAt": "2026-12-09T09:40:56.000Z"
     },
     {
       "id": "liustack/modlens",
@@ -459,7 +459,7 @@
         "end-to-end-encryption",
         "webrtc"
       ],
-      "updatedAt": "2026-12-08T14:32:58.000Z"
+      "updatedAt": "2026-12-09T14:10:09.000Z"
     },
     {
       "id": "lennney/stop-that-shit",
@@ -517,7 +517,7 @@
         "url": "https://github.com/agentscope-ai/ReMe"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-08T11:11:56.000Z"
+      "updatedAt": "2026-12-09T03:41:53.000Z"
     },
     {
       "id": "xiaobright/dsh-anchored-standard",
@@ -593,7 +593,7 @@
         "ai-agent",
         "llm"
       ],
-      "updatedAt": "2026-12-01T09:31:14.000Z"
+      "updatedAt": "2026-12-09T09:54:48.000Z"
     },
     {
       "id": "Small-tailqwq/dsh-deep-whale",
@@ -615,24 +615,7 @@
         "url": "https://github.com/poco-ai/Agentero"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-08T19:16:41.000Z"
-    },
-    {
-      "id": "oneclickvirt/ecs",
-      "name": "dsh-plugin-goecs",
-      "displayName": "ecs",
-      "summary": "VPS Fusion Monster — Server Benchmark (Go Edition) Aims to be the most comprehensive and fastest server benchmarking project, built in Go with zero external dependencies.  VPS 融合怪服务器测评项目 · Go 版本 致力于成为最全面和最快速的服务器测评项目，使用 Go 语言实现，零环境依赖零广告",
-      "repository": {
-        "url": "https://github.com/oneclickvirt/ecs"
-      },
-      "license": "GPL-3.0",
-      "keywords": [
-        "dsh-plugin",
-        "deepseek-harness",
-        "goecs",
-        "benchmark"
-      ],
-      "updatedAt": "2026-12-06T11:22:23.000Z"
+      "updatedAt": "2026-12-09T11:02:35.000Z"
     },
     {
       "id": "Minglink/dsh-jailbreak-workflow",
@@ -663,6 +646,23 @@
       "updatedAt": "2026-12-08T18:45:58.000Z"
     },
     {
+      "id": "oneclickvirt/ecs",
+      "name": "dsh-plugin-goecs",
+      "displayName": "ecs",
+      "summary": "VPS Fusion Monster — Server Benchmark (Go Edition) Aims to be the most comprehensive and fastest server benchmarking project, built in Go with zero external dependencies.  VPS 融合怪服务器测评项目 · Go 版本 致力于成为最全面和最快速的服务器测评项目，使用 Go 语言实现，零环境依赖零广告",
+      "repository": {
+        "url": "https://github.com/oneclickvirt/ecs"
+      },
+      "license": "GPL-3.0",
+      "keywords": [
+        "dsh-plugin",
+        "deepseek-harness",
+        "goecs",
+        "benchmark"
+      ],
+      "updatedAt": "2026-12-06T11:22:23.000Z"
+    },
+    {
       "id": "sixtysevenlf/dsh-blender-plugin",
       "name": "dsh-blender-plugin",
       "displayName": "dsh-blender-plugin",
@@ -681,7 +681,7 @@
         "skill",
         "modeling"
       ],
-      "updatedAt": "2026-12-08T18:37:27.000Z"
+      "updatedAt": "2026-12-09T05:01:00.000Z"
     },
     {
       "id": "dingminhua/dsh-connect-workbuddy",
@@ -700,7 +700,7 @@
         "model-provider",
         "credits"
       ],
-      "updatedAt": "2026-12-08T15:18:55.000Z"
+      "updatedAt": "2026-12-09T13:16:02.000Z"
     },
     {
       "id": "Jesseovo/last30days-skill-cn",
@@ -775,7 +775,7 @@
         "safety",
         "security"
       ],
-      "updatedAt": "2026-12-08T16:59:59.000Z"
+      "updatedAt": "2026-12-09T09:18:57.000Z"
     },
     {
       "id": "shanliuling/dsh-image-gen",
@@ -869,7 +869,7 @@
         "tencent",
         "wsa"
       ],
-      "updatedAt": "2026-12-08T12:38:25.000Z"
+      "updatedAt": "2026-12-09T14:18:42.000Z"
     },
     {
       "id": "flizzywine/dsh-tavern",
@@ -880,7 +880,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-09T00:51:25.000Z"
+      "updatedAt": "2026-12-09T14:27:53.000Z"
     },
     {
       "id": "woniuniuniu/dsh-media-desk",
@@ -897,6 +897,17 @@
         "dsh-plugin"
       ],
       "updatedAt": "2026-11-18T14:29:36.000Z"
+    },
+    {
+      "id": "ADWMC/helm-d",
+      "name": "helmd",
+      "displayName": "helm-d",
+      "summary": "DeepSeek Harness 破甲一体化安全分析插件：Android · Web · Native · Protocol · Malware · AI-Security 全领域聚合（9 bundle + 1 preset）",
+      "repository": {
+        "url": "https://github.com/ADWMC/helm-d"
+      },
+      "license": "AGPL-3.0",
+      "updatedAt": "2026-11-29T05:00:39.000Z"
     },
     {
       "id": "vshulcz/deja-vu",
@@ -933,18 +944,7 @@
         "history",
         "search"
       ],
-      "updatedAt": "2026-12-09T00:40:01.000Z"
-    },
-    {
-      "id": "ADWMC/helm-d",
-      "name": "helmd",
-      "displayName": "helm-d",
-      "summary": "DeepSeek Harness 破甲一体化安全分析插件：Android · Web · Native · Protocol · Malware · AI-Security 全领域聚合（9 bundle + 1 preset）",
-      "repository": {
-        "url": "https://github.com/ADWMC/helm-d"
-      },
-      "license": "AGPL-3.0",
-      "updatedAt": "2026-11-29T05:00:39.000Z"
+      "updatedAt": "2026-12-09T07:07:37.000Z"
     },
     {
       "id": "Miaotofu01/Study-Mate",
@@ -979,25 +979,6 @@
       "updatedAt": "2026-12-02T21:40:35.000Z"
     },
     {
-      "id": "c1overzz/dsh-bili-scroll",
-      "name": "dsh-bili-scroll",
-      "displayName": "dsh-bili-scroll",
-      "summary": "DSH 插件：每天替你刷一轮 B站，读字幕挑出值得的、写一份日报，值得的 @ 你",
-      "repository": {
-        "url": "https://github.com/c1overzz/dsh-bili-scroll"
-      },
-      "license": "MIT",
-      "keywords": [
-        "dsh",
-        "dsh-plugin",
-        "deepseek-harness",
-        "bilibili",
-        "mcp",
-        "duty"
-      ],
-      "updatedAt": "2026-12-01T04:19:19.000Z"
-    },
-    {
       "id": "CallMeGuLab/dsh-purge-safe",
       "name": "dsh-purge-safe",
       "displayName": "dsh-purge-safe",
@@ -1024,6 +1005,25 @@
       "updatedAt": "2026-12-01T09:02:27.000Z"
     },
     {
+      "id": "c1overzz/dsh-bili-scroll",
+      "name": "dsh-bili-scroll",
+      "displayName": "dsh-bili-scroll",
+      "summary": "DSH 插件：每天替你刷一轮 B站，读字幕挑出值得的、写一份日报，值得的 @ 你",
+      "repository": {
+        "url": "https://github.com/c1overzz/dsh-bili-scroll"
+      },
+      "license": "MIT",
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "bilibili",
+        "mcp",
+        "duty"
+      ],
+      "updatedAt": "2026-12-01T04:19:19.000Z"
+    },
+    {
       "id": "GanyuanRan/Aegis",
       "name": "aegis",
       "displayName": "Aegis",
@@ -1040,7 +1040,7 @@
         "dsh-plugin",
         "deepseek-harness"
       ],
-      "updatedAt": "2026-12-07T15:52:54.000Z"
+      "updatedAt": "2026-12-09T07:04:46.000Z"
     },
     {
       "id": "Ebony-Vinyl/EAC-Pack",
@@ -1051,6 +1051,17 @@
         "url": "https://github.com/Ebony-Vinyl/EAC-Pack"
       },
       "updatedAt": "2026-10-25T04:43:34.000Z"
+    },
+    {
+      "id": "openartifactsai/open-artifacts",
+      "name": "open-artifacts-workspace",
+      "displayName": "open-artifacts",
+      "summary": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "repository": {
+        "url": "https://github.com/openartifactsai/open-artifacts"
+      },
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-09T08:54:19.000Z"
     },
     {
       "id": "zhoushoujianwork/easyeda-agent",
@@ -1073,7 +1084,7 @@
         "pcb",
         "mcp"
       ],
-      "updatedAt": "2026-12-08T09:09:56.000Z"
+      "updatedAt": "2026-12-09T10:50:36.000Z"
     },
     {
       "id": "0xsline/awesome-deepseek-harness",
@@ -1085,17 +1096,6 @@
       },
       "license": "CC0-1.0",
       "updatedAt": "2026-11-06T07:27:30.000Z"
-    },
-    {
-      "id": "openartifactsai/open-artifacts",
-      "name": "open-artifacts-workspace",
-      "displayName": "open-artifacts",
-      "summary": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-      "repository": {
-        "url": "https://github.com/openartifactsai/open-artifacts"
-      },
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-08T22:10:26.000Z"
     },
     {
       "id": "ysr666/dsh-vision-router",
@@ -1118,7 +1118,7 @@
         "screenshot",
         "plugin"
       ],
-      "updatedAt": "2026-12-08T16:43:08.000Z"
+      "updatedAt": "2026-12-09T02:20:41.000Z"
     },
     {
       "id": "op7418/dsh-guizang-design",
@@ -1181,7 +1181,7 @@
         "byterover",
         "supermemory"
       ],
-      "updatedAt": "2026-12-08T18:39:05.000Z"
+      "updatedAt": "2026-12-09T14:28:33.000Z"
     },
     {
       "id": "agentrq/agentrq",
@@ -1192,7 +1192,18 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-08T23:12:36.000Z"
+      "updatedAt": "2026-12-09T10:18:14.000Z"
+    },
+    {
+      "id": "liangmianya/dsh-synapse",
+      "name": "dsh-synapse",
+      "displayName": "dsh-synapse",
+      "summary": "A visual, non-linear conversation workspace plugin for DeepSeek Harness ; A canvas-based session explorer and branching workspace for DeepSeek Harness.",
+      "repository": {
+        "url": "https://github.com/liangmianya/dsh-synapse"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-11-29T17:48:09.000Z"
     },
     {
       "id": "ZSeven-W/dsh-game-studio",
@@ -1221,17 +1232,6 @@
       "updatedAt": "2026-12-04T10:31:18.000Z"
     },
     {
-      "id": "liangmianya/dsh-synapse",
-      "name": "dsh-synapse",
-      "displayName": "dsh-synapse",
-      "summary": "A visual, non-linear conversation workspace plugin for DeepSeek Harness ; A canvas-based session explorer and branching workspace for DeepSeek Harness.",
-      "repository": {
-        "url": "https://github.com/liangmianya/dsh-synapse"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-11-29T17:48:09.000Z"
-    },
-    {
       "id": "TencentCloudBase/CloudBase-AI-Toolkit",
       "name": "cloudbase-ai-toolkit",
       "displayName": "CloudBase-AI-Toolkit",
@@ -1240,7 +1240,7 @@
         "url": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-08T13:34:53.000Z"
+      "updatedAt": "2026-12-09T10:32:08.000Z"
     },
     {
       "id": "beiyege-01/dsh-voice-ai-girlfriend",
@@ -1371,7 +1371,7 @@
         "mobile",
         "https"
       ],
-      "updatedAt": "2026-12-08T18:36:57.000Z"
+      "updatedAt": "2026-12-09T03:01:32.000Z"
     },
     {
       "id": "Electricitysheep/dsh-handbook",
@@ -1392,7 +1392,7 @@
         "url": "https://github.com/Alice-Marx/dsh-model-router"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-06T15:21:38.000Z"
+      "updatedAt": "2026-12-09T14:03:49.000Z"
     },
     {
       "id": "fourzkw/dsh-drawai",
@@ -1413,7 +1413,7 @@
         "mxfile",
         "canvas"
       ],
-      "updatedAt": "2026-12-07T14:18:33.000Z"
+      "updatedAt": "2026-12-09T14:36:42.000Z"
     },
     {
       "id": "csyangwen/dsh-memory-evolve",
@@ -1425,32 +1425,6 @@
       },
       "license": "MIT",
       "updatedAt": "2026-10-29T14:45:44.000Z"
-    },
-    {
-      "id": "Anionex/dsh-vision-toolkit",
-      "name": "@anionex/dsh-vision-toolkit",
-      "displayName": "dsh-vision-toolkit",
-      "summary": "[dsh]为纯文本模型设计更强大的视觉工具箱：一行安装使用、粘贴图片直接识别、多张图片问答、截图到前端UI 还原等｜DeepSeek Harness-native integration for agent-vision-toolkit: image Q&A, long-screenshot OCR, UI restoration, grounding, pixel diff, Artifacts, and Web UI.",
-      "repository": {
-        "url": "https://github.com/Anionex/dsh-vision-toolkit"
-      },
-      "license": "MIT",
-      "keywords": [
-        "deepseek",
-        "deepseek-harness",
-        "agent-vision-toolkit",
-        "agent-skills",
-        "text-only-llm",
-        "vision-language-model",
-        "vision-tools",
-        "vision-skills",
-        "computer-vision",
-        "ocr",
-        "ui-restoration",
-        "screenshot-testing",
-        "gui-automation"
-      ],
-      "updatedAt": "2026-11-29T06:28:25.000Z"
     },
     {
       "id": "keli-wen/agy-staff",
@@ -1488,14 +1462,30 @@
       "updatedAt": "2026-10-27T02:05:14.000Z"
     },
     {
-      "id": "mindscale-noah/MindMemOS",
-      "name": "mindscale-noah/MindMemOS",
-      "displayName": "MindMemOS",
-      "summary": "DeepSeek Harness plugin hosted at mindscale-noah/MindMemOS.",
+      "id": "Anionex/dsh-vision-toolkit",
+      "name": "@anionex/dsh-vision-toolkit",
+      "displayName": "dsh-vision-toolkit",
+      "summary": "[dsh]为纯文本模型设计更强大的视觉工具箱：一行安装使用、粘贴图片直接识别、多张图片问答、截图到前端UI 还原等｜DeepSeek Harness-native integration for agent-vision-toolkit: image Q&A, long-screenshot OCR, UI restoration, grounding, pixel diff, Artifacts, and Web UI.",
       "repository": {
-        "url": "https://github.com/mindscale-noah/MindMemOS"
+        "url": "https://github.com/Anionex/dsh-vision-toolkit"
       },
-      "updatedAt": "2026-12-07T12:34:36.000Z"
+      "license": "MIT",
+      "keywords": [
+        "deepseek",
+        "deepseek-harness",
+        "agent-vision-toolkit",
+        "agent-skills",
+        "text-only-llm",
+        "vision-language-model",
+        "vision-tools",
+        "vision-skills",
+        "computer-vision",
+        "ocr",
+        "ui-restoration",
+        "screenshot-testing",
+        "gui-automation"
+      ],
+      "updatedAt": "2026-11-29T06:28:25.000Z"
     },
     {
       "id": "toby-bridges/api-relay-audit",
@@ -1507,6 +1497,16 @@
       },
       "license": "AGPL-3.0",
       "updatedAt": "2026-11-22T05:26:02.000Z"
+    },
+    {
+      "id": "mindscale-noah/MindMemOS",
+      "name": "mindscale-noah/MindMemOS",
+      "displayName": "MindMemOS",
+      "summary": "DeepSeek Harness plugin hosted at mindscale-noah/MindMemOS.",
+      "repository": {
+        "url": "https://github.com/mindscale-noah/MindMemOS"
+      },
+      "updatedAt": "2026-12-07T12:34:36.000Z"
     },
     {
       "id": "kingcharleslzy-ai/DSH-Spicy",
@@ -1548,17 +1548,6 @@
       "updatedAt": "2026-11-13T18:57:12.000Z"
     },
     {
-      "id": "Aisland-SJL/dsh-worktable",
-      "name": "Aisland-SJL/dsh-worktable",
-      "displayName": "dsh-worktable",
-      "summary": "🖥️ Agent-project workbench for DeepSeek Harness — sidebar app drawer + dockable split workspace + a live control room watching every project.",
-      "repository": {
-        "url": "https://github.com/Aisland-SJL/dsh-worktable"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-11-19T18:15:10.000Z"
-    },
-    {
       "id": "c3cvld7aag/fujiang-dsh",
       "name": "fujiang-armor",
       "displayName": "fujiang-dsh",
@@ -1568,6 +1557,17 @@
       },
       "license": "NOASSERTION",
       "updatedAt": "2026-10-03T16:29:47.000Z"
+    },
+    {
+      "id": "Aisland-SJL/dsh-worktable",
+      "name": "Aisland-SJL/dsh-worktable",
+      "displayName": "dsh-worktable",
+      "summary": "🖥️ Agent-project workbench for DeepSeek Harness — sidebar app drawer + dockable split workspace + a live control room watching every project.",
+      "repository": {
+        "url": "https://github.com/Aisland-SJL/dsh-worktable"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-11-19T18:15:10.000Z"
     },
     {
       "id": "6shenhonghong9/dsh-startup-screen",
@@ -1609,7 +1609,7 @@
         "url": "https://github.com/Clarklevis1995/dsh-mobile"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-05T03:38:10.000Z"
+      "updatedAt": "2026-12-09T13:51:00.000Z"
     },
     {
       "id": "ZXEB/dsh-purge",
@@ -1636,49 +1636,6 @@
       "updatedAt": "2026-12-08T14:57:05.000Z"
     },
     {
-      "id": "SAOS-3624/dsh-see-now",
-      "name": "dsh-see-now",
-      "displayName": "dsh-see-now",
-      "summary": "让 AI 实时看见你的屏幕：按变化量筛选帧、多帧拼进一张图，静止画面几乎不花 token",
-      "repository": {
-        "url": "https://github.com/SAOS-3624/dsh-see-now"
-      },
-      "license": "Apache-2.0",
-      "keywords": [
-        "dsh",
-        "dsh-plugin",
-        "deepseek",
-        "screen-capture",
-        "vision",
-        "llm",
-        "ffmpeg",
-        "realtime",
-        "token-efficient",
-        "multimodal"
-      ],
-      "updatedAt": "2026-12-07T17:08:33.000Z"
-    },
-    {
-      "id": "chenxiachan/thoughtdag",
-      "name": "thoughtdag",
-      "displayName": "thoughtdag",
-      "summary": "Your thinking deserves a map: an infinite canvas where LLM conversations grow into an editable thought graph. Wires are the context.",
-      "repository": {
-        "url": "https://github.com/chenxiachan/thoughtdag"
-      },
-      "license": "MIT",
-      "keywords": [
-        "llm",
-        "dag",
-        "canvas",
-        "react-flow",
-        "ai",
-        "knowledge-graph",
-        "research-tool"
-      ],
-      "updatedAt": "2026-12-08T23:20:57.000Z"
-    },
-    {
       "id": "WNLUO/dsh-mobile-plugin",
       "name": "dsh-mobile-plugin",
       "displayName": "dsh-mobile-plugin",
@@ -1703,7 +1660,30 @@
         "android",
         "ios"
       ],
-      "updatedAt": "2026-12-08T19:57:24.000Z"
+      "updatedAt": "2026-12-09T12:18:12.000Z"
+    },
+    {
+      "id": "SAOS-3624/dsh-see-now",
+      "name": "dsh-see-now",
+      "displayName": "dsh-see-now",
+      "summary": "让 AI 实时看见你的屏幕：按变化量筛选帧、多帧拼进一张图，静止画面几乎不花 token",
+      "repository": {
+        "url": "https://github.com/SAOS-3624/dsh-see-now"
+      },
+      "license": "Apache-2.0",
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek",
+        "screen-capture",
+        "vision",
+        "llm",
+        "ffmpeg",
+        "realtime",
+        "token-efficient",
+        "multimodal"
+      ],
+      "updatedAt": "2026-12-07T17:08:33.000Z"
     },
     {
       "id": "aureth-labs/dsh-aurabot-qq",
@@ -1723,31 +1703,24 @@
       "updatedAt": "2026-12-08T14:08:30.000Z"
     },
     {
-      "id": "Han-1413141/dsh-cost-meter",
-      "name": "dsh-cost-meter",
-      "displayName": "dsh-cost-meter",
-      "summary": "Cost tracking for DeepSeek Harness: session and model costs, token usage, budgets, provider balances, and coding-plan quotas. Bilingual English/Chinese UI.",
+      "id": "chenxiachan/thoughtdag",
+      "name": "thoughtdag",
+      "displayName": "thoughtdag",
+      "summary": "Your thinking deserves a map: an infinite canvas where LLM conversations grow into an editable thought graph. Wires are the context.",
       "repository": {
-        "url": "https://github.com/Han-1413141/dsh-cost-meter"
+        "url": "https://github.com/chenxiachan/thoughtdag"
       },
       "license": "MIT",
       "keywords": [
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "client-plugin",
-        "cost",
-        "usage",
-        "billing",
-        "budget",
-        "i18n",
-        "bilingual",
-        "zh",
-        "en",
-        "language"
+        "llm",
+        "dag",
+        "canvas",
+        "react-flow",
+        "ai",
+        "knowledge-graph",
+        "research-tool"
       ],
-      "updatedAt": "2026-12-09T00:52:49.000Z"
+      "updatedAt": "2026-12-08T23:20:57.000Z"
     },
     {
       "id": "Nwflower/dsh-claude-style",
@@ -1774,7 +1747,34 @@
       "categories": [
         "skin"
       ],
-      "updatedAt": "2026-12-08T14:19:22.000Z"
+      "updatedAt": "2026-12-09T07:36:09.000Z"
+    },
+    {
+      "id": "Han-1413141/dsh-cost-meter",
+      "name": "dsh-cost-meter",
+      "displayName": "dsh-cost-meter",
+      "summary": "Cost tracking for DeepSeek Harness: session and model costs, token usage, budgets, provider balances, and coding-plan quotas. Bilingual English/Chinese UI.",
+      "repository": {
+        "url": "https://github.com/Han-1413141/dsh-cost-meter"
+      },
+      "license": "MIT",
+      "keywords": [
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "client-plugin",
+        "cost",
+        "usage",
+        "billing",
+        "budget",
+        "i18n",
+        "bilingual",
+        "zh",
+        "en",
+        "language"
+      ],
+      "updatedAt": "2026-12-09T01:03:53.000Z"
     },
     {
       "id": "dream-num/dsh-univer-office",
@@ -1852,7 +1852,7 @@
         "web-search",
         "web-fetch"
       ],
-      "updatedAt": "2026-12-08T09:23:42.000Z"
+      "updatedAt": "2026-12-09T14:20:37.000Z"
     }
   ],
   "page": {
