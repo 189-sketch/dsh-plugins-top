@@ -10,7 +10,7 @@
         "url": "https://github.com/tt-a1i/archify"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-08T09:14:30.000Z"
+      "updatedAt": "2026-12-08T16:59:35.000Z"
     },
     {
       "id": "Ebony-Vinyl/dsh-our-free-model",
@@ -38,7 +38,7 @@
         "url": "https://github.com/tw93/Mole"
       },
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-08T12:20:07.000Z"
+      "updatedAt": "2026-12-09T00:02:01.000Z"
     },
     {
       "id": "alchaincyf/nuwa-skill",
@@ -111,7 +111,7 @@
         "deepseek-harness",
         "deepseek"
       ],
-      "updatedAt": "2026-12-07T22:51:20.000Z"
+      "updatedAt": "2026-12-08T22:57:40.000Z"
     },
     {
       "id": "kingcharleslzy-ai/dsh-purge",
@@ -160,7 +160,7 @@
         "market",
         "plugin-manager"
       ],
-      "updatedAt": "2026-12-08T03:25:12.000Z"
+      "updatedAt": "2026-12-08T18:23:40.000Z"
     },
     {
       "id": "MemTensor/MemOS",
@@ -214,7 +214,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-12-08T12:56:56.000Z"
+      "updatedAt": "2026-12-09T00:50:33.000Z"
     },
     {
       "id": "elysia395/dsh-wallpaper-engine",
@@ -259,7 +259,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-08T12:52:08.000Z"
+      "updatedAt": "2026-12-09T00:33:50.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -270,7 +270,7 @@
         "url": "https://github.com/plastic-labs/honcho"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-07T22:35:30.000Z"
+      "updatedAt": "2026-12-08T22:41:55.000Z"
     },
     {
       "id": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
@@ -341,7 +341,7 @@
         "diagram",
         "ste100"
       ],
-      "updatedAt": "2026-12-08T12:09:11.000Z"
+      "updatedAt": "2026-12-08T13:50:08.000Z"
     },
     {
       "id": "mmparko/dsh-purge",
@@ -404,7 +404,7 @@
         "token",
         "ui"
       ],
-      "updatedAt": "2026-12-08T07:59:10.000Z"
+      "updatedAt": "2026-12-08T21:59:18.000Z"
     },
     {
       "id": "omdsh-dev/DSH-better-sidebar",
@@ -459,7 +459,7 @@
         "end-to-end-encryption",
         "webrtc"
       ],
-      "updatedAt": "2026-12-08T08:04:38.000Z"
+      "updatedAt": "2026-12-08T14:32:58.000Z"
     },
     {
       "id": "lennney/stop-that-shit",
@@ -615,7 +615,7 @@
         "url": "https://github.com/poco-ai/Agentero"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-08T12:49:46.000Z"
+      "updatedAt": "2026-12-08T19:16:41.000Z"
     },
     {
       "id": "oneclickvirt/ecs",
@@ -633,6 +633,34 @@
         "benchmark"
       ],
       "updatedAt": "2026-12-06T11:22:23.000Z"
+    },
+    {
+      "id": "Minglink/dsh-jailbreak-workflow",
+      "name": "@minglink/dsh-jailbreak-workflow",
+      "displayName": "dsh-jailbreak-workflow",
+      "summary": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
+      "repository": {
+        "url": "https://github.com/Minglink/dsh-jailbreak-workflow"
+      },
+      "license": "NOASSERTION",
+      "keywords": [
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-plugins",
+        "dsh-jailbreak-workflow",
+        "workflow",
+        "react-flow",
+        "soft-orchestration",
+        "ai-safety",
+        "llm-security",
+        "red-teaming",
+        "arxiv-research",
+        "mcp-security",
+        "openorigin"
+      ],
+      "updatedAt": "2026-12-08T18:45:58.000Z"
     },
     {
       "id": "sixtysevenlf/dsh-blender-plugin",
@@ -653,35 +681,7 @@
         "skill",
         "modeling"
       ],
-      "updatedAt": "2026-12-08T06:50:57.000Z"
-    },
-    {
-      "id": "Minglink/dsh-jailbreak-workflow",
-      "name": "@minglink/dsh-jailbreak-workflow",
-      "displayName": "dsh-jailbreak-workflow",
-      "summary": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
-      "repository": {
-        "url": "https://github.com/Minglink/dsh-jailbreak-workflow"
-      },
-      "license": "NOASSERTION",
-      "keywords": [
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "dsh-plugins",
-        "dsh-workflow-lite",
-        "workflow",
-        "react-flow",
-        "soft-orchestration",
-        "ai-safety",
-        "llm-security",
-        "red-teaming",
-        "arxiv-research",
-        "mcp-security",
-        "openorigin"
-      ],
-      "updatedAt": "2026-12-08T06:20:04.000Z"
+      "updatedAt": "2026-12-08T18:37:27.000Z"
     },
     {
       "id": "dingminhua/dsh-connect-workbuddy",
@@ -700,7 +700,7 @@
         "model-provider",
         "credits"
       ],
-      "updatedAt": "2026-12-08T11:16:15.000Z"
+      "updatedAt": "2026-12-08T15:18:55.000Z"
     },
     {
       "id": "Jesseovo/last30days-skill-cn",
@@ -775,7 +775,7 @@
         "safety",
         "security"
       ],
-      "updatedAt": "2026-12-08T10:47:34.000Z"
+      "updatedAt": "2026-12-08T16:59:59.000Z"
     },
     {
       "id": "shanliuling/dsh-image-gen",
@@ -880,7 +880,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-08T13:08:33.000Z"
+      "updatedAt": "2026-12-09T00:51:25.000Z"
     },
     {
       "id": "woniuniuniu/dsh-media-desk",
@@ -933,7 +933,7 @@
         "history",
         "search"
       ],
-      "updatedAt": "2026-12-08T12:54:28.000Z"
+      "updatedAt": "2026-12-09T00:40:01.000Z"
     },
     {
       "id": "ADWMC/helm-d",
@@ -1087,6 +1087,17 @@
       "updatedAt": "2026-11-06T07:27:30.000Z"
     },
     {
+      "id": "openartifactsai/open-artifacts",
+      "name": "open-artifacts-workspace",
+      "displayName": "open-artifacts",
+      "summary": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "repository": {
+        "url": "https://github.com/openartifactsai/open-artifacts"
+      },
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-08T22:10:26.000Z"
+    },
+    {
       "id": "ysr666/dsh-vision-router",
       "name": "dsh-vision-router",
       "displayName": "dsh-vision-router",
@@ -1107,18 +1118,7 @@
         "screenshot",
         "plugin"
       ],
-      "updatedAt": "2026-12-08T12:23:44.000Z"
-    },
-    {
-      "id": "openartifactsai/open-artifacts",
-      "name": "open-artifacts-workspace",
-      "displayName": "open-artifacts",
-      "summary": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-      "repository": {
-        "url": "https://github.com/openartifactsai/open-artifacts"
-      },
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-08T08:02:22.000Z"
+      "updatedAt": "2026-12-08T16:43:08.000Z"
     },
     {
       "id": "op7418/dsh-guizang-design",
@@ -1181,7 +1181,7 @@
         "byterover",
         "supermemory"
       ],
-      "updatedAt": "2026-12-08T06:40:43.000Z"
+      "updatedAt": "2026-12-08T18:39:05.000Z"
     },
     {
       "id": "agentrq/agentrq",
@@ -1192,7 +1192,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-08T09:39:57.000Z"
+      "updatedAt": "2026-12-08T23:12:36.000Z"
     },
     {
       "id": "ZSeven-W/dsh-game-studio",
@@ -1221,17 +1221,6 @@
       "updatedAt": "2026-12-04T10:31:18.000Z"
     },
     {
-      "id": "TencentCloudBase/CloudBase-AI-Toolkit",
-      "name": "cloudbase-ai-toolkit",
-      "displayName": "CloudBase-AI-Toolkit",
-      "summary": "Backend for AI Agents — Database, Auth, Functions,Storage,Hosting via Plugin, Skills & MCP.",
-      "repository": {
-        "url": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-12-08T13:06:54.000Z"
-    },
-    {
       "id": "liangmianya/dsh-synapse",
       "name": "dsh-synapse",
       "displayName": "dsh-synapse",
@@ -1241,6 +1230,17 @@
       },
       "license": "MIT",
       "updatedAt": "2026-11-29T17:48:09.000Z"
+    },
+    {
+      "id": "TencentCloudBase/CloudBase-AI-Toolkit",
+      "name": "cloudbase-ai-toolkit",
+      "displayName": "CloudBase-AI-Toolkit",
+      "summary": "Backend for AI Agents — Database, Auth, Functions,Storage,Hosting via Plugin, Skills & MCP.",
+      "repository": {
+        "url": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-12-08T13:34:53.000Z"
     },
     {
       "id": "beiyege-01/dsh-voice-ai-girlfriend",
@@ -1310,7 +1310,7 @@
         "uia",
         "desktop-automation"
       ],
-      "updatedAt": "2026-12-07T18:37:57.000Z"
+      "updatedAt": "2026-12-08T17:28:09.000Z"
     },
     {
       "id": "liustack/modsearch",
@@ -1371,7 +1371,7 @@
         "mobile",
         "https"
       ],
-      "updatedAt": "2026-12-08T13:11:16.000Z"
+      "updatedAt": "2026-12-08T18:36:57.000Z"
     },
     {
       "id": "Electricitysheep/dsh-handbook",
@@ -1509,28 +1509,6 @@
       "updatedAt": "2026-11-22T05:26:02.000Z"
     },
     {
-      "id": "Aisland-SJL/dsh-worktable",
-      "name": "Aisland-SJL/dsh-worktable",
-      "displayName": "dsh-worktable",
-      "summary": "🖥️ Agent-project workbench for DeepSeek Harness — sidebar app drawer + dockable split workspace + a live control room watching every project.",
-      "repository": {
-        "url": "https://github.com/Aisland-SJL/dsh-worktable"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-11-19T18:15:10.000Z"
-    },
-    {
-      "id": "c3cvld7aag/fujiang-dsh",
-      "name": "fujiang-armor",
-      "displayName": "fujiang-dsh",
-      "summary": "富江DSH完美破甲｜富江破甲 DSH 本地插件，内置提示词规则，支持 Windows 一键安装、环境自动准备与一键卸载，全中文使用说明。",
-      "repository": {
-        "url": "https://github.com/c3cvld7aag/fujiang-dsh"
-      },
-      "license": "NOASSERTION",
-      "updatedAt": "2026-10-03T16:29:47.000Z"
-    },
-    {
       "id": "kingcharleslzy-ai/DSH-Spicy",
       "name": "dsh-qwen-studio",
       "displayName": "DSH-Spicy",
@@ -1570,6 +1548,28 @@
       "updatedAt": "2026-11-13T18:57:12.000Z"
     },
     {
+      "id": "Aisland-SJL/dsh-worktable",
+      "name": "Aisland-SJL/dsh-worktable",
+      "displayName": "dsh-worktable",
+      "summary": "🖥️ Agent-project workbench for DeepSeek Harness — sidebar app drawer + dockable split workspace + a live control room watching every project.",
+      "repository": {
+        "url": "https://github.com/Aisland-SJL/dsh-worktable"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-11-19T18:15:10.000Z"
+    },
+    {
+      "id": "c3cvld7aag/fujiang-dsh",
+      "name": "fujiang-armor",
+      "displayName": "fujiang-dsh",
+      "summary": "富江DSH完美破甲｜富江破甲 DSH 本地插件，内置提示词规则，支持 Windows 一键安装、环境自动准备与一键卸载，全中文使用说明。",
+      "repository": {
+        "url": "https://github.com/c3cvld7aag/fujiang-dsh"
+      },
+      "license": "NOASSERTION",
+      "updatedAt": "2026-10-03T16:29:47.000Z"
+    },
+    {
       "id": "6shenhonghong9/dsh-startup-screen",
       "name": "dsh-startup-screen",
       "displayName": "dsh-startup-screen",
@@ -1590,17 +1590,6 @@
       "updatedAt": "2026-11-18T09:17:18.000Z"
     },
     {
-      "id": "Clarklevis1995/dsh-mobile",
-      "name": "Clarklevis1995/dsh-mobile",
-      "displayName": "dsh-mobile",
-      "summary": "DeepSeek Harness Mobile 是一个面向 DeepSeek Harness 的原生移动端客户端。它通过 dsh-plugin-mobile-gateway 与 Harness 建立 WebSocket 连接，将工作区、会话、实时回复和 Agent 执行轨迹带到 iPhone，同时延续 DeepSeek WebUI 克制、清晰的视觉语言",
-      "repository": {
-        "url": "https://github.com/Clarklevis1995/dsh-mobile"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-12-05T03:38:10.000Z"
-    },
-    {
       "id": "zenstory-ai/oh-story-dsh",
       "name": "oh-story-dsh",
       "displayName": "oh-story-dsh",
@@ -1610,6 +1599,17 @@
       },
       "license": "MIT",
       "updatedAt": "2026-12-08T03:19:08.000Z"
+    },
+    {
+      "id": "Clarklevis1995/dsh-mobile",
+      "name": "Clarklevis1995/dsh-mobile",
+      "displayName": "dsh-mobile",
+      "summary": "DeepSeek Harness Mobile 是一个面向 DeepSeek Harness 的原生移动端客户端。它通过 dsh-plugin-mobile-gateway 与 Harness 建立 WebSocket 连接，将工作区、会话、实时回复和 Agent 执行轨迹带到 iPhone，同时延续 DeepSeek WebUI 克制、清晰的视觉语言",
+      "repository": {
+        "url": "https://github.com/Clarklevis1995/dsh-mobile"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-12-05T03:38:10.000Z"
     },
     {
       "id": "ZXEB/dsh-purge",
@@ -1633,7 +1633,7 @@
         "settings",
         "agent"
       ],
-      "updatedAt": "2026-12-01T14:12:26.000Z"
+      "updatedAt": "2026-12-08T14:57:05.000Z"
     },
     {
       "id": "SAOS-3624/dsh-see-now",
@@ -1676,24 +1676,7 @@
         "knowledge-graph",
         "research-tool"
       ],
-      "updatedAt": "2026-12-05T18:07:59.000Z"
-    },
-    {
-      "id": "aureth-labs/dsh-aurabot-qq",
-      "name": "dsh-aurabot-qq",
-      "displayName": "dsh-aurabot-qq",
-      "summary": "让 DeepSeek Harness 里的 AI 以「大肥鱼」住进 QQ：会聊天、发表情、发语音、记事、发空间、刷 B 站、唱歌。功能都是模块，能开关、能自己写，还能从模块市场装更多（SnowLuma / OneBot v11）。",
-      "repository": {
-        "url": "https://github.com/aureth-labs/dsh-aurabot-qq"
-      },
-      "license": "MIT",
-      "keywords": [
-        "deepseek-harness",
-        "dsh-plugin",
-        "qq",
-        "onebot"
-      ],
-      "updatedAt": "2026-12-08T11:57:01.000Z"
+      "updatedAt": "2026-12-08T23:20:57.000Z"
     },
     {
       "id": "WNLUO/dsh-mobile-plugin",
@@ -1720,7 +1703,24 @@
         "android",
         "ios"
       ],
-      "updatedAt": "2026-12-08T13:09:35.000Z"
+      "updatedAt": "2026-12-08T19:57:24.000Z"
+    },
+    {
+      "id": "aureth-labs/dsh-aurabot-qq",
+      "name": "dsh-aurabot-qq",
+      "displayName": "dsh-aurabot-qq",
+      "summary": "让 DeepSeek Harness 里的 AI 以「大肥鱼」住进 QQ：会聊天、发表情、发语音、记事、发空间、刷 B 站、唱歌。功能都是模块，能开关、能自己写，还能从模块市场装更多（SnowLuma / OneBot v11）。",
+      "repository": {
+        "url": "https://github.com/aureth-labs/dsh-aurabot-qq"
+      },
+      "license": "MIT",
+      "keywords": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "qq",
+        "onebot"
+      ],
+      "updatedAt": "2026-12-08T14:08:30.000Z"
     },
     {
       "id": "Han-1413141/dsh-cost-meter",
@@ -1747,7 +1747,7 @@
         "en",
         "language"
       ],
-      "updatedAt": "2026-12-07T10:32:26.000Z"
+      "updatedAt": "2026-12-09T00:52:49.000Z"
     },
     {
       "id": "Nwflower/dsh-claude-style",
@@ -1774,7 +1774,7 @@
       "categories": [
         "skin"
       ],
-      "updatedAt": "2026-12-08T11:48:38.000Z"
+      "updatedAt": "2026-12-08T14:19:22.000Z"
     },
     {
       "id": "dream-num/dsh-univer-office",
@@ -1794,7 +1794,7 @@
         "preview",
         "worktree"
       ],
-      "updatedAt": "2026-12-07T09:28:04.000Z"
+      "updatedAt": "2026-12-08T16:10:23.000Z"
     },
     {
       "id": "myYangyunfan/dsh_desktop",
@@ -1823,7 +1823,7 @@
         "agent-memory",
         "dsh-plugin"
       ],
-      "updatedAt": "2026-11-23T13:11:19.000Z"
+      "updatedAt": "2026-12-08T20:15:10.000Z"
     },
     {
       "id": "Nagi-ovo/dsh-ads",
