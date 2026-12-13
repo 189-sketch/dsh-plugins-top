@@ -10,7 +10,7 @@
         "url": "https://github.com/tt-a1i/archify"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T01:26:04.000Z"
+      "updatedAt": "2026-12-13T06:20:34.000Z"
     },
     {
       "id": "Ebony-Vinyl/dsh-our-free-model",
@@ -27,7 +27,7 @@
         "free-model",
         "llm-provider"
       ],
-      "updatedAt": "2026-12-13T02:04:05.000Z"
+      "updatedAt": "2026-12-13T15:32:58.000Z"
     },
     {
       "id": "tw93/Mole",
@@ -38,7 +38,7 @@
         "url": "https://github.com/tw93/Mole"
       },
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-13T00:06:20.000Z"
+      "updatedAt": "2026-12-13T12:08:16.000Z"
     },
     {
       "id": "alchaincyf/nuwa-skill",
@@ -92,7 +92,7 @@
         "context",
         "observation"
       ],
-      "updatedAt": "2026-12-13T01:44:29.000Z"
+      "updatedAt": "2026-12-13T14:04:46.000Z"
     },
     {
       "id": "awesome-dsh-plugin/awesome-dsh-plugin",
@@ -111,7 +111,7 @@
         "deepseek-harness",
         "deepseek"
       ],
-      "updatedAt": "2026-12-12T22:53:09.000Z"
+      "updatedAt": "2026-12-13T15:12:25.000Z"
     },
     {
       "id": "kingcharleslzy-ai/dsh-purge",
@@ -160,7 +160,7 @@
         "market",
         "plugin-manager"
       ],
-      "updatedAt": "2026-12-12T18:17:10.000Z"
+      "updatedAt": "2026-12-13T15:45:43.000Z"
     },
     {
       "id": "MemTensor/MemOS",
@@ -182,7 +182,7 @@
         "url": "https://github.com/Tencent/BrowserSkill"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-11T12:38:55.000Z"
+      "updatedAt": "2026-12-13T13:18:19.000Z"
     },
     {
       "id": "superdesigndev/treg",
@@ -203,7 +203,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-12-13T01:51:45.000Z"
+      "updatedAt": "2026-12-13T14:45:43.000Z"
     },
     {
       "id": "zhu1090093659/dsh-web",
@@ -214,7 +214,7 @@
         "url": "https://github.com/zhu1090093659/dsh-web"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-12T11:58:53.000Z"
+      "updatedAt": "2026-12-13T12:11:32.000Z"
     },
     {
       "id": "elysia395/dsh-wallpaper-engine",
@@ -234,7 +234,7 @@
         "theme",
         "background"
       ],
-      "updatedAt": "2026-12-12T08:22:09.000Z"
+      "updatedAt": "2026-12-13T12:44:35.000Z"
     },
     {
       "id": "ccch1mneyyy/dsh-TUI",
@@ -259,7 +259,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-13T01:54:43.000Z"
+      "updatedAt": "2026-12-13T15:24:59.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -270,7 +270,7 @@
         "url": "https://github.com/plastic-labs/honcho"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-11T21:09:12.000Z"
+      "updatedAt": "2026-12-13T06:30:22.000Z"
     },
     {
       "id": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
@@ -302,28 +302,6 @@
       "updatedAt": "2026-12-12T04:45:15.000Z"
     },
     {
-      "id": "yjh051108/dsh-routing-suite",
-      "name": "@dsh-external/dsh-super-injector",
-      "displayName": "dsh-routing-suite",
-      "summary": "dsh-routing-suite — injector + router-standard kit: install the runtime injector first, then the task-aware reasoning-mode router preset (measured P1-P23).",
-      "repository": {
-        "url": "https://github.com/yjh051108/dsh-routing-suite"
-      },
-      "license": "MIT",
-      "keywords": [
-        "dsh",
-        "dsh-plugin",
-        "deepseek-harness",
-        "injector",
-        "super-injector",
-        "preset",
-        "router-standard",
-        "cordis",
-        "progressive-disclosure"
-      ],
-      "updatedAt": "2026-09-18T23:10:58.000Z"
-    },
-    {
       "id": "mmparko/dsh-purge",
       "name": "dsh-purge",
       "displayName": "dsh-purge",
@@ -348,6 +326,28 @@
         "agent"
       ],
       "updatedAt": "2026-10-13T05:50:46.000Z"
+    },
+    {
+      "id": "yjh051108/dsh-routing-suite",
+      "name": "@dsh-external/dsh-super-injector",
+      "displayName": "dsh-routing-suite",
+      "summary": "dsh-routing-suite — injector + router-standard kit: install the runtime injector first, then the task-aware reasoning-mode router preset (measured P1-P23).",
+      "repository": {
+        "url": "https://github.com/yjh051108/dsh-routing-suite"
+      },
+      "license": "MIT",
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "injector",
+        "super-injector",
+        "preset",
+        "router-standard",
+        "cordis",
+        "progressive-disclosure"
+      ],
+      "updatedAt": "2026-09-18T23:10:58.000Z"
     },
     {
       "id": "QingYunA/answer-me-with-html",
@@ -384,7 +384,7 @@
         "deepseek-harness",
         "repository-tools"
       ],
-      "updatedAt": "2026-12-12T05:54:35.000Z"
+      "updatedAt": "2026-12-13T05:02:14.000Z"
     },
     {
       "id": "bowenliang123/dsh-context",
@@ -404,18 +404,18 @@
         "token",
         "ui"
       ],
-      "updatedAt": "2026-12-13T02:03:17.000Z"
+      "updatedAt": "2026-12-13T07:40:20.000Z"
     },
     {
       "id": "omdsh-dev/DSH-better-sidebar",
       "name": "dsh-better-sidebar",
       "displayName": "DSH-better-sidebar",
-      "summary": "开放的侧边栏底座，支持三方拓展注册新侧边栏页面。内置文件渲染编辑/终端/侧边对话/Git/子代理页面 ｜ Open sidebar foundation, supports third-party extensions to register new sidebar pages. Built-in file rendering/editing, terminal, side chat, Git, and sub-agent pages.",
+      "summary": "真正更好用的 DeepSeek Harness 侧边栏——开箱即用的全能开发工作台，高度可自定义 ｜ A genuinely better sidebar for DeepSeek Harness — an out-of-the-box, deeply customizable dev workbench.",
       "repository": {
         "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-12T17:45:37.000Z"
+      "updatedAt": "2026-12-13T09:09:29.000Z"
     },
     {
       "id": "liustack/modlens",
@@ -459,7 +459,7 @@
         "end-to-end-encryption",
         "webrtc"
       ],
-      "updatedAt": "2026-12-12T20:48:14.000Z"
+      "updatedAt": "2026-12-13T13:55:34.000Z"
     },
     {
       "id": "lennney/stop-that-shit",
@@ -506,7 +506,7 @@
         "matrix",
         "ai-office"
       ],
-      "updatedAt": "2026-12-12T19:21:46.000Z"
+      "updatedAt": "2026-12-13T05:39:00.000Z"
     },
     {
       "id": "agentscope-ai/ReMe",
@@ -517,7 +517,7 @@
         "url": "https://github.com/agentscope-ai/ReMe"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-12T16:04:09.000Z"
+      "updatedAt": "2026-12-13T14:08:31.000Z"
     },
     {
       "id": "xiaobright/dsh-anchored-standard",
@@ -604,7 +604,7 @@
         "url": "https://github.com/poco-ai/Agentero"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-12T18:14:57.000Z"
+      "updatedAt": "2026-12-13T15:34:18.000Z"
     },
     {
       "id": "Small-tailqwq/dsh-deep-whale",
@@ -615,7 +615,7 @@
         "url": "https://github.com/Small-tailqwq/dsh-deep-whale"
       },
       "license": "NOASSERTION",
-      "updatedAt": "2026-12-01T04:48:13.000Z"
+      "updatedAt": "2026-12-13T09:28:48.000Z"
     },
     {
       "id": "Minglink/dsh-jailbreak-workflow",
@@ -655,7 +655,7 @@
         "goecs",
         "benchmark"
       ],
-      "updatedAt": "2026-12-11T10:35:41.000Z"
+      "updatedAt": "2026-12-13T12:16:48.000Z"
     },
     {
       "id": "dingminhua/dsh-connect-workbuddy",
@@ -674,7 +674,7 @@
         "model-provider",
         "credits"
       ],
-      "updatedAt": "2026-12-12T13:54:50.000Z"
+      "updatedAt": "2026-12-13T06:49:24.000Z"
     },
     {
       "id": "sixtysevenlf/dsh-blender-plugin",
@@ -770,7 +770,7 @@
         "safety",
         "security"
       ],
-      "updatedAt": "2026-12-12T13:58:46.000Z"
+      "updatedAt": "2026-12-13T02:23:54.000Z"
     },
     {
       "id": "Ebony-Vinyl/EAC-design-world",
@@ -814,7 +814,7 @@
         "byok",
         "cordis"
       ],
-      "updatedAt": "2026-12-10T15:11:40.000Z"
+      "updatedAt": "2026-12-13T14:20:03.000Z"
     },
     {
       "id": "DDDMUC/dsh-free-search",
@@ -865,7 +865,7 @@
         "tencent",
         "wsa"
       ],
-      "updatedAt": "2026-12-12T21:55:07.000Z"
+      "updatedAt": "2026-12-13T07:20:33.000Z"
     },
     {
       "id": "flizzywine/dsh-tavern",
@@ -876,7 +876,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-13T02:05:31.000Z"
+      "updatedAt": "2026-12-13T14:01:05.000Z"
     },
     {
       "id": "woniuniuniu/dsh-media-desk",
@@ -940,7 +940,7 @@
         "history",
         "search"
       ],
-      "updatedAt": "2026-12-13T00:25:31.000Z"
+      "updatedAt": "2026-12-13T15:24:05.000Z"
     },
     {
       "id": "Miaotofu01/Study-Mate",
@@ -1009,7 +1009,7 @@
         "url": "https://github.com/openartifactsai/open-artifacts"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-12T19:26:03.000Z"
+      "updatedAt": "2026-12-13T08:41:26.000Z"
     },
     {
       "id": "zhoushoujianwork/easyeda-agent",
@@ -1032,7 +1032,7 @@
         "pcb",
         "mcp"
       ],
-      "updatedAt": "2026-12-12T16:42:27.000Z"
+      "updatedAt": "2026-12-13T13:18:25.000Z"
     },
     {
       "id": "c1overzz/dsh-bili-scroll",
@@ -1114,7 +1114,38 @@
         "screenshot",
         "plugin"
       ],
-      "updatedAt": "2026-12-13T02:03:38.000Z"
+      "updatedAt": "2026-12-13T15:22:29.000Z"
+    },
+    {
+      "id": "liangmianya/dsh-synapse",
+      "name": "dsh-synapse",
+      "displayName": "dsh-synapse",
+      "summary": "A visual, non-linear conversation workspace plugin for DeepSeek Harness ; A canvas-based session explorer and branching workspace for DeepSeek Harness.",
+      "repository": {
+        "url": "https://github.com/liangmianya/dsh-synapse"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-11-29T17:48:09.000Z"
+    },
+    {
+      "id": "op7418/dsh-guizang-design",
+      "name": "dsh-guizang-design",
+      "displayName": "dsh-guizang-design",
+      "summary": "歸藏设计 · DeepSeek Harness 插件：网页 PPT、图文卡片、网页排版、去 AI 味四个 skill，一套设计系统；作品库、内容生产工作流、语气档案",
+      "repository": {
+        "url": "https://github.com/op7418/dsh-guizang-design"
+      },
+      "license": "AGPL-3.0",
+      "keywords": [
+        "dsh-plugin",
+        "deepseek-harness",
+        "dsh",
+        "skills",
+        "ppt",
+        "design-system",
+        "typography"
+      ],
+      "updatedAt": "2026-11-30T05:29:50.000Z"
     },
     {
       "id": "omdsh-dev/dsh-mnemon",
@@ -1157,38 +1188,7 @@
         "byterover",
         "supermemory"
       ],
-      "updatedAt": "2026-12-12T18:43:33.000Z"
-    },
-    {
-      "id": "op7418/dsh-guizang-design",
-      "name": "dsh-guizang-design",
-      "displayName": "dsh-guizang-design",
-      "summary": "歸藏设计 · DeepSeek Harness 插件：网页 PPT、图文卡片、网页排版、去 AI 味四个 skill，一套设计系统；作品库、内容生产工作流、语气档案",
-      "repository": {
-        "url": "https://github.com/op7418/dsh-guizang-design"
-      },
-      "license": "AGPL-3.0",
-      "keywords": [
-        "dsh-plugin",
-        "deepseek-harness",
-        "dsh",
-        "skills",
-        "ppt",
-        "design-system",
-        "typography"
-      ],
-      "updatedAt": "2026-11-30T05:29:50.000Z"
-    },
-    {
-      "id": "liangmianya/dsh-synapse",
-      "name": "dsh-synapse",
-      "displayName": "dsh-synapse",
-      "summary": "A visual, non-linear conversation workspace plugin for DeepSeek Harness ; A canvas-based session explorer and branching workspace for DeepSeek Harness.",
-      "repository": {
-        "url": "https://github.com/liangmianya/dsh-synapse"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-11-29T17:48:09.000Z"
+      "updatedAt": "2026-12-13T07:34:36.000Z"
     },
     {
       "id": "ZSeven-W/dsh-game-studio",
@@ -1225,7 +1225,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-13T01:31:21.000Z"
+      "updatedAt": "2026-12-13T08:48:23.000Z"
     },
     {
       "id": "TencentCloudBase/CloudBase-AI-Toolkit",
@@ -1237,17 +1237,6 @@
       },
       "license": "MIT",
       "updatedAt": "2026-12-12T17:11:30.000Z"
-    },
-    {
-      "id": "beiyege-01/dsh-voice-ai-girlfriend",
-      "name": "beiyege-01/dsh-voice-ai-girlfriend",
-      "displayName": "dsh-voice-ai-girlfriend",
-      "summary": "语音 AI 女友（Voice AI girlfriend for DeepSeek Harness）：Whisper 语音输入 + Qwen3-TTS 声音克隆 + 句子级流式朗读 + 数字人动画窗。插话/排队双模式，说话即打断。",
-      "repository": {
-        "url": "https://github.com/beiyege-01/dsh-voice-ai-girlfriend"
-      },
-      "license": "NOASSERTION",
-      "updatedAt": "2026-11-02T10:49:12.000Z"
     },
     {
       "id": "Yu-tao-Li/dsh-computer-use-win",
@@ -1271,24 +1260,15 @@
       "updatedAt": "2026-12-12T15:48:41.000Z"
     },
     {
-      "id": "superdesigndev/superdesign-skill",
-      "name": "superdesign-dsh",
-      "displayName": "superdesign-skill",
-      "summary": "The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install: npx skills add superdesigndev/superdesign-skill. Powered by superdesign.dev",
+      "id": "beiyege-01/dsh-voice-ai-girlfriend",
+      "name": "beiyege-01/dsh-voice-ai-girlfriend",
+      "displayName": "dsh-voice-ai-girlfriend",
+      "summary": "语音 AI 女友（Voice AI girlfriend for DeepSeek Harness）：Whisper 语音输入 + Qwen3-TTS 声音克隆 + 句子级流式朗读 + 数字人动画窗。插话/排队双模式，说话即打断。",
       "repository": {
-        "url": "https://github.com/superdesigndev/superdesign-skill"
+        "url": "https://github.com/beiyege-01/dsh-voice-ai-girlfriend"
       },
-      "license": "MIT",
-      "keywords": [
-        "dsh-plugin",
-        "deepseek-harness",
-        "design",
-        "ui-design",
-        "presentations",
-        "slide-decks",
-        "infinite-canvas"
-      ],
-      "updatedAt": "2026-08-21T05:23:23.000Z"
+      "license": "NOASSERTION",
+      "updatedAt": "2026-11-02T10:49:12.000Z"
     },
     {
       "id": "omdsh-dev/dsh-genui",
@@ -1307,6 +1287,26 @@
         "ui"
       ],
       "updatedAt": "2026-12-10T02:51:52.000Z"
+    },
+    {
+      "id": "superdesigndev/superdesign-skill",
+      "name": "superdesign-dsh",
+      "displayName": "superdesign-skill",
+      "summary": "The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install: npx skills add superdesigndev/superdesign-skill. Powered by superdesign.dev",
+      "repository": {
+        "url": "https://github.com/superdesigndev/superdesign-skill"
+      },
+      "license": "MIT",
+      "keywords": [
+        "dsh-plugin",
+        "deepseek-harness",
+        "design",
+        "ui-design",
+        "presentations",
+        "slide-decks",
+        "infinite-canvas"
+      ],
+      "updatedAt": "2026-08-21T05:23:23.000Z"
     },
     {
       "id": "LiPu-jpg/Openwrite",
@@ -1373,7 +1373,7 @@
       "id": "fourzkw/dsh-drawai",
       "name": "dsh-drawai",
       "displayName": "dsh-drawai",
-      "summary": "DSH 右侧栏里的可编辑画布 —— 加上让模型直接改图的两个工具",
+      "summary": "🎨 DeepSeek Harness 的 AI 原生视觉创作工作台。与 AI 在同一份可编辑工程中绘图、制作 MG 动画、剪辑视频，支持 SVG、PNG、MP4 和剪映草稿导出。",
       "repository": {
         "url": "https://github.com/fourzkw/dsh-drawai"
       },
@@ -1386,9 +1386,18 @@
         "diagram",
         "drawio",
         "mxfile",
-        "canvas"
+        "canvas",
+        "deepseek-harness",
+        "ai-agent",
+        "ai-drawing",
+        "svg",
+        "motion-graphics",
+        "animation",
+        "remotion",
+        "video-editor",
+        "ai-video"
       ],
-      "updatedAt": "2026-12-12T19:36:35.000Z"
+      "updatedAt": "2026-12-13T10:18:13.000Z"
     },
     {
       "id": "Electricitysheep/dsh-handbook",
@@ -1579,37 +1588,6 @@
       "updatedAt": "2026-12-12T05:05:34.000Z"
     },
     {
-      "id": "Aisland-SJL/dsh-worktable",
-      "name": "Aisland-SJL/dsh-worktable",
-      "displayName": "dsh-worktable",
-      "summary": "🖥️ Agent-project workbench for DeepSeek Harness — sidebar app drawer + dockable split workspace + a live control room watching every project.",
-      "repository": {
-        "url": "https://github.com/Aisland-SJL/dsh-worktable"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-11-19T18:15:10.000Z"
-    },
-    {
-      "id": "6shenhonghong9/dsh-startup-screen",
-      "name": "dsh-startup-screen",
-      "displayName": "dsh-startup-screen",
-      "summary": "DeepSeek Harness 的启动界面与启动动画插件",
-      "repository": {
-        "url": "https://github.com/6shenhonghong9/dsh-startup-screen"
-      },
-      "license": "MIT",
-      "keywords": [
-        "dsh",
-        "dsh-plugin",
-        "deepseek-harness",
-        "deepseek-harness-desktop",
-        "startup",
-        "splash",
-        "boot-animation"
-      ],
-      "updatedAt": "2026-11-18T09:17:18.000Z"
-    },
-    {
       "id": "WNLUO/dsh-mobile-plugin",
       "name": "dsh-mobile-plugin",
       "displayName": "dsh-mobile-plugin",
@@ -1634,7 +1612,38 @@
         "android",
         "ios"
       ],
-      "updatedAt": "2026-12-12T21:04:35.000Z"
+      "updatedAt": "2026-12-13T12:02:54.000Z"
+    },
+    {
+      "id": "Aisland-SJL/dsh-worktable",
+      "name": "Aisland-SJL/dsh-worktable",
+      "displayName": "dsh-worktable",
+      "summary": "🖥️ Agent-project workbench for DeepSeek Harness — sidebar app drawer + dockable split workspace + a live control room watching every project.",
+      "repository": {
+        "url": "https://github.com/Aisland-SJL/dsh-worktable"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-12-13T10:32:17.000Z"
+    },
+    {
+      "id": "6shenhonghong9/dsh-startup-screen",
+      "name": "dsh-startup-screen",
+      "displayName": "dsh-startup-screen",
+      "summary": "DeepSeek Harness 的启动界面与启动动画插件",
+      "repository": {
+        "url": "https://github.com/6shenhonghong9/dsh-startup-screen"
+      },
+      "license": "MIT",
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "deepseek-harness-desktop",
+        "startup",
+        "splash",
+        "boot-animation"
+      ],
+      "updatedAt": "2026-11-18T09:17:18.000Z"
     },
     {
       "id": "zenstory-ai/oh-story-dsh",
@@ -1656,7 +1665,7 @@
         "url": "https://github.com/Clarklevis1995/dsh-mobile"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-09T13:51:00.000Z"
+      "updatedAt": "2026-12-13T13:07:26.000Z"
     },
     {
       "id": "SAOS-3624/dsh-see-now",
@@ -1696,7 +1705,7 @@
         "qq",
         "onebot"
       ],
-      "updatedAt": "2026-12-12T20:09:25.000Z"
+      "updatedAt": "2026-12-13T15:30:21.000Z"
     },
     {
       "id": "chenxiachan/thoughtdag",
@@ -1743,7 +1752,7 @@
       "categories": [
         "skin"
       ],
-      "updatedAt": "2026-12-12T18:04:01.000Z"
+      "updatedAt": "2026-12-13T08:18:58.000Z"
     },
     {
       "id": "Han-1413141/dsh-cost-meter",
@@ -1770,7 +1779,7 @@
         "en",
         "language"
       ],
-      "updatedAt": "2026-12-12T14:00:54.000Z"
+      "updatedAt": "2026-12-13T06:04:19.000Z"
     },
     {
       "id": "dream-num/dsh-univer-office",
