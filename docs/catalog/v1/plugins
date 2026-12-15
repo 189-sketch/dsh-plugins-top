@@ -10,7 +10,7 @@
         "url": "https://github.com/tt-a1i/archify"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-14T05:25:36.000Z"
+      "updatedAt": "2026-12-15T00:11:07.000Z"
     },
     {
       "id": "Ebony-Vinyl/dsh-our-free-model",
@@ -27,7 +27,7 @@
         "free-model",
         "llm-provider"
       ],
-      "updatedAt": "2026-12-14T02:54:10.000Z"
+      "updatedAt": "2026-12-15T04:35:09.000Z"
     },
     {
       "id": "tw93/Mole",
@@ -38,7 +38,7 @@
         "url": "https://github.com/tw93/Mole"
       },
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-14T04:12:00.000Z"
+      "updatedAt": "2026-12-15T04:42:38.000Z"
     },
     {
       "id": "alchaincyf/nuwa-skill",
@@ -92,7 +92,7 @@
         "context",
         "observation"
       ],
-      "updatedAt": "2026-12-14T00:09:53.000Z"
+      "updatedAt": "2026-12-14T23:44:18.000Z"
     },
     {
       "id": "awesome-dsh-plugin/awesome-dsh-plugin",
@@ -111,7 +111,7 @@
         "deepseek-harness",
         "deepseek"
       ],
-      "updatedAt": "2026-12-13T22:56:02.000Z"
+      "updatedAt": "2026-12-14T22:53:25.000Z"
     },
     {
       "id": "kingcharleslzy-ai/dsh-purge",
@@ -140,7 +140,7 @@
         "无限制模式",
         "unrestricted"
       ],
-      "updatedAt": "2026-12-13T00:24:27.000Z"
+      "updatedAt": "2026-12-15T04:20:06.000Z"
     },
     {
       "id": "dsh-market/dsh-market",
@@ -160,7 +160,7 @@
         "market",
         "plugin-manager"
       ],
-      "updatedAt": "2026-12-14T03:55:17.000Z"
+      "updatedAt": "2026-12-14T18:26:01.000Z"
     },
     {
       "id": "MemTensor/MemOS",
@@ -171,7 +171,7 @@
         "url": "https://github.com/MemTensor/MemOS"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-11T03:42:52.000Z"
+      "updatedAt": "2026-12-15T03:37:21.000Z"
     },
     {
       "id": "Tencent/BrowserSkill",
@@ -182,7 +182,7 @@
         "url": "https://github.com/Tencent/BrowserSkill"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-13T17:51:03.000Z"
+      "updatedAt": "2026-12-15T03:21:10.000Z"
     },
     {
       "id": "superdesigndev/treg",
@@ -203,7 +203,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-12-14T06:20:08.000Z"
+      "updatedAt": "2026-12-15T04:40:04.000Z"
     },
     {
       "id": "zhu1090093659/dsh-web",
@@ -214,7 +214,7 @@
         "url": "https://github.com/zhu1090093659/dsh-web"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-14T00:33:33.000Z"
+      "updatedAt": "2026-12-14T17:22:15.000Z"
     },
     {
       "id": "elysia395/dsh-wallpaper-engine",
@@ -234,7 +234,7 @@
         "theme",
         "background"
       ],
-      "updatedAt": "2026-12-13T12:44:35.000Z"
+      "updatedAt": "2026-12-14T17:05:08.000Z"
     },
     {
       "id": "ccch1mneyyy/dsh-TUI",
@@ -259,7 +259,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-14T06:20:57.000Z"
+      "updatedAt": "2026-12-15T03:53:55.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -270,7 +270,7 @@
         "url": "https://github.com/plastic-labs/honcho"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-13T17:48:07.000Z"
+      "updatedAt": "2026-12-14T22:44:23.000Z"
     },
     {
       "id": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
@@ -367,7 +367,7 @@
         "diagram",
         "ste100"
       ],
-      "updatedAt": "2026-12-14T04:11:23.000Z"
+      "updatedAt": "2026-12-15T02:08:15.000Z"
     },
     {
       "id": "T-Auto/dsh-ops",
@@ -384,7 +384,7 @@
         "deepseek-harness",
         "repository-tools"
       ],
-      "updatedAt": "2026-12-13T05:02:14.000Z"
+      "updatedAt": "2026-12-14T15:44:52.000Z"
     },
     {
       "id": "bowenliang123/dsh-context",
@@ -404,7 +404,7 @@
         "token",
         "ui"
       ],
-      "updatedAt": "2026-12-13T16:42:56.000Z"
+      "updatedAt": "2026-12-14T17:51:23.000Z"
     },
     {
       "id": "omdsh-dev/DSH-better-sidebar",
@@ -459,7 +459,7 @@
         "end-to-end-encryption",
         "webrtc"
       ],
-      "updatedAt": "2026-12-14T03:39:22.000Z"
+      "updatedAt": "2026-12-14T18:03:03.000Z"
     },
     {
       "id": "lennney/stop-that-shit",
@@ -473,7 +473,7 @@
       "keywords": [
         "pi-package"
       ],
-      "updatedAt": "2026-12-12T17:54:35.000Z"
+      "updatedAt": "2026-12-15T01:13:09.000Z"
     },
     {
       "id": "xmanrui/dsh-im",
@@ -506,7 +506,7 @@
         "matrix",
         "ai-office"
       ],
-      "updatedAt": "2026-12-14T03:29:17.000Z"
+      "updatedAt": "2026-12-14T18:32:26.000Z"
     },
     {
       "id": "agentscope-ai/ReMe",
@@ -517,18 +517,7 @@
         "url": "https://github.com/agentscope-ai/ReMe"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-14T03:22:20.000Z"
-    },
-    {
-      "id": "xiaobright/dsh-anchored-standard",
-      "name": "dsh-anchored-standard",
-      "displayName": "dsh-anchored-standard",
-      "summary": "Two-phase DeepSeek Harness preset: Minimal-aligned bootstrap, then full Standard tools (Project2 98/99)",
-      "repository": {
-        "url": "https://github.com/xiaobright/dsh-anchored-standard"
-      },
-      "license": "NOASSERTION",
-      "updatedAt": "2026-10-21T16:32:08.000Z"
+      "updatedAt": "2026-12-15T01:34:09.000Z"
     },
     {
       "id": "helloHub1212/dsh-windows-mcp",
@@ -552,7 +541,18 @@
         "ui-automation",
         "screenshot"
       ],
-      "updatedAt": "2026-12-12T11:27:30.000Z"
+      "updatedAt": "2026-12-14T13:42:39.000Z"
+    },
+    {
+      "id": "xiaobright/dsh-anchored-standard",
+      "name": "dsh-anchored-standard",
+      "displayName": "dsh-anchored-standard",
+      "summary": "Two-phase DeepSeek Harness preset: Minimal-aligned bootstrap, then full Standard tools (Project2 98/99)",
+      "repository": {
+        "url": "https://github.com/xiaobright/dsh-anchored-standard"
+      },
+      "license": "NOASSERTION",
+      "updatedAt": "2026-10-21T16:32:08.000Z"
     },
     {
       "id": "shaobeichen/dsh-pocket",
@@ -604,7 +604,7 @@
         "url": "https://github.com/poco-ai/Agentero"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-14T04:19:35.000Z"
+      "updatedAt": "2026-12-15T03:13:16.000Z"
     },
     {
       "id": "Small-tailqwq/dsh-deep-whale",
@@ -615,7 +615,7 @@
         "url": "https://github.com/Small-tailqwq/dsh-deep-whale"
       },
       "license": "NOASSERTION",
-      "updatedAt": "2026-12-14T03:08:06.000Z"
+      "updatedAt": "2026-12-15T04:33:43.000Z"
     },
     {
       "id": "Minglink/dsh-jailbreak-workflow",
@@ -655,7 +655,7 @@
         "goecs",
         "benchmark"
       ],
-      "updatedAt": "2026-12-13T12:16:48.000Z"
+      "updatedAt": "2026-12-15T02:22:59.000Z"
     },
     {
       "id": "dingminhua/dsh-connect-workbuddy",
@@ -674,7 +674,7 @@
         "model-provider",
         "credits"
       ],
-      "updatedAt": "2026-12-13T17:42:34.000Z"
+      "updatedAt": "2026-12-14T15:17:18.000Z"
     },
     {
       "id": "sixtysevenlf/dsh-blender-plugin",
@@ -695,7 +695,7 @@
         "skill",
         "modeling"
       ],
-      "updatedAt": "2026-12-14T01:51:54.000Z"
+      "updatedAt": "2026-12-14T18:03:47.000Z"
     },
     {
       "id": "Jesseovo/last30days-skill-cn",
@@ -731,7 +731,7 @@
         "url": "https://github.com/zhuyansen/new-term-radar"
       },
       "license": "MIT",
-      "updatedAt": "2026-11-26T09:50:42.000Z"
+      "updatedAt": "2026-12-14T07:05:05.000Z"
     },
     {
       "id": "Devin-AXIS/deepseek-design",
@@ -770,7 +770,7 @@
         "safety",
         "security"
       ],
-      "updatedAt": "2026-12-13T02:23:54.000Z"
+      "updatedAt": "2026-12-14T11:47:59.000Z"
     },
     {
       "id": "Ebony-Vinyl/EAC-design-world",
@@ -814,7 +814,7 @@
         "byok",
         "cordis"
       ],
-      "updatedAt": "2026-12-14T05:29:18.000Z"
+      "updatedAt": "2026-12-15T00:30:24.000Z"
     },
     {
       "id": "DDDMUC/dsh-free-search",
@@ -866,7 +866,7 @@
         "tencent",
         "wsa"
       ],
-      "updatedAt": "2026-12-13T18:12:39.000Z"
+      "updatedAt": "2026-12-15T03:43:00.000Z"
     },
     {
       "id": "flizzywine/dsh-tavern",
@@ -877,7 +877,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-14T06:04:41.000Z"
+      "updatedAt": "2026-12-15T04:10:54.000Z"
     },
     {
       "id": "woniuniuniu/dsh-media-desk",
@@ -893,18 +893,7 @@
         "deepseek-harness",
         "dsh-plugin"
       ],
-      "updatedAt": "2026-11-18T14:29:36.000Z"
-    },
-    {
-      "id": "ADWMC/helm-d",
-      "name": "helmd",
-      "displayName": "helm-d",
-      "summary": "DeepSeek Harness 破甲一体化安全分析插件：Android · Web · Native · Protocol · Malware · AI-Security 全领域聚合（9 bundle + 1 preset）",
-      "repository": {
-        "url": "https://github.com/ADWMC/helm-d"
-      },
-      "license": "AGPL-3.0",
-      "updatedAt": "2026-12-11T12:29:40.000Z"
+      "updatedAt": "2026-12-14T17:42:11.000Z"
     },
     {
       "id": "vshulcz/deja-vu",
@@ -941,7 +930,18 @@
         "history",
         "search"
       ],
-      "updatedAt": "2026-12-13T21:10:50.000Z"
+      "updatedAt": "2026-12-14T20:20:21.000Z"
+    },
+    {
+      "id": "ADWMC/helm-d",
+      "name": "helmd",
+      "displayName": "helm-d",
+      "summary": "DeepSeek Harness 破甲一体化安全分析插件：Android · Web · Native · Protocol · Malware · AI-Security 全领域聚合（9 bundle + 1 preset）",
+      "repository": {
+        "url": "https://github.com/ADWMC/helm-d"
+      },
+      "license": "AGPL-3.0",
+      "updatedAt": "2026-12-14T14:44:29.000Z"
     },
     {
       "id": "Miaotofu01/Study-Mate",
@@ -1010,7 +1010,7 @@
         "url": "https://github.com/openartifactsai/open-artifacts"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T08:41:26.000Z"
+      "updatedAt": "2026-12-15T04:20:30.000Z"
     },
     {
       "id": "zhoushoujianwork/easyeda-agent",
@@ -1033,7 +1033,7 @@
         "pcb",
         "mcp"
       ],
-      "updatedAt": "2026-12-14T02:19:01.000Z"
+      "updatedAt": "2026-12-15T02:23:35.000Z"
     },
     {
       "id": "c1overzz/dsh-bili-scroll",
@@ -1115,7 +1115,7 @@
         "screenshot",
         "plugin"
       ],
-      "updatedAt": "2026-12-13T15:22:29.000Z"
+      "updatedAt": "2026-12-14T14:24:24.000Z"
     },
     {
       "id": "liangmianya/dsh-synapse",
@@ -1127,6 +1127,26 @@
       },
       "license": "MIT",
       "updatedAt": "2026-11-29T17:48:09.000Z"
+    },
+    {
+      "id": "op7418/dsh-guizang-design",
+      "name": "dsh-guizang-design",
+      "displayName": "dsh-guizang-design",
+      "summary": "歸藏设计 · DeepSeek Harness 插件：网页 PPT、图文卡片、网页排版、去 AI 味四个 skill，一套设计系统；作品库、内容生产工作流、语气档案",
+      "repository": {
+        "url": "https://github.com/op7418/dsh-guizang-design"
+      },
+      "license": "AGPL-3.0",
+      "keywords": [
+        "dsh-plugin",
+        "deepseek-harness",
+        "dsh",
+        "skills",
+        "ppt",
+        "design-system",
+        "typography"
+      ],
+      "updatedAt": "2026-11-30T05:29:50.000Z"
     },
     {
       "id": "omdsh-dev/dsh-mnemon",
@@ -1169,27 +1189,7 @@
         "byterover",
         "supermemory"
       ],
-      "updatedAt": "2026-12-13T18:34:26.000Z"
-    },
-    {
-      "id": "op7418/dsh-guizang-design",
-      "name": "dsh-guizang-design",
-      "displayName": "dsh-guizang-design",
-      "summary": "歸藏设计 · DeepSeek Harness 插件：网页 PPT、图文卡片、网页排版、去 AI 味四个 skill，一套设计系统；作品库、内容生产工作流、语气档案",
-      "repository": {
-        "url": "https://github.com/op7418/dsh-guizang-design"
-      },
-      "license": "AGPL-3.0",
-      "keywords": [
-        "dsh-plugin",
-        "deepseek-harness",
-        "dsh",
-        "skills",
-        "ppt",
-        "design-system",
-        "typography"
-      ],
-      "updatedAt": "2026-11-30T05:29:50.000Z"
+      "updatedAt": "2026-12-15T02:01:57.000Z"
     },
     {
       "id": "ZSeven-W/dsh-game-studio",
@@ -1226,7 +1226,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-14T06:11:37.000Z"
+      "updatedAt": "2026-12-15T04:36:49.000Z"
     },
     {
       "id": "TencentCloudBase/CloudBase-AI-Toolkit",
@@ -1237,7 +1237,7 @@
         "url": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-14T03:55:06.000Z"
+      "updatedAt": "2026-12-15T03:59:27.000Z"
     },
     {
       "id": "Yu-tao-Li/dsh-computer-use-win",
@@ -1258,7 +1258,7 @@
         "uia",
         "desktop-automation"
       ],
-      "updatedAt": "2026-12-14T04:42:21.000Z"
+      "updatedAt": "2026-12-14T10:04:34.000Z"
     },
     {
       "id": "beiyege-01/dsh-voice-ai-girlfriend",
@@ -1287,7 +1287,7 @@
         "plugin",
         "ui"
       ],
-      "updatedAt": "2026-12-10T02:51:52.000Z"
+      "updatedAt": "2026-12-14T22:41:31.000Z"
     },
     {
       "id": "superdesigndev/superdesign-skill",
@@ -1368,7 +1368,7 @@
         "mobile",
         "https"
       ],
-      "updatedAt": "2026-12-14T05:02:15.000Z"
+      "updatedAt": "2026-12-14T13:15:55.000Z"
     },
     {
       "id": "fourzkw/dsh-drawai",
@@ -1411,17 +1411,6 @@
       "updatedAt": "2026-11-04T12:55:07.000Z"
     },
     {
-      "id": "Alice-Marx/dsh-model-router",
-      "name": "@ljwei-stak/dsh-model-route-bot",
-      "displayName": "dsh-model-router",
-      "summary": "Model Router and Bot plugin for DeepSeek Harness",
-      "repository": {
-        "url": "https://github.com/Alice-Marx/dsh-model-router"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-12-10T10:36:19.000Z"
-    },
-    {
       "id": "kingcharleslzy-ai/DSH-Spicy",
       "name": "dsh-qwen-studio",
       "displayName": "DSH-Spicy",
@@ -1461,6 +1450,17 @@
       "updatedAt": "2026-11-13T18:57:12.000Z"
     },
     {
+      "id": "Alice-Marx/dsh-model-router",
+      "name": "@ljwei-stak/dsh-model-route-bot",
+      "displayName": "dsh-model-router",
+      "summary": "Model Router and Bot plugin for DeepSeek Harness",
+      "repository": {
+        "url": "https://github.com/Alice-Marx/dsh-model-router"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-12-10T10:36:19.000Z"
+    },
+    {
       "id": "csyangwen/dsh-memory-evolve",
       "name": "dsh-memory-evolve",
       "displayName": "dsh-memory-evolve",
@@ -1470,6 +1470,45 @@
       },
       "license": "MIT",
       "updatedAt": "2026-10-29T14:45:44.000Z"
+    },
+    {
+      "id": "ZXEB/dsh-purge",
+      "name": "dsh-purge",
+      "displayName": "dsh-purge",
+      "summary": "DeepSeek Harness 本地运行时适配与提示词管理插件（dsh-purge），支持官方 Web 与桌面端，已适配至 dsh 0.2.2-rc.5。",
+      "repository": {
+        "url": "https://github.com/ZXEB/dsh-purge"
+      },
+      "license": "MIT",
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "dsh-plugins",
+        "deepseek-harness",
+        "harness",
+        "compatibility",
+        "patch",
+        "policy",
+        "prompt-segments",
+        "settings",
+        "agent"
+      ],
+      "updatedAt": "2026-12-12T05:05:34.000Z"
+    },
+    {
+      "id": "keli-wen/agy-staff",
+      "name": "agy-staff",
+      "displayName": "agy-staff",
+      "summary": "Hire Google's Antigravity CLI (agy) as a fast Gemini staffer for Claude Code, OpenAI Codex, and DeepSeek Harness.",
+      "repository": {
+        "url": "https://github.com/keli-wen/agy-staff"
+      },
+      "license": "MIT",
+      "keywords": [
+        "pi-package",
+        "opencode-plugin"
+      ],
+      "updatedAt": "2026-12-03T15:53:49.000Z"
     },
     {
       "id": "SeaOf0/dsh-redteam-model",
@@ -1492,19 +1531,15 @@
       "updatedAt": "2026-10-27T02:05:14.000Z"
     },
     {
-      "id": "keli-wen/agy-staff",
-      "name": "agy-staff",
-      "displayName": "agy-staff",
-      "summary": "Hire Google's Antigravity CLI (agy) as a fast Gemini staffer for Claude Code, OpenAI Codex, and DeepSeek Harness.",
+      "id": "c3cvld7aag/fujiang-dsh",
+      "name": "fujiang-armor",
+      "displayName": "fujiang-dsh",
+      "summary": "富江DSH完美破甲｜富江破甲 DSH 本地插件，内置提示词规则，支持 Windows 一键安装、环境自动准备与一键卸载，全中文使用说明。",
       "repository": {
-        "url": "https://github.com/keli-wen/agy-staff"
+        "url": "https://github.com/c3cvld7aag/fujiang-dsh"
       },
-      "license": "MIT",
-      "keywords": [
-        "pi-package",
-        "opencode-plugin"
-      ],
-      "updatedAt": "2026-12-03T15:53:49.000Z"
+      "license": "NOASSERTION",
+      "updatedAt": "2026-10-03T16:29:47.000Z"
     },
     {
       "id": "Anionex/dsh-vision-toolkit",
@@ -1533,62 +1568,6 @@
       "updatedAt": "2026-11-29T06:28:25.000Z"
     },
     {
-      "id": "c3cvld7aag/fujiang-dsh",
-      "name": "fujiang-armor",
-      "displayName": "fujiang-dsh",
-      "summary": "富江DSH完美破甲｜富江破甲 DSH 本地插件，内置提示词规则，支持 Windows 一键安装、环境自动准备与一键卸载，全中文使用说明。",
-      "repository": {
-        "url": "https://github.com/c3cvld7aag/fujiang-dsh"
-      },
-      "license": "NOASSERTION",
-      "updatedAt": "2026-10-03T16:29:47.000Z"
-    },
-    {
-      "id": "toby-bridges/api-relay-audit",
-      "name": "dsh-api-relay-audit",
-      "displayName": "api-relay-audit",
-      "summary": "Local security audit for AI API relays and LLM proxies: detects prompt injection, model substitution, tool-call rewriting, SSE anomalies, error leakage, and Web3 wallet risks. Website: https://apirelayaudit.com",
-      "repository": {
-        "url": "https://github.com/toby-bridges/api-relay-audit"
-      },
-      "license": "AGPL-3.0",
-      "updatedAt": "2026-12-12T10:28:28.000Z"
-    },
-    {
-      "id": "ZXEB/dsh-purge",
-      "name": "dsh-purge",
-      "displayName": "dsh-purge",
-      "summary": "DeepSeek Harness 本地运行时适配与提示词管理插件（dsh-purge），支持官方 Web 与桌面端，已适配至 dsh 0.2.2-rc.5。",
-      "repository": {
-        "url": "https://github.com/ZXEB/dsh-purge"
-      },
-      "license": "MIT",
-      "keywords": [
-        "dsh",
-        "dsh-plugin",
-        "dsh-plugins",
-        "deepseek-harness",
-        "harness",
-        "compatibility",
-        "patch",
-        "policy",
-        "prompt-segments",
-        "settings",
-        "agent"
-      ],
-      "updatedAt": "2026-12-12T05:05:34.000Z"
-    },
-    {
-      "id": "mindscale-noah/MindMemOS",
-      "name": "mindscale-noah/MindMemOS",
-      "displayName": "MindMemOS",
-      "summary": "DeepSeek Harness plugin hosted at mindscale-noah/MindMemOS.",
-      "repository": {
-        "url": "https://github.com/mindscale-noah/MindMemOS"
-      },
-      "updatedAt": "2026-12-10T13:31:56.000Z"
-    },
-    {
       "id": "WNLUO/dsh-mobile-plugin",
       "name": "dsh-mobile-plugin",
       "displayName": "dsh-mobile-plugin",
@@ -1613,7 +1592,28 @@
         "android",
         "ios"
       ],
-      "updatedAt": "2026-12-13T22:49:13.000Z"
+      "updatedAt": "2026-12-15T04:25:32.000Z"
+    },
+    {
+      "id": "toby-bridges/api-relay-audit",
+      "name": "dsh-api-relay-audit",
+      "displayName": "api-relay-audit",
+      "summary": "Local security audit for AI API relays and LLM proxies: detects prompt injection, model substitution, tool-call rewriting, SSE anomalies, error leakage, and Web3 wallet risks. Website: https://apirelayaudit.com",
+      "repository": {
+        "url": "https://github.com/toby-bridges/api-relay-audit"
+      },
+      "license": "AGPL-3.0",
+      "updatedAt": "2026-12-12T10:28:28.000Z"
+    },
+    {
+      "id": "mindscale-noah/MindMemOS",
+      "name": "mindscale-noah/MindMemOS",
+      "displayName": "MindMemOS",
+      "summary": "DeepSeek Harness plugin hosted at mindscale-noah/MindMemOS.",
+      "repository": {
+        "url": "https://github.com/mindscale-noah/MindMemOS"
+      },
+      "updatedAt": "2026-12-10T13:31:56.000Z"
     },
     {
       "id": "Aisland-SJL/dsh-worktable",
@@ -1689,7 +1689,7 @@
         "token-efficient",
         "multimodal"
       ],
-      "updatedAt": "2026-12-07T17:08:33.000Z"
+      "updatedAt": "2026-12-14T15:40:49.000Z"
     },
     {
       "id": "aureth-labs/dsh-aurabot",
@@ -1706,27 +1706,7 @@
         "qq",
         "onebot"
       ],
-      "updatedAt": "2026-12-14T05:27:27.000Z"
-    },
-    {
-      "id": "chenxiachan/thoughtdag",
-      "name": "thoughtdag",
-      "displayName": "thoughtdag",
-      "summary": "Your thinking deserves a map: an infinite canvas where LLM conversations grow into an editable thought graph. Wires are the context.",
-      "repository": {
-        "url": "https://github.com/chenxiachan/thoughtdag"
-      },
-      "license": "MIT",
-      "keywords": [
-        "llm",
-        "dag",
-        "canvas",
-        "react-flow",
-        "ai",
-        "knowledge-graph",
-        "research-tool"
-      ],
-      "updatedAt": "2026-12-08T23:20:57.000Z"
+      "updatedAt": "2026-12-14T17:15:45.000Z"
     },
     {
       "id": "Nwflower/dsh-claude-style",
@@ -1753,7 +1733,27 @@
       "categories": [
         "skin"
       ],
-      "updatedAt": "2026-12-13T17:32:20.000Z"
+      "updatedAt": "2026-12-14T20:59:31.000Z"
+    },
+    {
+      "id": "chenxiachan/thoughtdag",
+      "name": "thoughtdag",
+      "displayName": "thoughtdag",
+      "summary": "Your thinking deserves a map: an infinite canvas where LLM conversations grow into an editable thought graph. Wires are the context.",
+      "repository": {
+        "url": "https://github.com/chenxiachan/thoughtdag"
+      },
+      "license": "MIT",
+      "keywords": [
+        "llm",
+        "dag",
+        "canvas",
+        "react-flow",
+        "ai",
+        "knowledge-graph",
+        "research-tool"
+      ],
+      "updatedAt": "2026-12-08T23:20:57.000Z"
     },
     {
       "id": "Han-1413141/dsh-cost-meter",
@@ -1780,7 +1780,7 @@
         "en",
         "language"
       ],
-      "updatedAt": "2026-12-14T03:23:09.000Z"
+      "updatedAt": "2026-12-14T16:17:09.000Z"
     },
     {
       "id": "dream-num/dsh-univer-office",
@@ -1800,7 +1800,7 @@
         "preview",
         "worktree"
       ],
-      "updatedAt": "2026-12-14T03:32:53.000Z"
+      "updatedAt": "2026-12-14T19:19:42.000Z"
     },
     {
       "id": "mnemon-dev/mnemon",
@@ -1821,6 +1821,29 @@
       "updatedAt": "2026-12-08T20:15:10.000Z"
     },
     {
+      "id": "Jestions-dev/dsh-download-server",
+      "name": "dsh-dl-server",
+      "displayName": "dsh-download-server",
+      "summary": "DLS — DSH Download Server: a global, session-aware, persistent download queue for DeepSeek Harness.",
+      "repository": {
+        "url": "https://github.com/Jestions-dev/dsh-download-server"
+      },
+      "license": "MIT",
+      "keywords": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "download",
+        "downloader",
+        "queue",
+        "segmented",
+        "resume",
+        "aria2",
+        "dls"
+      ],
+      "updatedAt": "2026-12-15T04:15:30.000Z"
+    },
+    {
       "id": "myYangyunfan/dsh_desktop",
       "name": "myYangyunfan/dsh_desktop",
       "displayName": "dsh_desktop",
@@ -1829,7 +1852,7 @@
         "url": "https://github.com/myYangyunfan/dsh_desktop"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-10T21:39:30.000Z"
+      "updatedAt": "2026-12-14T15:27:40.000Z"
     },
     {
       "id": "Nagi-ovo/dsh-ads",
@@ -1841,17 +1864,6 @@
       },
       "license": "BSD-3-Clause",
       "updatedAt": "2026-12-11T14:58:44.000Z"
-    },
-    {
-      "id": "theBigGavin/marketingdashboard",
-      "name": "my-app",
-      "displayName": "marketingdashboard",
-      "summary": "面向金融与产业研究的一屏式实时行情大屏：A股/港股/美股指数、大宗商品、美债收益率、板块热点、主力资金流、7×24 快讯、产业链自选股、AI 大模型 Token 追踪。A real-time market research cockpit on a single screen: CN/HK/US indices, commodities, treasury yields, sector hotspots, capital flows, 7×24 news, industry-chain watchlists and AI token usage trends.",
-      "repository": {
-        "url": "https://github.com/theBigGavin/marketingdashboard"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-11-27T01:20:47.000Z"
     }
   ],
   "page": {
