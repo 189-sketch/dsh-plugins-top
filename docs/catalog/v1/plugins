@@ -10,7 +10,7 @@
         "url": "https://github.com/tt-a1i/archify"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-17T11:40:58.000Z"
+      "updatedAt": "2026-12-17T19:12:46.000Z"
     },
     {
       "id": "Ebony-Vinyl/dsh-our-free-model",
@@ -32,7 +32,7 @@
         "free-model",
         "llm-provider"
       ],
-      "updatedAt": "2026-12-17T09:56:04.000Z"
+      "updatedAt": "2026-12-17T15:51:43.000Z"
     },
     {
       "id": "tw93/Mole",
@@ -43,7 +43,7 @@
         "url": "https://github.com/tw93/Mole"
       },
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-17T12:02:17.000Z"
+      "updatedAt": "2026-12-17T15:28:16.000Z"
     },
     {
       "id": "alchaincyf/nuwa-skill",
@@ -106,7 +106,7 @@
         "locomo",
         "memory-benchmarks"
       ],
-      "updatedAt": "2026-12-17T12:15:59.000Z"
+      "updatedAt": "2026-12-17T13:05:15.000Z"
     },
     {
       "id": "awesome-dsh-plugin/awesome-dsh-plugin",
@@ -125,7 +125,7 @@
         "deepseek-harness",
         "deepseek"
       ],
-      "updatedAt": "2026-12-16T22:51:41.000Z"
+      "updatedAt": "2026-12-17T16:43:41.000Z"
     },
     {
       "id": "kingcharleslzy-ai/dsh-purge",
@@ -154,7 +154,7 @@
         "无限制模式",
         "unrestricted"
       ],
-      "updatedAt": "2026-12-17T12:18:17.000Z"
+      "updatedAt": "2026-12-17T15:57:20.000Z"
     },
     {
       "id": "dsh-market/dsh-market",
@@ -174,7 +174,7 @@
         "market",
         "plugin-manager"
       ],
-      "updatedAt": "2026-12-17T06:54:36.000Z"
+      "updatedAt": "2026-12-17T18:15:02.000Z"
     },
     {
       "id": "MemTensor/MemOS",
@@ -196,7 +196,7 @@
         "url": "https://github.com/Tencent/BrowserSkill"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-17T12:28:16.000Z"
+      "updatedAt": "2026-12-17T19:10:10.000Z"
     },
     {
       "id": "superdesigndev/treg",
@@ -217,7 +217,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-12-17T12:33:58.000Z"
+      "updatedAt": "2026-12-17T18:54:48.000Z"
     },
     {
       "id": "zhu1090093659/dsh-web",
@@ -228,7 +228,7 @@
         "url": "https://github.com/zhu1090093659/dsh-web"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-17T10:25:38.000Z"
+      "updatedAt": "2026-12-17T17:07:03.000Z"
     },
     {
       "id": "elysia395/dsh-wallpaper-engine",
@@ -273,7 +273,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-17T11:34:37.000Z"
+      "updatedAt": "2026-12-17T18:15:46.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -284,7 +284,7 @@
         "url": "https://github.com/plastic-labs/honcho"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-16T23:11:07.000Z"
+      "updatedAt": "2026-12-17T19:07:08.000Z"
     },
     {
       "id": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
@@ -398,7 +398,7 @@
         "deepseek-harness",
         "repository-tools"
       ],
-      "updatedAt": "2026-12-17T08:42:13.000Z"
+      "updatedAt": "2026-12-17T17:09:58.000Z"
     },
     {
       "id": "bowenliang123/dsh-context",
@@ -418,7 +418,7 @@
         "token",
         "ui"
       ],
-      "updatedAt": "2026-12-17T09:23:57.000Z"
+      "updatedAt": "2026-12-17T15:41:23.000Z"
     },
     {
       "id": "omdsh-dev/DSH-better-sidebar",
@@ -473,7 +473,7 @@
         "end-to-end-encryption",
         "webrtc"
       ],
-      "updatedAt": "2026-12-17T12:25:59.000Z"
+      "updatedAt": "2026-12-17T16:26:13.000Z"
     },
     {
       "id": "lennney/stop-that-shit",
@@ -531,7 +531,7 @@
         "url": "https://github.com/agentscope-ai/ReMe"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-17T09:54:42.000Z"
+      "updatedAt": "2026-12-17T17:02:07.000Z"
     },
     {
       "id": "helloHub1212/dsh-windows-mcp",
@@ -618,7 +618,7 @@
         "url": "https://github.com/poco-ai/Agentero"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-17T09:31:00.000Z"
+      "updatedAt": "2026-12-17T17:09:59.000Z"
     },
     {
       "id": "Small-tailqwq/dsh-deep-whale",
@@ -652,7 +652,7 @@
         "soft-orchestration",
         "ai-safety"
       ],
-      "updatedAt": "2026-12-15T20:56:24.000Z"
+      "updatedAt": "2026-12-17T14:59:22.000Z"
     },
     {
       "id": "dingminhua/dsh-connect-workbuddy",
@@ -671,7 +671,7 @@
         "model-provider",
         "credits"
       ],
-      "updatedAt": "2026-12-17T10:40:51.000Z"
+      "updatedAt": "2026-12-17T15:30:32.000Z"
     },
     {
       "id": "oneclickvirt/ecs",
@@ -748,17 +748,6 @@
       "updatedAt": "2026-12-14T07:05:05.000Z"
     },
     {
-      "id": "Devin-AXIS/deepseek-design",
-      "name": "deepseek-design-workspace",
-      "displayName": "deepseek-design",
-      "summary": "Independent native Design (including PPT) and Video plugins for DeepSeek Harness.",
-      "repository": {
-        "url": "https://github.com/Devin-AXIS/deepseek-design"
-      },
-      "license": "NOASSERTION",
-      "updatedAt": "2026-11-28T03:42:30.000Z"
-    },
-    {
       "id": "kenryu42/cc-safety-net",
       "name": "cc-safety-net",
       "displayName": "cc-safety-net",
@@ -784,7 +773,7 @@
         "safety",
         "security"
       ],
-      "updatedAt": "2026-12-17T02:58:11.000Z"
+      "updatedAt": "2026-12-17T16:03:45.000Z"
     },
     {
       "id": "Ebony-Vinyl/EAC-design-world",
@@ -796,6 +785,17 @@
       },
       "license": "AGPL-3.0",
       "updatedAt": "2026-12-05T20:03:10.000Z"
+    },
+    {
+      "id": "Devin-AXIS/deepseek-design",
+      "name": "deepseek-design-workspace",
+      "displayName": "deepseek-design",
+      "summary": "Independent native Design (including PPT) and Video plugins for DeepSeek Harness.",
+      "repository": {
+        "url": "https://github.com/Devin-AXIS/deepseek-design"
+      },
+      "license": "NOASSERTION",
+      "updatedAt": "2026-11-28T03:42:30.000Z"
     },
     {
       "id": "DDDMUC/dsh-free-search",
@@ -847,7 +847,7 @@
         "tencent",
         "wsa"
       ],
-      "updatedAt": "2026-12-16T20:30:08.000Z"
+      "updatedAt": "2026-12-17T17:31:31.000Z"
     },
     {
       "id": "shanliuling/dsh-image-gen",
@@ -891,7 +891,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-17T11:56:52.000Z"
+      "updatedAt": "2026-12-17T18:40:25.000Z"
     },
     {
       "id": "ADWMC/helm-d",
@@ -995,6 +995,17 @@
       "updatedAt": "2026-12-14T03:10:46.000Z"
     },
     {
+      "id": "openartifactsai/open-artifacts",
+      "name": "open-artifacts-workspace",
+      "displayName": "open-artifacts",
+      "summary": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "repository": {
+        "url": "https://github.com/openartifactsai/open-artifacts"
+      },
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-17T19:01:16.000Z"
+    },
+    {
       "id": "Miaotofu01/Study-Mate",
       "name": "@yunmiao/studymate",
       "displayName": "Study-Mate",
@@ -1014,17 +1025,6 @@
         "chatgpt"
       ],
       "updatedAt": "2026-12-16T16:26:31.000Z"
-    },
-    {
-      "id": "openartifactsai/open-artifacts",
-      "name": "open-artifacts-workspace",
-      "displayName": "open-artifacts",
-      "summary": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-      "repository": {
-        "url": "https://github.com/openartifactsai/open-artifacts"
-      },
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-17T09:13:16.000Z"
     },
     {
       "id": "zhoushoujianwork/easyeda-agent",
@@ -1129,7 +1129,7 @@
         "screenshot",
         "plugin"
       ],
-      "updatedAt": "2026-12-17T12:41:35.000Z"
+      "updatedAt": "2026-12-17T17:23:39.000Z"
     },
     {
       "id": "liangmianya/dsh-synapse",
@@ -1183,7 +1183,7 @@
         "byterover",
         "supermemory"
       ],
-      "updatedAt": "2026-12-17T06:27:33.000Z"
+      "updatedAt": "2026-12-17T18:34:37.000Z"
     },
     {
       "id": "op7418/dsh-guizang-design",
@@ -1250,7 +1250,7 @@
         "uia",
         "desktop-automation"
       ],
-      "updatedAt": "2026-12-17T12:35:45.000Z"
+      "updatedAt": "2026-12-17T18:48:40.000Z"
     },
     {
       "id": "agentrq/agentrq",
@@ -1261,7 +1261,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-17T10:05:47.000Z"
+      "updatedAt": "2026-12-17T19:13:14.000Z"
     },
     {
       "id": "TencentCloudBase/CloudBase-AI-Toolkit",
@@ -1273,24 +1273,6 @@
       },
       "license": "MIT",
       "updatedAt": "2026-12-17T11:34:10.000Z"
-    },
-    {
-      "id": "omdsh-dev/dsh-genui",
-      "name": "@changfenhuang/dsh-genui",
-      "displayName": "dsh-genui",
-      "summary": "GenUI for DeepSeek Harness: interactive UI components rendered inline in assistant replies via the dsh-ui fence — layout, charts, plots, forms, quizzes, mermaid, 3D scenes, and an action event loop back to the model. Ships the fence-teaching host plugin, the browser renderer (client half), and the genui skill.",
-      "repository": {
-        "url": "https://github.com/omdsh-dev/dsh-genui"
-      },
-      "license": "MIT",
-      "keywords": [
-        "dsh",
-        "deepseek-harness",
-        "generative-ui",
-        "plugin",
-        "ui"
-      ],
-      "updatedAt": "2026-12-15T06:12:40.000Z"
     },
     {
       "id": "superdesigndev/superdesign-skill",
@@ -1311,17 +1293,6 @@
         "infinite-canvas"
       ],
       "updatedAt": "2026-08-21T05:23:23.000Z"
-    },
-    {
-      "id": "beiyege-01/dsh-voice-ai-girlfriend",
-      "name": "beiyege-01/dsh-voice-ai-girlfriend",
-      "displayName": "dsh-voice-ai-girlfriend",
-      "summary": "语音 AI 女友（Voice AI girlfriend for DeepSeek Harness）：Whisper 语音输入 + Qwen3-TTS 声音克隆 + 句子级流式朗读 + 数字人动画窗。插话/排队双模式，说话即打断。",
-      "repository": {
-        "url": "https://github.com/beiyege-01/dsh-voice-ai-girlfriend"
-      },
-      "license": "NOASSERTION",
-      "updatedAt": "2026-11-02T10:49:12.000Z"
     },
     {
       "id": "kingcharleslzy-ai/DSH-Spicy",
@@ -1363,6 +1334,35 @@
       "updatedAt": "2026-11-13T18:57:12.000Z"
     },
     {
+      "id": "omdsh-dev/dsh-genui",
+      "name": "@changfenhuang/dsh-genui",
+      "displayName": "dsh-genui",
+      "summary": "GenUI for DeepSeek Harness: interactive UI components rendered inline in assistant replies via the dsh-ui fence — layout, charts, plots, forms, quizzes, mermaid, 3D scenes, and an action event loop back to the model. Ships the fence-teaching host plugin, the browser renderer (client half), and the genui skill.",
+      "repository": {
+        "url": "https://github.com/omdsh-dev/dsh-genui"
+      },
+      "license": "MIT",
+      "keywords": [
+        "dsh",
+        "deepseek-harness",
+        "generative-ui",
+        "plugin",
+        "ui"
+      ],
+      "updatedAt": "2026-12-17T16:54:18.000Z"
+    },
+    {
+      "id": "beiyege-01/dsh-voice-ai-girlfriend",
+      "name": "beiyege-01/dsh-voice-ai-girlfriend",
+      "displayName": "dsh-voice-ai-girlfriend",
+      "summary": "语音 AI 女友（Voice AI girlfriend for DeepSeek Harness）：Whisper 语音输入 + Qwen3-TTS 声音克隆 + 句子级流式朗读 + 数字人动画窗。插话/排队双模式，说话即打断。",
+      "repository": {
+        "url": "https://github.com/beiyege-01/dsh-voice-ai-girlfriend"
+      },
+      "license": "NOASSERTION",
+      "updatedAt": "2026-11-02T10:49:12.000Z"
+    },
+    {
       "id": "fourzkw/dsh-drawai",
       "name": "dsh-drawai",
       "displayName": "dsh-drawai",
@@ -1393,17 +1393,6 @@
       "updatedAt": "2026-12-16T10:10:30.000Z"
     },
     {
-      "id": "LiPu-jpg/Openwrite",
-      "name": "dsh-openwrite",
-      "displayName": "Openwrite",
-      "summary": "dsh-Openwrite：OpenWrite 的 DeepSeek Harness 小说创作插件，含统一创作 Agent、56 个小说工具、原生工作台与标准审稿 DAG",
-      "repository": {
-        "url": "https://github.com/LiPu-jpg/Openwrite"
-      },
-      "license": "Apache-2.0",
-      "updatedAt": "2026-11-28T06:06:34.000Z"
-    },
-    {
       "id": "saya-ch/dsh-mobile",
       "name": "dsh-mobile",
       "displayName": "dsh-mobile",
@@ -1428,7 +1417,18 @@
         "mobile",
         "https"
       ],
-      "updatedAt": "2026-12-15T11:03:19.000Z"
+      "updatedAt": "2026-12-17T17:14:29.000Z"
+    },
+    {
+      "id": "LiPu-jpg/Openwrite",
+      "name": "dsh-openwrite",
+      "displayName": "Openwrite",
+      "summary": "dsh-Openwrite：OpenWrite 的 DeepSeek Harness 小说创作插件，含统一创作 Agent、56 个小说工具、原生工作台与标准审稿 DAG",
+      "repository": {
+        "url": "https://github.com/LiPu-jpg/Openwrite"
+      },
+      "license": "Apache-2.0",
+      "updatedAt": "2026-11-28T06:06:34.000Z"
     },
     {
       "id": "liustack/modsearch",
@@ -1534,7 +1534,7 @@
         "android",
         "ios"
       ],
-      "updatedAt": "2026-12-17T10:06:49.000Z"
+      "updatedAt": "2026-12-17T18:57:05.000Z"
     },
     {
       "id": "c3cvld7aag/fujiang-dsh",
@@ -1560,7 +1560,7 @@
         "pi-package",
         "opencode-plugin"
       ],
-      "updatedAt": "2026-12-03T15:53:49.000Z"
+      "updatedAt": "2026-12-17T15:12:13.000Z"
     },
     {
       "id": "SeaOf0/dsh-redteam-model",
@@ -1707,7 +1707,7 @@
       "categories": [
         "skin"
       ],
-      "updatedAt": "2026-12-17T09:43:32.000Z"
+      "updatedAt": "2026-12-17T17:03:23.000Z"
     },
     {
       "id": "SAOS-3624/dsh-see-now",
@@ -1747,27 +1747,7 @@
         "qq",
         "onebot"
       ],
-      "updatedAt": "2026-12-17T10:02:20.000Z"
-    },
-    {
-      "id": "chenxiachan/thoughtdag",
-      "name": "thoughtdag",
-      "displayName": "thoughtdag",
-      "summary": "Your thinking deserves a map: an infinite canvas where LLM conversations grow into an editable thought graph. Wires are the context.",
-      "repository": {
-        "url": "https://github.com/chenxiachan/thoughtdag"
-      },
-      "license": "MIT",
-      "keywords": [
-        "llm",
-        "dag",
-        "canvas",
-        "react-flow",
-        "ai",
-        "knowledge-graph",
-        "research-tool"
-      ],
-      "updatedAt": "2026-12-08T23:20:57.000Z"
+      "updatedAt": "2026-12-17T15:48:43.000Z"
     },
     {
       "id": "Han-1413141/dsh-cost-meter",
@@ -1794,7 +1774,7 @@
         "en",
         "language"
       ],
-      "updatedAt": "2026-12-17T06:39:03.000Z"
+      "updatedAt": "2026-12-17T12:44:00.000Z"
     },
     {
       "id": "Jestions-dev/dsh-download-server",
@@ -1818,6 +1798,26 @@
         "dls"
       ],
       "updatedAt": "2026-12-15T04:15:30.000Z"
+    },
+    {
+      "id": "chenxiachan/thoughtdag",
+      "name": "thoughtdag",
+      "displayName": "thoughtdag",
+      "summary": "Your thinking deserves a map: an infinite canvas where LLM conversations grow into an editable thought graph. Wires are the context.",
+      "repository": {
+        "url": "https://github.com/chenxiachan/thoughtdag"
+      },
+      "license": "MIT",
+      "keywords": [
+        "llm",
+        "dag",
+        "canvas",
+        "react-flow",
+        "ai",
+        "knowledge-graph",
+        "research-tool"
+      ],
+      "updatedAt": "2026-12-08T23:20:57.000Z"
     },
     {
       "id": "dream-num/dsh-univer-office",
