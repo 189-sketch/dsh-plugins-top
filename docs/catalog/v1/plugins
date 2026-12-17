@@ -10,7 +10,7 @@
         "url": "https://github.com/tt-a1i/archify"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-17T19:12:46.000Z"
+      "updatedAt": "2026-12-17T23:36:48.000Z"
     },
     {
       "id": "Ebony-Vinyl/dsh-our-free-model",
@@ -43,7 +43,7 @@
         "url": "https://github.com/tw93/Mole"
       },
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-17T15:28:16.000Z"
+      "updatedAt": "2026-12-17T21:02:03.000Z"
     },
     {
       "id": "alchaincyf/nuwa-skill",
@@ -125,7 +125,7 @@
         "deepseek-harness",
         "deepseek"
       ],
-      "updatedAt": "2026-12-17T16:43:41.000Z"
+      "updatedAt": "2026-12-17T23:00:48.000Z"
     },
     {
       "id": "kingcharleslzy-ai/dsh-purge",
@@ -196,7 +196,7 @@
         "url": "https://github.com/Tencent/BrowserSkill"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-17T19:10:10.000Z"
+      "updatedAt": "2026-12-17T21:22:59.000Z"
     },
     {
       "id": "superdesigndev/treg",
@@ -217,7 +217,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-12-17T18:54:48.000Z"
+      "updatedAt": "2026-12-17T22:36:40.000Z"
     },
     {
       "id": "zhu1090093659/dsh-web",
@@ -248,7 +248,7 @@
         "theme",
         "background"
       ],
-      "updatedAt": "2026-12-17T06:11:43.000Z"
+      "updatedAt": "2026-12-17T23:35:37.000Z"
     },
     {
       "id": "ccch1mneyyy/dsh-TUI",
@@ -273,7 +273,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-17T18:15:46.000Z"
+      "updatedAt": "2026-12-17T21:45:34.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -284,7 +284,7 @@
         "url": "https://github.com/plastic-labs/honcho"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-17T19:07:08.000Z"
+      "updatedAt": "2026-12-17T22:34:51.000Z"
     },
     {
       "id": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
@@ -473,7 +473,7 @@
         "end-to-end-encryption",
         "webrtc"
       ],
-      "updatedAt": "2026-12-17T16:26:13.000Z"
+      "updatedAt": "2026-12-17T20:44:00.000Z"
     },
     {
       "id": "lennney/stop-that-shit",
@@ -776,28 +776,6 @@
       "updatedAt": "2026-12-17T16:03:45.000Z"
     },
     {
-      "id": "Ebony-Vinyl/EAC-design-world",
-      "name": "eac-design-world",
-      "displayName": "EAC-design-world",
-      "summary": "DeepSeek Harness 本地视频制作与设计插件：多轨剪辑、模板与设计体系、原生预览画布和真实文件导出",
-      "repository": {
-        "url": "https://github.com/Ebony-Vinyl/EAC-design-world"
-      },
-      "license": "AGPL-3.0",
-      "updatedAt": "2026-12-05T20:03:10.000Z"
-    },
-    {
-      "id": "Devin-AXIS/deepseek-design",
-      "name": "deepseek-design-workspace",
-      "displayName": "deepseek-design",
-      "summary": "Independent native Design (including PPT) and Video plugins for DeepSeek Harness.",
-      "repository": {
-        "url": "https://github.com/Devin-AXIS/deepseek-design"
-      },
-      "license": "NOASSERTION",
-      "updatedAt": "2026-11-28T03:42:30.000Z"
-    },
-    {
       "id": "DDDMUC/dsh-free-search",
       "name": "dsh-free-search",
       "displayName": "dsh-free-search",
@@ -850,6 +828,28 @@
       "updatedAt": "2026-12-17T17:31:31.000Z"
     },
     {
+      "id": "Ebony-Vinyl/EAC-design-world",
+      "name": "eac-design-world",
+      "displayName": "EAC-design-world",
+      "summary": "DeepSeek Harness 本地视频制作与设计插件：多轨剪辑、模板与设计体系、原生预览画布和真实文件导出",
+      "repository": {
+        "url": "https://github.com/Ebony-Vinyl/EAC-design-world"
+      },
+      "license": "AGPL-3.0",
+      "updatedAt": "2026-12-05T20:03:10.000Z"
+    },
+    {
+      "id": "Devin-AXIS/deepseek-design",
+      "name": "deepseek-design-workspace",
+      "displayName": "deepseek-design",
+      "summary": "Independent native Design (including PPT) and Video plugins for DeepSeek Harness.",
+      "repository": {
+        "url": "https://github.com/Devin-AXIS/deepseek-design"
+      },
+      "license": "NOASSERTION",
+      "updatedAt": "2026-11-28T03:42:30.000Z"
+    },
+    {
       "id": "shanliuling/dsh-image-gen",
       "name": "dsh-image-gen",
       "displayName": "dsh-image-gen",
@@ -891,7 +891,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-17T18:40:25.000Z"
+      "updatedAt": "2026-12-17T22:52:21.000Z"
     },
     {
       "id": "ADWMC/helm-d",
@@ -1003,7 +1003,7 @@
         "url": "https://github.com/openartifactsai/open-artifacts"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-17T19:01:16.000Z"
+      "updatedAt": "2026-12-17T22:33:20.000Z"
     },
     {
       "id": "Miaotofu01/Study-Mate",
@@ -1129,7 +1129,7 @@
         "screenshot",
         "plugin"
       ],
-      "updatedAt": "2026-12-17T17:23:39.000Z"
+      "updatedAt": "2026-12-17T22:45:37.000Z"
     },
     {
       "id": "liangmianya/dsh-synapse",
@@ -1250,7 +1250,7 @@
         "uia",
         "desktop-automation"
       ],
-      "updatedAt": "2026-12-17T18:48:40.000Z"
+      "updatedAt": "2026-12-17T19:16:53.000Z"
     },
     {
       "id": "agentrq/agentrq",
@@ -1261,7 +1261,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-17T19:13:14.000Z"
+      "updatedAt": "2026-12-17T22:36:55.000Z"
     },
     {
       "id": "TencentCloudBase/CloudBase-AI-Toolkit",
@@ -1293,6 +1293,24 @@
         "infinite-canvas"
       ],
       "updatedAt": "2026-08-21T05:23:23.000Z"
+    },
+    {
+      "id": "omdsh-dev/dsh-genui",
+      "name": "@changfenhuang/dsh-genui",
+      "displayName": "dsh-genui",
+      "summary": "GenUI for DeepSeek Harness: interactive UI components rendered inline in assistant replies via the dsh-ui fence — layout, charts, plots, forms, quizzes, mermaid, 3D scenes, and an action event loop back to the model. Ships the fence-teaching host plugin, the browser renderer (client half), and the genui skill.",
+      "repository": {
+        "url": "https://github.com/omdsh-dev/dsh-genui"
+      },
+      "license": "MIT",
+      "keywords": [
+        "dsh",
+        "deepseek-harness",
+        "generative-ui",
+        "plugin",
+        "ui"
+      ],
+      "updatedAt": "2026-12-17T16:54:18.000Z"
     },
     {
       "id": "kingcharleslzy-ai/DSH-Spicy",
@@ -1332,24 +1350,6 @@
         "nsfw-content-creation"
       ],
       "updatedAt": "2026-11-13T18:57:12.000Z"
-    },
-    {
-      "id": "omdsh-dev/dsh-genui",
-      "name": "@changfenhuang/dsh-genui",
-      "displayName": "dsh-genui",
-      "summary": "GenUI for DeepSeek Harness: interactive UI components rendered inline in assistant replies via the dsh-ui fence — layout, charts, plots, forms, quizzes, mermaid, 3D scenes, and an action event loop back to the model. Ships the fence-teaching host plugin, the browser renderer (client half), and the genui skill.",
-      "repository": {
-        "url": "https://github.com/omdsh-dev/dsh-genui"
-      },
-      "license": "MIT",
-      "keywords": [
-        "dsh",
-        "deepseek-harness",
-        "generative-ui",
-        "plugin",
-        "ui"
-      ],
-      "updatedAt": "2026-12-17T16:54:18.000Z"
     },
     {
       "id": "beiyege-01/dsh-voice-ai-girlfriend",
@@ -1534,7 +1534,7 @@
         "android",
         "ios"
       ],
-      "updatedAt": "2026-12-17T18:57:05.000Z"
+      "updatedAt": "2026-12-17T19:25:33.000Z"
     },
     {
       "id": "c3cvld7aag/fujiang-dsh",
@@ -1750,6 +1750,29 @@
       "updatedAt": "2026-12-17T15:48:43.000Z"
     },
     {
+      "id": "Jestions-dev/dsh-download-server",
+      "name": "dsh-dl-server",
+      "displayName": "dsh-download-server",
+      "summary": "DLS — DSH Download Server: a global, session-aware, persistent download queue for DeepSeek Harness.",
+      "repository": {
+        "url": "https://github.com/Jestions-dev/dsh-download-server"
+      },
+      "license": "MIT",
+      "keywords": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "download",
+        "downloader",
+        "queue",
+        "segmented",
+        "resume",
+        "aria2",
+        "dls"
+      ],
+      "updatedAt": "2026-12-15T04:15:30.000Z"
+    },
+    {
       "id": "Han-1413141/dsh-cost-meter",
       "name": "dsh-cost-meter",
       "displayName": "dsh-cost-meter",
@@ -1775,29 +1798,6 @@
         "language"
       ],
       "updatedAt": "2026-12-17T12:44:00.000Z"
-    },
-    {
-      "id": "Jestions-dev/dsh-download-server",
-      "name": "dsh-dl-server",
-      "displayName": "dsh-download-server",
-      "summary": "DLS — DSH Download Server: a global, session-aware, persistent download queue for DeepSeek Harness.",
-      "repository": {
-        "url": "https://github.com/Jestions-dev/dsh-download-server"
-      },
-      "license": "MIT",
-      "keywords": [
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "download",
-        "downloader",
-        "queue",
-        "segmented",
-        "resume",
-        "aria2",
-        "dls"
-      ],
-      "updatedAt": "2026-12-15T04:15:30.000Z"
     },
     {
       "id": "chenxiachan/thoughtdag",
