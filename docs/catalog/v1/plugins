@@ -10,7 +10,7 @@
         "url": "https://github.com/tt-a1i/archify"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-18T10:38:51.000Z"
+      "updatedAt": "2026-12-18T17:13:42.000Z"
     },
     {
       "id": "Ebony-Vinyl/dsh-our-free-model",
@@ -32,7 +32,7 @@
         "free-model",
         "llm-provider"
       ],
-      "updatedAt": "2026-12-18T09:48:59.000Z"
+      "updatedAt": "2026-12-18T16:15:24.000Z"
     },
     {
       "id": "tw93/Mole",
@@ -43,7 +43,7 @@
         "url": "https://github.com/tw93/Mole"
       },
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-18T04:20:44.000Z"
+      "updatedAt": "2026-12-18T12:11:37.000Z"
     },
     {
       "id": "alchaincyf/nuwa-skill",
@@ -106,7 +106,7 @@
         "locomo",
         "memory-benchmarks"
       ],
-      "updatedAt": "2026-12-18T09:57:07.000Z"
+      "updatedAt": "2026-12-18T17:43:22.000Z"
     },
     {
       "id": "awesome-dsh-plugin/awesome-dsh-plugin",
@@ -125,7 +125,7 @@
         "deepseek-harness",
         "deepseek"
       ],
-      "updatedAt": "2026-12-17T23:00:48.000Z"
+      "updatedAt": "2026-12-18T16:41:53.000Z"
     },
     {
       "id": "kingcharleslzy-ai/dsh-purge",
@@ -154,7 +154,7 @@
         "无限制模式",
         "unrestricted"
       ],
-      "updatedAt": "2026-12-18T02:29:17.000Z"
+      "updatedAt": "2026-12-18T15:51:22.000Z"
     },
     {
       "id": "dsh-market/dsh-market",
@@ -174,7 +174,7 @@
         "market",
         "plugin-manager"
       ],
-      "updatedAt": "2026-12-17T18:15:02.000Z"
+      "updatedAt": "2026-12-18T16:13:54.000Z"
     },
     {
       "id": "MemTensor/MemOS",
@@ -185,7 +185,7 @@
         "url": "https://github.com/MemTensor/MemOS"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-18T10:06:19.000Z"
+      "updatedAt": "2026-12-18T12:54:12.000Z"
     },
     {
       "id": "Tencent/BrowserSkill",
@@ -196,7 +196,7 @@
         "url": "https://github.com/Tencent/BrowserSkill"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-18T10:28:10.000Z"
+      "updatedAt": "2026-12-18T13:17:54.000Z"
     },
     {
       "id": "superdesigndev/treg",
@@ -217,7 +217,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-12-18T10:30:55.000Z"
+      "updatedAt": "2026-12-18T14:48:34.000Z"
     },
     {
       "id": "zhu1090093659/dsh-web",
@@ -248,7 +248,7 @@
         "theme",
         "background"
       ],
-      "updatedAt": "2026-12-18T08:40:18.000Z"
+      "updatedAt": "2026-12-18T15:19:08.000Z"
     },
     {
       "id": "ccch1mneyyy/dsh-TUI",
@@ -273,7 +273,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-18T09:53:52.000Z"
+      "updatedAt": "2026-12-18T15:17:25.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -284,7 +284,7 @@
         "url": "https://github.com/plastic-labs/honcho"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-17T22:34:51.000Z"
+      "updatedAt": "2026-12-18T15:11:33.000Z"
     },
     {
       "id": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
@@ -398,7 +398,7 @@
         "deepseek-harness",
         "repository-tools"
       ],
-      "updatedAt": "2026-12-17T17:09:58.000Z"
+      "updatedAt": "2026-12-18T11:51:48.000Z"
     },
     {
       "id": "bowenliang123/dsh-context",
@@ -418,7 +418,7 @@
         "token",
         "ui"
       ],
-      "updatedAt": "2026-12-17T15:41:23.000Z"
+      "updatedAt": "2026-12-18T16:59:56.000Z"
     },
     {
       "id": "omdsh-dev/DSH-better-sidebar",
@@ -429,7 +429,7 @@
         "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-18T00:27:34.000Z"
+      "updatedAt": "2026-12-18T17:39:45.000Z"
     },
     {
       "id": "liustack/modlens",
@@ -473,7 +473,7 @@
         "end-to-end-encryption",
         "webrtc"
       ],
-      "updatedAt": "2026-12-18T10:08:50.000Z"
+      "updatedAt": "2026-12-18T16:29:43.000Z"
     },
     {
       "id": "lennney/stop-that-shit",
@@ -487,7 +487,7 @@
       "keywords": [
         "pi-package"
       ],
-      "updatedAt": "2026-12-15T01:13:09.000Z"
+      "updatedAt": "2026-12-18T12:28:15.000Z"
     },
     {
       "id": "xmanrui/dsh-im",
@@ -531,7 +531,7 @@
         "url": "https://github.com/agentscope-ai/ReMe"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-18T09:08:56.000Z"
+      "updatedAt": "2026-12-18T16:34:30.000Z"
     },
     {
       "id": "helloHub1212/dsh-windows-mcp",
@@ -618,7 +618,7 @@
         "url": "https://github.com/poco-ai/Agentero"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-18T10:23:30.000Z"
+      "updatedAt": "2026-12-18T14:01:06.000Z"
     },
     {
       "id": "Small-tailqwq/dsh-deep-whale",
@@ -671,7 +671,7 @@
         "model-provider",
         "credits"
       ],
-      "updatedAt": "2026-12-17T15:30:32.000Z"
+      "updatedAt": "2026-12-18T16:52:15.000Z"
     },
     {
       "id": "oneclickvirt/ecs",
@@ -773,7 +773,7 @@
         "safety",
         "security"
       ],
-      "updatedAt": "2026-12-18T10:39:26.000Z"
+      "updatedAt": "2026-12-18T13:51:09.000Z"
     },
     {
       "id": "DDDMUC/dsh-free-search",
@@ -880,7 +880,7 @@
         "byok",
         "cordis"
       ],
-      "updatedAt": "2026-12-18T00:24:13.000Z"
+      "updatedAt": "2026-12-18T12:39:21.000Z"
     },
     {
       "id": "flizzywine/dsh-tavern",
@@ -891,7 +891,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-18T10:33:08.000Z"
+      "updatedAt": "2026-12-18T17:42:24.000Z"
     },
     {
       "id": "ADWMC/helm-d",
@@ -955,7 +955,7 @@
         "history",
         "search"
       ],
-      "updatedAt": "2026-12-17T09:56:42.000Z"
+      "updatedAt": "2026-12-18T17:08:30.000Z"
     },
     {
       "id": "CallMeGuLab/dsh-purge-safe",
@@ -1003,7 +1003,7 @@
         "url": "https://github.com/openartifactsai/open-artifacts"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-18T09:23:27.000Z"
+      "updatedAt": "2026-12-18T17:12:36.000Z"
     },
     {
       "id": "Miaotofu01/Study-Mate",
@@ -1047,7 +1047,7 @@
         "pcb",
         "mcp"
       ],
-      "updatedAt": "2026-12-18T04:56:48.000Z"
+      "updatedAt": "2026-12-18T16:52:43.000Z"
     },
     {
       "id": "Ebony-Vinyl/EAC-Pack",
@@ -1106,7 +1106,7 @@
         "url": "https://github.com/0xsline/awesome-deepseek-harness"
       },
       "license": "CC0-1.0",
-      "updatedAt": "2026-12-16T09:35:52.000Z"
+      "updatedAt": "2026-12-18T10:54:24.000Z"
     },
     {
       "id": "ysr666/dsh-vision-router",
@@ -1129,7 +1129,7 @@
         "screenshot",
         "plugin"
       ],
-      "updatedAt": "2026-12-18T08:07:28.000Z"
+      "updatedAt": "2026-12-18T15:45:40.000Z"
     },
     {
       "id": "liangmianya/dsh-synapse",
@@ -1140,7 +1140,27 @@
         "url": "https://github.com/liangmianya/dsh-synapse"
       },
       "license": "MIT",
-      "updatedAt": "2026-11-29T17:48:09.000Z"
+      "updatedAt": "2026-12-18T12:40:53.000Z"
+    },
+    {
+      "id": "op7418/dsh-guizang-design",
+      "name": "dsh-guizang-design",
+      "displayName": "dsh-guizang-design",
+      "summary": "歸藏设计 · DeepSeek Harness 插件：网页 PPT、图文卡片、网页排版、去 AI 味四个 skill，一套设计系统；作品库、内容生产工作流、语气档案",
+      "repository": {
+        "url": "https://github.com/op7418/dsh-guizang-design"
+      },
+      "license": "AGPL-3.0",
+      "keywords": [
+        "dsh-plugin",
+        "deepseek-harness",
+        "dsh",
+        "skills",
+        "ppt",
+        "design-system",
+        "typography"
+      ],
+      "updatedAt": "2026-11-30T05:29:50.000Z"
     },
     {
       "id": "omdsh-dev/dsh-mnemon",
@@ -1184,26 +1204,6 @@
         "supermemory"
       ],
       "updatedAt": "2026-12-18T02:15:22.000Z"
-    },
-    {
-      "id": "op7418/dsh-guizang-design",
-      "name": "dsh-guizang-design",
-      "displayName": "dsh-guizang-design",
-      "summary": "歸藏设计 · DeepSeek Harness 插件：网页 PPT、图文卡片、网页排版、去 AI 味四个 skill，一套设计系统；作品库、内容生产工作流、语气档案",
-      "repository": {
-        "url": "https://github.com/op7418/dsh-guizang-design"
-      },
-      "license": "AGPL-3.0",
-      "keywords": [
-        "dsh-plugin",
-        "deepseek-harness",
-        "dsh",
-        "skills",
-        "ppt",
-        "design-system",
-        "typography"
-      ],
-      "updatedAt": "2026-11-30T05:29:50.000Z"
     },
     {
       "id": "ZSeven-W/dsh-game-studio",
@@ -1250,7 +1250,7 @@
         "uia",
         "desktop-automation"
       ],
-      "updatedAt": "2026-12-18T10:42:02.000Z"
+      "updatedAt": "2026-12-18T13:37:45.000Z"
     },
     {
       "id": "agentrq/agentrq",
@@ -1261,7 +1261,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-18T10:25:27.000Z"
+      "updatedAt": "2026-12-18T17:40:29.000Z"
     },
     {
       "id": "TencentCloudBase/CloudBase-AI-Toolkit",
@@ -1272,7 +1272,7 @@
         "url": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-18T08:39:08.000Z"
+      "updatedAt": "2026-12-18T15:14:33.000Z"
     },
     {
       "id": "superdesigndev/superdesign-skill",
@@ -1293,24 +1293,6 @@
         "infinite-canvas"
       ],
       "updatedAt": "2026-08-21T05:23:23.000Z"
-    },
-    {
-      "id": "omdsh-dev/dsh-genui",
-      "name": "@changfenhuang/dsh-genui",
-      "displayName": "dsh-genui",
-      "summary": "GenUI for DeepSeek Harness: interactive UI components rendered inline in assistant replies via the dsh-ui fence — layout, charts, plots, forms, quizzes, mermaid, 3D scenes, and an action event loop back to the model. Ships the fence-teaching host plugin, the browser renderer (client half), and the genui skill.",
-      "repository": {
-        "url": "https://github.com/omdsh-dev/dsh-genui"
-      },
-      "license": "MIT",
-      "keywords": [
-        "dsh",
-        "deepseek-harness",
-        "generative-ui",
-        "plugin",
-        "ui"
-      ],
-      "updatedAt": "2026-12-17T16:54:18.000Z"
     },
     {
       "id": "kingcharleslzy-ai/DSH-Spicy",
@@ -1350,6 +1332,24 @@
         "nsfw-content-creation"
       ],
       "updatedAt": "2026-11-13T18:57:12.000Z"
+    },
+    {
+      "id": "omdsh-dev/dsh-genui",
+      "name": "@changfenhuang/dsh-genui",
+      "displayName": "dsh-genui",
+      "summary": "GenUI for DeepSeek Harness: interactive UI components rendered inline in assistant replies via the dsh-ui fence — layout, charts, plots, forms, quizzes, mermaid, 3D scenes, and an action event loop back to the model. Ships the fence-teaching host plugin, the browser renderer (client half), and the genui skill.",
+      "repository": {
+        "url": "https://github.com/omdsh-dev/dsh-genui"
+      },
+      "license": "MIT",
+      "keywords": [
+        "dsh",
+        "deepseek-harness",
+        "generative-ui",
+        "plugin",
+        "ui"
+      ],
+      "updatedAt": "2026-12-17T16:54:18.000Z"
     },
     {
       "id": "beiyege-01/dsh-voice-ai-girlfriend",
@@ -1417,7 +1417,7 @@
         "mobile",
         "https"
       ],
-      "updatedAt": "2026-12-18T05:39:50.000Z"
+      "updatedAt": "2026-12-18T13:48:47.000Z"
     },
     {
       "id": "LiPu-jpg/Openwrite",
@@ -1472,7 +1472,7 @@
         "url": "https://github.com/Alice-Marx/dsh-model-router"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-17T11:03:36.000Z"
+      "updatedAt": "2026-12-18T11:18:17.000Z"
     },
     {
       "id": "ZXEB/dsh-purge",
@@ -1523,7 +1523,7 @@
         "android",
         "ios"
       ],
-      "updatedAt": "2026-12-18T09:51:15.000Z"
+      "updatedAt": "2026-12-18T17:27:50.000Z"
     },
     {
       "id": "csyangwen/dsh-memory-evolve",
@@ -1628,7 +1628,7 @@
         "url": "https://github.com/Aisland-SJL/dsh-worktable"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-15T09:57:02.000Z"
+      "updatedAt": "2026-12-18T10:59:00.000Z"
     },
     {
       "id": "6shenhonghong9/dsh-startup-screen",
@@ -1659,7 +1659,7 @@
         "url": "https://github.com/zenstory-ai/oh-story-dsh"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-18T06:53:58.000Z"
+      "updatedAt": "2026-12-18T15:50:55.000Z"
     },
     {
       "id": "mindscale-noah/MindMemOS",
