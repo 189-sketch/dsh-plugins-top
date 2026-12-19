@@ -10,7 +10,7 @@
         "url": "https://github.com/tt-a1i/archify"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-19T14:09:36.000Z"
+      "updatedAt": "2026-12-19T18:21:53.000Z"
     },
     {
       "id": "Ebony-Vinyl/dsh-our-free-model",
@@ -32,7 +32,7 @@
         "free-model",
         "llm-provider"
       ],
-      "updatedAt": "2026-12-19T14:08:54.000Z"
+      "updatedAt": "2026-12-19T16:56:10.000Z"
     },
     {
       "id": "tw93/Mole",
@@ -106,7 +106,7 @@
         "locomo",
         "memory-benchmarks"
       ],
-      "updatedAt": "2026-12-19T14:07:45.000Z"
+      "updatedAt": "2026-12-19T18:15:39.000Z"
     },
     {
       "id": "awesome-dsh-plugin/awesome-dsh-plugin",
@@ -125,7 +125,7 @@
         "deepseek-harness",
         "deepseek"
       ],
-      "updatedAt": "2026-12-18T23:11:43.000Z"
+      "updatedAt": "2026-12-19T16:36:30.000Z"
     },
     {
       "id": "kingcharleslzy-ai/dsh-purge",
@@ -174,7 +174,7 @@
         "market",
         "plugin-manager"
       ],
-      "updatedAt": "2026-12-19T03:08:32.000Z"
+      "updatedAt": "2026-12-19T18:18:17.000Z"
     },
     {
       "id": "MemTensor/MemOS",
@@ -228,7 +228,7 @@
         "url": "https://github.com/zhu1090093659/dsh-web"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-19T13:56:12.000Z"
+      "updatedAt": "2026-12-19T14:24:52.000Z"
     },
     {
       "id": "Fei-Craft/DS-Bot",
@@ -239,7 +239,7 @@
         "url": "https://github.com/Fei-Craft/DS-Bot"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-19T14:02:51.000Z"
+      "updatedAt": "2026-12-19T17:53:35.000Z"
     },
     {
       "id": "elysia395/dsh-wallpaper-engine",
@@ -259,7 +259,7 @@
         "theme",
         "background"
       ],
-      "updatedAt": "2026-12-19T14:04:01.000Z"
+      "updatedAt": "2026-12-19T16:00:54.000Z"
     },
     {
       "id": "ccch1mneyyy/dsh-TUI",
@@ -284,7 +284,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-19T13:56:06.000Z"
+      "updatedAt": "2026-12-19T18:05:09.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -409,7 +409,7 @@
         "deepseek-harness",
         "repository-tools"
       ],
-      "updatedAt": "2026-12-19T04:33:04.000Z"
+      "updatedAt": "2026-12-19T18:22:30.000Z"
     },
     {
       "id": "bowenliang123/dsh-context",
@@ -429,7 +429,7 @@
         "token",
         "ui"
       ],
-      "updatedAt": "2026-12-19T06:23:14.000Z"
+      "updatedAt": "2026-12-19T17:59:24.000Z"
     },
     {
       "id": "omdsh-dev/DSH-better-sidebar",
@@ -440,7 +440,7 @@
         "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-19T13:59:46.000Z"
+      "updatedAt": "2026-12-19T15:45:10.000Z"
     },
     {
       "id": "liustack/modlens",
@@ -484,7 +484,7 @@
         "end-to-end-encryption",
         "webrtc"
       ],
-      "updatedAt": "2026-12-19T13:13:04.000Z"
+      "updatedAt": "2026-12-19T15:57:56.000Z"
     },
     {
       "id": "lennney/stop-that-shit",
@@ -629,7 +629,7 @@
         "url": "https://github.com/poco-ai/Agentero"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-19T13:27:57.000Z"
+      "updatedAt": "2026-12-19T18:17:19.000Z"
     },
     {
       "id": "Small-tailqwq/dsh-deep-whale",
@@ -759,34 +759,6 @@
       "updatedAt": "2026-12-14T07:05:05.000Z"
     },
     {
-      "id": "kenryu42/cc-safety-net",
-      "name": "cc-safety-net",
-      "displayName": "cc-safety-net",
-      "summary": "A pre-execution guard for AI coding agents. It blocks destructive Git and file system commands, plus common attempts to access sensitive files, before a tool call runs. Supports Amp Code, Antigravity CLI, Claude Code, Codex, Cursor, DeepSeek Harness, Devin CLI, GitHub Copilot CLI, Grok Build, Hermes Agent, Kimi Code, OpenClaw, OpenCode, and Pi.",
-      "repository": {
-        "url": "https://github.com/kenryu42/cc-safety-net"
-      },
-      "license": "MIT",
-      "keywords": [
-        "amp",
-        "claude-code",
-        "cursor",
-        "deepseek-harness",
-        "devin",
-        "devin-cli",
-        "droid",
-        "factory-droid",
-        "grok",
-        "grok-build",
-        "opencode",
-        "pi-package",
-        "plugin",
-        "safety",
-        "security"
-      ],
-      "updatedAt": "2026-12-18T13:51:09.000Z"
-    },
-    {
       "id": "DDDMUC/dsh-free-search",
       "name": "dsh-free-search",
       "displayName": "dsh-free-search",
@@ -836,7 +808,35 @@
         "tencent",
         "wsa"
       ],
-      "updatedAt": "2026-12-19T12:54:21.000Z"
+      "updatedAt": "2026-12-19T18:13:42.000Z"
+    },
+    {
+      "id": "kenryu42/cc-safety-net",
+      "name": "cc-safety-net",
+      "displayName": "cc-safety-net",
+      "summary": "A pre-execution guard for AI coding agents. It blocks destructive Git and file system commands, plus common attempts to access sensitive files, before a tool call runs. Supports Amp Code, Antigravity CLI, Claude Code, Codex, Cursor, DeepSeek Harness, Devin CLI, GitHub Copilot CLI, Grok Build, Hermes Agent, Kimi Code, OpenClaw, OpenCode, and Pi.",
+      "repository": {
+        "url": "https://github.com/kenryu42/cc-safety-net"
+      },
+      "license": "MIT",
+      "keywords": [
+        "amp",
+        "claude-code",
+        "cursor",
+        "deepseek-harness",
+        "devin",
+        "devin-cli",
+        "droid",
+        "factory-droid",
+        "grok",
+        "grok-build",
+        "opencode",
+        "pi-package",
+        "plugin",
+        "safety",
+        "security"
+      ],
+      "updatedAt": "2026-12-19T15:47:26.000Z"
     },
     {
       "id": "Devin-AXIS/deepseek-design",
@@ -902,7 +902,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-19T13:57:31.000Z"
+      "updatedAt": "2026-12-19T18:23:58.000Z"
     },
     {
       "id": "ADWMC/helm-d",
@@ -995,6 +995,17 @@
       "updatedAt": "2026-12-01T09:02:27.000Z"
     },
     {
+      "id": "openartifactsai/open-artifacts",
+      "name": "open-artifacts-workspace",
+      "displayName": "open-artifacts",
+      "summary": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "repository": {
+        "url": "https://github.com/openartifactsai/open-artifacts"
+      },
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-19T18:18:36.000Z"
+    },
+    {
       "id": "yexi-by/dsh-unrestricted",
       "name": "dsh-unrestricted",
       "displayName": "dsh-unrestricted",
@@ -1004,17 +1015,6 @@
       },
       "license": "MIT",
       "updatedAt": "2026-12-19T02:14:36.000Z"
-    },
-    {
-      "id": "openartifactsai/open-artifacts",
-      "name": "open-artifacts-workspace",
-      "displayName": "open-artifacts",
-      "summary": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-      "repository": {
-        "url": "https://github.com/openartifactsai/open-artifacts"
-      },
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-19T09:33:51.000Z"
     },
     {
       "id": "Miaotofu01/Study-Mate",
@@ -1058,7 +1058,7 @@
         "pcb",
         "mcp"
       ],
-      "updatedAt": "2026-12-19T13:43:20.000Z"
+      "updatedAt": "2026-12-19T16:53:47.000Z"
     },
     {
       "id": "Ebony-Vinyl/EAC-Pack",
@@ -1151,7 +1151,7 @@
         "screenshot",
         "plugin"
       ],
-      "updatedAt": "2026-12-19T13:19:39.000Z"
+      "updatedAt": "2026-12-19T14:52:14.000Z"
     },
     {
       "id": "omdsh-dev/dsh-mnemon",
@@ -1272,18 +1272,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-19T09:09:55.000Z"
-    },
-    {
-      "id": "TencentCloudBase/CloudBase-AI-Toolkit",
-      "name": "cloudbase-ai-toolkit",
-      "displayName": "CloudBase-AI-Toolkit",
-      "summary": "Backend for AI Agents — Database, Auth, Functions,Storage,Hosting via Plugin, Skills & MCP.",
-      "repository": {
-        "url": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-12-19T08:21:56.000Z"
+      "updatedAt": "2026-12-19T18:12:24.000Z"
     },
     {
       "id": "kingcharleslzy-ai/DSH-Spicy",
@@ -1343,6 +1332,17 @@
         "infinite-canvas"
       ],
       "updatedAt": "2026-08-21T05:23:23.000Z"
+    },
+    {
+      "id": "TencentCloudBase/CloudBase-AI-Toolkit",
+      "name": "cloudbase-ai-toolkit",
+      "displayName": "CloudBase-AI-Toolkit",
+      "summary": "Backend for AI Agents — Database, Auth, Functions,Storage,Hosting via Plugin, Skills & MCP.",
+      "repository": {
+        "url": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-12-19T08:21:56.000Z"
     },
     {
       "id": "omdsh-dev/dsh-genui",
@@ -1534,7 +1534,7 @@
         "android",
         "ios"
       ],
-      "updatedAt": "2026-12-19T13:57:43.000Z"
+      "updatedAt": "2026-12-19T17:55:57.000Z"
     },
     {
       "id": "csyangwen/dsh-memory-evolve",
@@ -1597,7 +1597,7 @@
         "screenshot-testing",
         "gui-automation"
       ],
-      "updatedAt": "2026-12-17T05:40:24.000Z"
+      "updatedAt": "2026-12-19T15:14:04.000Z"
     },
     {
       "id": "SeaOf0/dsh-redteam-model",
@@ -1718,7 +1718,7 @@
       "categories": [
         "skin"
       ],
-      "updatedAt": "2026-12-19T09:07:49.000Z"
+      "updatedAt": "2026-12-19T16:59:28.000Z"
     },
     {
       "id": "SAOS-3624/dsh-see-now",
@@ -1744,23 +1744,6 @@
       "updatedAt": "2026-12-15T09:56:01.000Z"
     },
     {
-      "id": "aureth-labs/dsh-aurabot",
-      "name": "dsh-aurabot-qq",
-      "displayName": "dsh-aurabot",
-      "summary": "运行在 DeepSeek Harness 上的机器人框架：可以为机器人设定性格和声音，在 QQ、B站等平台和大家聊天。",
-      "repository": {
-        "url": "https://github.com/aureth-labs/dsh-aurabot"
-      },
-      "license": "MIT",
-      "keywords": [
-        "deepseek-harness",
-        "dsh-plugin",
-        "qq",
-        "onebot"
-      ],
-      "updatedAt": "2026-12-19T11:21:04.000Z"
-    },
-    {
       "id": "Jestions-dev/dsh-download-server",
       "name": "dsh-dl-server",
       "displayName": "dsh-download-server",
@@ -1782,6 +1765,23 @@
         "dls"
       ],
       "updatedAt": "2026-12-15T04:15:30.000Z"
+    },
+    {
+      "id": "aureth-labs/dsh-aurabot",
+      "name": "dsh-aurabot-qq",
+      "displayName": "dsh-aurabot",
+      "summary": "运行在 DeepSeek Harness 上的机器人框架：可以为机器人设定性格和声音，在 QQ、B站等平台和大家聊天。",
+      "repository": {
+        "url": "https://github.com/aureth-labs/dsh-aurabot"
+      },
+      "license": "MIT",
+      "keywords": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "qq",
+        "onebot"
+      ],
+      "updatedAt": "2026-12-19T17:33:44.000Z"
     },
     {
       "id": "Han-1413141/dsh-cost-meter",
@@ -1848,7 +1848,7 @@
         "preview",
         "worktree"
       ],
-      "updatedAt": "2026-12-19T11:03:04.000Z"
+      "updatedAt": "2026-12-19T15:36:05.000Z"
     },
     {
       "id": "mnemon-dev/mnemon",
