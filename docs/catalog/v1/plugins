@@ -10,7 +10,7 @@
         "url": "https://github.com/tt-a1i/archify"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-19T18:21:53.000Z"
+      "updatedAt": "2026-12-19T19:45:06.000Z"
     },
     {
       "id": "Ebony-Vinyl/dsh-our-free-model",
@@ -106,7 +106,7 @@
         "locomo",
         "memory-benchmarks"
       ],
-      "updatedAt": "2026-12-19T18:15:39.000Z"
+      "updatedAt": "2026-12-19T23:03:33.000Z"
     },
     {
       "id": "awesome-dsh-plugin/awesome-dsh-plugin",
@@ -125,7 +125,7 @@
         "deepseek-harness",
         "deepseek"
       ],
-      "updatedAt": "2026-12-19T16:36:30.000Z"
+      "updatedAt": "2026-12-19T23:05:02.000Z"
     },
     {
       "id": "kingcharleslzy-ai/dsh-purge",
@@ -174,7 +174,7 @@
         "market",
         "plugin-manager"
       ],
-      "updatedAt": "2026-12-19T18:18:17.000Z"
+      "updatedAt": "2026-12-19T20:08:28.000Z"
     },
     {
       "id": "MemTensor/MemOS",
@@ -239,7 +239,7 @@
         "url": "https://github.com/Fei-Craft/DS-Bot"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-19T17:53:35.000Z"
+      "updatedAt": "2026-12-19T23:01:55.000Z"
     },
     {
       "id": "elysia395/dsh-wallpaper-engine",
@@ -284,7 +284,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-19T18:05:09.000Z"
+      "updatedAt": "2026-12-19T22:51:47.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -409,7 +409,7 @@
         "deepseek-harness",
         "repository-tools"
       ],
-      "updatedAt": "2026-12-19T18:22:30.000Z"
+      "updatedAt": "2026-12-19T19:16:31.000Z"
     },
     {
       "id": "bowenliang123/dsh-context",
@@ -429,7 +429,7 @@
         "token",
         "ui"
       ],
-      "updatedAt": "2026-12-19T17:59:24.000Z"
+      "updatedAt": "2026-12-19T19:35:02.000Z"
     },
     {
       "id": "omdsh-dev/DSH-better-sidebar",
@@ -484,7 +484,7 @@
         "end-to-end-encryption",
         "webrtc"
       ],
-      "updatedAt": "2026-12-19T15:57:56.000Z"
+      "updatedAt": "2026-12-19T20:44:37.000Z"
     },
     {
       "id": "lennney/stop-that-shit",
@@ -902,7 +902,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-19T18:23:58.000Z"
+      "updatedAt": "2026-12-19T21:05:01.000Z"
     },
     {
       "id": "ADWMC/helm-d",
@@ -1003,7 +1003,7 @@
         "url": "https://github.com/openartifactsai/open-artifacts"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-19T18:18:36.000Z"
+      "updatedAt": "2026-12-19T19:30:43.000Z"
     },
     {
       "id": "yexi-by/dsh-unrestricted",
@@ -1272,7 +1272,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-19T18:12:24.000Z"
+      "updatedAt": "2026-12-19T21:07:43.000Z"
     },
     {
       "id": "kingcharleslzy-ai/DSH-Spicy",
@@ -1475,17 +1475,6 @@
       "updatedAt": "2026-11-04T12:55:07.000Z"
     },
     {
-      "id": "Alice-Marx/dsh-model-router",
-      "name": "@ljwei-stak/dsh-model-route-bot",
-      "displayName": "dsh-model-router",
-      "summary": "Model Router and Bot plugin for DeepSeek Harness",
-      "repository": {
-        "url": "https://github.com/Alice-Marx/dsh-model-router"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-12-18T11:18:17.000Z"
-    },
-    {
       "id": "ZXEB/dsh-purge",
       "name": "dsh-purge",
       "displayName": "dsh-purge",
@@ -1507,7 +1496,18 @@
         "settings",
         "agent"
       ],
-      "updatedAt": "2026-12-19T12:15:10.000Z"
+      "updatedAt": "2026-12-19T19:15:23.000Z"
+    },
+    {
+      "id": "Alice-Marx/dsh-model-router",
+      "name": "@ljwei-stak/dsh-model-route-bot",
+      "displayName": "dsh-model-router",
+      "summary": "Model Router and Bot plugin for DeepSeek Harness",
+      "repository": {
+        "url": "https://github.com/Alice-Marx/dsh-model-router"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-12-18T11:18:17.000Z"
     },
     {
       "id": "WNLUO/dsh-mobile-plugin",
@@ -1571,7 +1571,7 @@
         "pi-package",
         "opencode-plugin"
       ],
-      "updatedAt": "2026-12-17T15:12:13.000Z"
+      "updatedAt": "2026-12-19T20:20:16.000Z"
     },
     {
       "id": "Anionex/dsh-vision-toolkit",
