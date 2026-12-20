@@ -43,7 +43,7 @@
         "url": "https://github.com/tw93/Mole"
       },
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-20T16:03:16.000Z"
+      "updatedAt": "2026-12-20T21:02:28.000Z"
     },
     {
       "id": "alchaincyf/nuwa-skill",
@@ -106,7 +106,7 @@
         "locomo",
         "memory-benchmarks"
       ],
-      "updatedAt": "2026-12-20T20:05:42.000Z"
+      "updatedAt": "2026-12-20T23:12:53.000Z"
     },
     {
       "id": "awesome-dsh-plugin/awesome-dsh-plugin",
@@ -125,7 +125,7 @@
         "deepseek-harness",
         "deepseek"
       ],
-      "updatedAt": "2026-12-20T19:51:15.000Z"
+      "updatedAt": "2026-12-20T22:56:15.000Z"
     },
     {
       "id": "kingcharleslzy-ai/dsh-purge",
@@ -174,7 +174,7 @@
         "market",
         "plugin-manager"
       ],
-      "updatedAt": "2026-12-20T18:31:43.000Z"
+      "updatedAt": "2026-12-20T20:08:50.000Z"
     },
     {
       "id": "EverMind-AI/EverOS",
@@ -199,17 +199,6 @@
       "updatedAt": "2026-12-19T11:18:22.000Z"
     },
     {
-      "id": "Tencent/BrowserSkill",
-      "name": "browser-skill",
-      "displayName": "BrowserSkill",
-      "summary": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
-      "repository": {
-        "url": "https://github.com/Tencent/BrowserSkill"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-12-18T13:17:54.000Z"
-    },
-    {
       "id": "superdesigndev/treg",
       "name": "treg-dsh",
       "displayName": "treg",
@@ -231,6 +220,17 @@
       "updatedAt": "2026-12-20T14:54:52.000Z"
     },
     {
+      "id": "Tencent/BrowserSkill",
+      "name": "browser-skill",
+      "displayName": "BrowserSkill",
+      "summary": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
+      "repository": {
+        "url": "https://github.com/Tencent/BrowserSkill"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-12-18T13:17:54.000Z"
+    },
+    {
       "id": "zhu1090093659/dsh-web",
       "name": "dsh-web",
       "displayName": "dsh-web",
@@ -250,7 +250,7 @@
         "url": "https://github.com/Fei-Craft/DS-Bot"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-20T19:38:30.000Z"
+      "updatedAt": "2026-12-20T22:43:27.000Z"
     },
     {
       "id": "elysia395/dsh-wallpaper-engine",
@@ -295,7 +295,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-20T18:41:32.000Z"
+      "updatedAt": "2026-12-20T21:31:22.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -977,7 +977,7 @@
         "history",
         "search"
       ],
-      "updatedAt": "2026-12-20T19:46:48.000Z"
+      "updatedAt": "2026-12-20T22:59:37.000Z"
     },
     {
       "id": "CallMeGuLab/dsh-purge-safe",
@@ -1014,7 +1014,7 @@
         "url": "https://github.com/openartifactsai/open-artifacts"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-20T18:29:50.000Z"
+      "updatedAt": "2026-12-20T21:30:05.000Z"
     },
     {
       "id": "yexi-by/dsh-unrestricted",
@@ -1162,7 +1162,7 @@
         "screenshot",
         "plugin"
       ],
-      "updatedAt": "2026-12-20T20:02:37.000Z"
+      "updatedAt": "2026-12-20T23:00:49.000Z"
     },
     {
       "id": "omdsh-dev/dsh-mnemon",
@@ -1272,7 +1272,7 @@
         "uia",
         "desktop-automation"
       ],
-      "updatedAt": "2026-12-20T19:53:21.000Z"
+      "updatedAt": "2026-12-20T22:45:22.000Z"
     },
     {
       "id": "agentrq/agentrq",
@@ -1283,7 +1283,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-20T20:05:59.000Z"
+      "updatedAt": "2026-12-20T23:16:13.000Z"
     },
     {
       "id": "kingcharleslzy-ai/DSH-Spicy",
@@ -1534,7 +1534,7 @@
         "android",
         "ios"
       ],
-      "updatedAt": "2026-12-20T19:52:47.000Z"
+      "updatedAt": "2026-12-20T20:08:14.000Z"
     },
     {
       "id": "Alice-Marx/dsh-model-router",
