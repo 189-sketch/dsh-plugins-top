@@ -10,7 +10,7 @@
         "url": "https://github.com/tt-a1i/archify"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-20T14:47:55.000Z"
+      "updatedAt": "2026-12-21T03:32:32.000Z"
     },
     {
       "id": "Ebony-Vinyl/dsh-our-free-model",
@@ -43,7 +43,7 @@
         "url": "https://github.com/tw93/Mole"
       },
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-20T21:02:28.000Z"
+      "updatedAt": "2026-12-21T04:03:25.000Z"
     },
     {
       "id": "alchaincyf/nuwa-skill",
@@ -106,7 +106,7 @@
         "locomo",
         "memory-benchmarks"
       ],
-      "updatedAt": "2026-12-20T23:12:53.000Z"
+      "updatedAt": "2026-12-21T00:40:22.000Z"
     },
     {
       "id": "awesome-dsh-plugin/awesome-dsh-plugin",
@@ -125,7 +125,7 @@
         "deepseek-harness",
         "deepseek"
       ],
-      "updatedAt": "2026-12-20T22:56:15.000Z"
+      "updatedAt": "2026-12-21T02:38:08.000Z"
     },
     {
       "id": "kingcharleslzy-ai/dsh-purge",
@@ -154,7 +154,7 @@
         "无限制模式",
         "unrestricted"
       ],
-      "updatedAt": "2026-12-20T16:17:45.000Z"
+      "updatedAt": "2026-12-21T02:31:07.000Z"
     },
     {
       "id": "dsh-market/dsh-market",
@@ -174,13 +174,13 @@
         "market",
         "plugin-manager"
       ],
-      "updatedAt": "2026-12-20T20:08:50.000Z"
+      "updatedAt": "2026-12-21T02:38:24.000Z"
     },
     {
       "id": "EverMind-AI/EverOS",
       "name": "EverMind-AI/EverOS",
       "displayName": "EverOS",
-      "summary": "One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows.",
+      "summary": "Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, Cursor, OpenClaw, and 30+ more.",
       "repository": {
         "url": "https://github.com/EverMind-AI/EverOS"
       },
@@ -196,7 +196,7 @@
         "url": "https://github.com/MemTensor/MemOS"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-19T11:18:22.000Z"
+      "updatedAt": "2026-12-21T02:48:24.000Z"
     },
     {
       "id": "superdesigndev/treg",
@@ -217,7 +217,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-12-20T14:54:52.000Z"
+      "updatedAt": "2026-12-21T04:06:17.000Z"
     },
     {
       "id": "Tencent/BrowserSkill",
@@ -239,7 +239,7 @@
         "url": "https://github.com/zhu1090093659/dsh-web"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-20T13:36:43.000Z"
+      "updatedAt": "2026-12-21T04:02:17.000Z"
     },
     {
       "id": "Fei-Craft/DS-Bot",
@@ -250,7 +250,7 @@
         "url": "https://github.com/Fei-Craft/DS-Bot"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-20T22:43:27.000Z"
+      "updatedAt": "2026-12-21T03:58:54.000Z"
     },
     {
       "id": "elysia395/dsh-wallpaper-engine",
@@ -295,7 +295,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-20T21:31:22.000Z"
+      "updatedAt": "2026-12-21T03:57:04.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -420,7 +420,7 @@
         "deepseek-harness",
         "repository-tools"
       ],
-      "updatedAt": "2026-12-19T19:16:31.000Z"
+      "updatedAt": "2026-12-21T00:44:24.000Z"
     },
     {
       "id": "bowenliang123/dsh-context",
@@ -440,7 +440,7 @@
         "token",
         "ui"
       ],
-      "updatedAt": "2026-12-20T16:31:29.000Z"
+      "updatedAt": "2026-12-21T02:59:49.000Z"
     },
     {
       "id": "omdsh-dev/DSH-better-sidebar",
@@ -495,7 +495,7 @@
         "end-to-end-encryption",
         "webrtc"
       ],
-      "updatedAt": "2026-12-20T18:03:22.000Z"
+      "updatedAt": "2026-12-21T04:10:28.000Z"
     },
     {
       "id": "lennney/stop-that-shit",
@@ -577,7 +577,7 @@
         "url": "https://github.com/agentscope-ai/ReMe"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-20T18:21:24.000Z"
+      "updatedAt": "2026-12-21T04:04:09.000Z"
     },
     {
       "id": "xiaobright/dsh-anchored-standard",
@@ -640,7 +640,7 @@
         "url": "https://github.com/poco-ai/Agentero"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-20T17:41:36.000Z"
+      "updatedAt": "2026-12-21T03:44:00.000Z"
     },
     {
       "id": "Small-tailqwq/dsh-deep-whale",
@@ -710,7 +710,7 @@
         "goecs",
         "benchmark"
       ],
-      "updatedAt": "2026-12-20T11:26:39.000Z"
+      "updatedAt": "2026-12-21T03:20:57.000Z"
     },
     {
       "id": "sixtysevenlf/dsh-blender-plugin",
@@ -731,7 +731,7 @@
         "skill",
         "modeling"
       ],
-      "updatedAt": "2026-12-20T13:50:24.000Z"
+      "updatedAt": "2026-12-21T03:08:16.000Z"
     },
     {
       "id": "Jesseovo/last30days-skill-cn",
@@ -858,7 +858,7 @@
         "safety",
         "security"
       ],
-      "updatedAt": "2026-12-20T17:26:50.000Z"
+      "updatedAt": "2026-12-21T01:38:53.000Z"
     },
     {
       "id": "Ebony-Vinyl/EAC-design-world",
@@ -902,7 +902,7 @@
         "byok",
         "cordis"
       ],
-      "updatedAt": "2026-12-20T16:36:42.000Z"
+      "updatedAt": "2026-12-21T02:24:34.000Z"
     },
     {
       "id": "flizzywine/dsh-tavern",
@@ -913,7 +913,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-20T17:42:43.000Z"
+      "updatedAt": "2026-12-21T03:40:34.000Z"
     },
     {
       "id": "ADWMC/helm-d",
@@ -977,7 +977,7 @@
         "history",
         "search"
       ],
-      "updatedAt": "2026-12-20T22:59:37.000Z"
+      "updatedAt": "2026-12-21T01:02:02.000Z"
     },
     {
       "id": "CallMeGuLab/dsh-purge-safe",
@@ -1014,7 +1014,7 @@
         "url": "https://github.com/openartifactsai/open-artifacts"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-20T21:30:05.000Z"
+      "updatedAt": "2026-12-21T04:06:54.000Z"
     },
     {
       "id": "yexi-by/dsh-unrestricted",
@@ -1162,7 +1162,7 @@
         "screenshot",
         "plugin"
       ],
-      "updatedAt": "2026-12-20T23:00:49.000Z"
+      "updatedAt": "2026-12-21T03:32:30.000Z"
     },
     {
       "id": "omdsh-dev/dsh-mnemon",
@@ -1283,7 +1283,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-20T23:16:13.000Z"
+      "updatedAt": "2026-12-21T03:56:06.000Z"
     },
     {
       "id": "kingcharleslzy-ai/DSH-Spicy",
@@ -1401,7 +1401,7 @@
         "plugin",
         "ui"
       ],
-      "updatedAt": "2026-12-20T16:23:34.000Z"
+      "updatedAt": "2026-12-21T02:56:41.000Z"
     },
     {
       "id": "beiyege-01/dsh-voice-ai-girlfriend",
@@ -1476,16 +1476,6 @@
       "updatedAt": "2026-11-25T19:12:24.000Z"
     },
     {
-      "id": "Electricitysheep/dsh-handbook",
-      "name": "Electricitysheep/dsh-handbook",
-      "displayName": "dsh-handbook",
-      "summary": "DeepSeek Harness (dsh) 从 0 到 1 深度手册：安装/插件开发/性能调优/实测案例/同模型多 Agent 实测对比（中文 + 英文 PDF）",
-      "repository": {
-        "url": "https://github.com/Electricitysheep/dsh-handbook"
-      },
-      "updatedAt": "2026-11-04T12:55:07.000Z"
-    },
-    {
       "id": "ZXEB/dsh-purge",
       "name": "dsh-purge",
       "displayName": "dsh-purge",
@@ -1508,6 +1498,16 @@
         "agent"
       ],
       "updatedAt": "2026-12-19T19:15:23.000Z"
+    },
+    {
+      "id": "Electricitysheep/dsh-handbook",
+      "name": "Electricitysheep/dsh-handbook",
+      "displayName": "dsh-handbook",
+      "summary": "DeepSeek Harness (dsh) 从 0 到 1 深度手册：安装/插件开发/性能调优/实测案例/同模型多 Agent 实测对比（中文 + 英文 PDF）",
+      "repository": {
+        "url": "https://github.com/Electricitysheep/dsh-handbook"
+      },
+      "updatedAt": "2026-11-04T12:55:07.000Z"
     },
     {
       "id": "WNLUO/dsh-mobile-plugin",
@@ -1548,17 +1548,6 @@
       "updatedAt": "2026-12-18T11:18:17.000Z"
     },
     {
-      "id": "csyangwen/dsh-memory-evolve",
-      "name": "dsh-memory-evolve",
-      "displayName": "dsh-memory-evolve",
-      "summary": "为 DeepSeek Harness 带来「跨会话长期记忆 + 后台自我进化」能力的纯插件实现：五轨记忆 · git 分支感知 · 回合内自我审查 · 技能自我进化与技能管理器 · 四轨待办 · COI 调度 · 会话广播 · 会话搜索 · 提示词管理器 · 临时信息便签——零核心修改、零运行时依赖，随装随用、卸载即净。",
-      "repository": {
-        "url": "https://github.com/csyangwen/dsh-memory-evolve"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-10-29T14:45:44.000Z"
-    },
-    {
       "id": "c3cvld7aag/fujiang-dsh",
       "name": "fujiang-armor",
       "displayName": "fujiang-dsh",
@@ -1568,6 +1557,17 @@
       },
       "license": "NOASSERTION",
       "updatedAt": "2026-10-03T16:29:47.000Z"
+    },
+    {
+      "id": "csyangwen/dsh-memory-evolve",
+      "name": "dsh-memory-evolve",
+      "displayName": "dsh-memory-evolve",
+      "summary": "为 DeepSeek Harness 带来「跨会话长期记忆 + 后台自我进化」能力的纯插件实现：五轨记忆 · git 分支感知 · 回合内自我审查 · 技能自我进化与技能管理器 · 四轨待办 · COI 调度 · 会话广播 · 会话搜索 · 提示词管理器 · 临时信息便签——零核心修改、零运行时依赖，随装随用、卸载即净。",
+      "repository": {
+        "url": "https://github.com/csyangwen/dsh-memory-evolve"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-10-29T14:45:44.000Z"
     },
     {
       "id": "keli-wen/agy-staff",
@@ -1859,7 +1859,7 @@
         "preview",
         "worktree"
       ],
-      "updatedAt": "2026-12-19T15:36:05.000Z"
+      "updatedAt": "2026-12-21T04:00:10.000Z"
     },
     {
       "id": "mnemon-dev/mnemon",
