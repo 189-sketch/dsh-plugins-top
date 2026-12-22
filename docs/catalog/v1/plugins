@@ -10,7 +10,7 @@
         "url": "https://github.com/tt-a1i/archify"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T05:20:11.000Z"
+      "updatedAt": "2026-12-22T02:34:23.000Z"
     },
     {
       "id": "Ebony-Vinyl/dsh-our-free-model",
@@ -43,7 +43,7 @@
         "url": "https://github.com/tw93/Mole"
       },
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-21T21:04:32.000Z"
+      "updatedAt": "2026-12-22T00:16:03.000Z"
     },
     {
       "id": "alchaincyf/nuwa-skill",
@@ -125,7 +125,7 @@
         "deepseek-harness",
         "deepseek"
       ],
-      "updatedAt": "2026-12-21T19:51:59.000Z"
+      "updatedAt": "2026-12-21T23:16:59.000Z"
     },
     {
       "id": "kingcharleslzy-ai/dsh-purge",
@@ -154,7 +154,7 @@
         "无限制模式",
         "unrestricted"
       ],
-      "updatedAt": "2026-12-21T16:19:28.000Z"
+      "updatedAt": "2026-12-22T02:30:13.000Z"
     },
     {
       "id": "dsh-market/dsh-market",
@@ -196,7 +196,7 @@
         "url": "https://github.com/MemTensor/MemOS"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T12:56:58.000Z"
+      "updatedAt": "2026-12-22T02:19:01.000Z"
     },
     {
       "id": "superdesigndev/treg",
@@ -217,7 +217,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-12-21T21:04:50.000Z"
+      "updatedAt": "2026-12-22T03:12:21.000Z"
     },
     {
       "id": "Tencent/BrowserSkill",
@@ -250,7 +250,7 @@
         "url": "https://github.com/Fei-Craft/DS-Bot"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T21:02:21.000Z"
+      "updatedAt": "2026-12-22T02:57:55.000Z"
     },
     {
       "id": "elysia395/dsh-wallpaper-engine",
@@ -295,7 +295,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-21T18:47:44.000Z"
+      "updatedAt": "2026-12-22T03:09:38.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -306,7 +306,7 @@
         "url": "https://github.com/plastic-labs/honcho"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-21T20:49:44.000Z"
+      "updatedAt": "2026-12-21T22:06:22.000Z"
     },
     {
       "id": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
@@ -440,7 +440,7 @@
         "token",
         "ui"
       ],
-      "updatedAt": "2026-12-21T17:19:34.000Z"
+      "updatedAt": "2026-12-22T02:58:15.000Z"
     },
     {
       "id": "omdsh-dev/DSH-better-sidebar",
@@ -451,7 +451,7 @@
         "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-21T17:16:33.000Z"
+      "updatedAt": "2026-12-22T02:58:43.000Z"
     },
     {
       "id": "liustack/modlens",
@@ -495,7 +495,7 @@
         "end-to-end-encryption",
         "webrtc"
       ],
-      "updatedAt": "2026-12-21T09:28:24.000Z"
+      "updatedAt": "2026-12-22T03:01:10.000Z"
     },
     {
       "id": "lennney/stop-that-shit",
@@ -509,7 +509,7 @@
       "keywords": [
         "pi-package"
       ],
-      "updatedAt": "2026-12-21T07:04:53.000Z"
+      "updatedAt": "2026-12-22T01:28:51.000Z"
     },
     {
       "id": "xmanrui/dsh-im",
@@ -640,7 +640,7 @@
         "url": "https://github.com/poco-ai/Agentero"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-21T17:01:44.000Z"
+      "updatedAt": "2026-12-22T02:56:12.000Z"
     },
     {
       "id": "Small-tailqwq/dsh-deep-whale",
@@ -913,7 +913,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-21T17:41:43.000Z"
+      "updatedAt": "2026-12-22T02:50:26.000Z"
     },
     {
       "id": "ADWMC/helm-d",
@@ -977,7 +977,7 @@
         "history",
         "search"
       ],
-      "updatedAt": "2026-12-21T19:48:37.000Z"
+      "updatedAt": "2026-12-22T02:17:16.000Z"
     },
     {
       "id": "openartifactsai/open-artifacts",
@@ -988,7 +988,7 @@
         "url": "https://github.com/openartifactsai/open-artifacts"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T21:02:54.000Z"
+      "updatedAt": "2026-12-22T03:19:32.000Z"
     },
     {
       "id": "CallMeGuLab/dsh-purge-safe",
@@ -1205,7 +1205,7 @@
         "byterover",
         "supermemory"
       ],
-      "updatedAt": "2026-12-18T18:35:15.000Z"
+      "updatedAt": "2026-12-22T02:19:37.000Z"
     },
     {
       "id": "op7418/dsh-guizang-design",
@@ -1272,7 +1272,7 @@
         "uia",
         "desktop-automation"
       ],
-      "updatedAt": "2026-12-21T20:44:09.000Z"
+      "updatedAt": "2026-12-22T03:01:29.000Z"
     },
     {
       "id": "agentrq/agentrq",
@@ -1283,7 +1283,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-21T21:05:48.000Z"
+      "updatedAt": "2026-12-22T03:09:54.000Z"
     },
     {
       "id": "kingcharleslzy-ai/DSH-Spicy",
@@ -1439,7 +1439,7 @@
         "mobile",
         "https"
       ],
-      "updatedAt": "2026-12-21T16:35:29.000Z"
+      "updatedAt": "2026-12-22T03:06:25.000Z"
     },
     {
       "id": "LiPu-jpg/Openwrite",
@@ -1534,7 +1534,7 @@
         "android",
         "ios"
       ],
-      "updatedAt": "2026-12-21T13:04:00.000Z"
+      "updatedAt": "2026-12-22T03:13:45.000Z"
     },
     {
       "id": "Alice-Marx/dsh-model-router",
@@ -1792,7 +1792,7 @@
         "qq",
         "onebot"
       ],
-      "updatedAt": "2026-12-21T15:45:59.000Z"
+      "updatedAt": "2026-12-22T02:39:39.000Z"
     },
     {
       "id": "Han-1413141/dsh-cost-meter",
