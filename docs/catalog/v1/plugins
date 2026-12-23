@@ -43,7 +43,7 @@
         "url": "https://github.com/tw93/Mole"
       },
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-23T14:59:31.000Z"
+      "updatedAt": "2026-12-23T21:01:45.000Z"
     },
     {
       "id": "alchaincyf/nuwa-skill",
@@ -106,7 +106,7 @@
         "locomo",
         "memory-benchmarks"
       ],
-      "updatedAt": "2026-12-23T16:53:42.000Z"
+      "updatedAt": "2026-12-23T18:01:55.000Z"
     },
     {
       "id": "awesome-dsh-plugin/awesome-dsh-plugin",
@@ -125,7 +125,7 @@
         "deepseek-harness",
         "deepseek"
       ],
-      "updatedAt": "2026-12-23T16:50:37.000Z"
+      "updatedAt": "2026-12-23T22:55:00.000Z"
     },
     {
       "id": "kingcharleslzy-ai/dsh-purge",
@@ -174,7 +174,7 @@
         "market",
         "plugin-manager"
       ],
-      "updatedAt": "2026-12-23T16:26:22.000Z"
+      "updatedAt": "2026-12-23T18:18:18.000Z"
     },
     {
       "id": "EverMind-AI/EverOS",
@@ -217,7 +217,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-12-23T16:41:59.000Z"
+      "updatedAt": "2026-12-23T22:53:51.000Z"
     },
     {
       "id": "Tencent/BrowserSkill",
@@ -239,7 +239,7 @@
         "url": "https://github.com/Fei-Craft/DS-Bot"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-23T14:00:24.000Z"
+      "updatedAt": "2026-12-23T21:12:58.000Z"
     },
     {
       "id": "zhu1090093659/dsh-web",
@@ -273,6 +273,31 @@
       "updatedAt": "2026-12-23T16:31:27.000Z"
     },
     {
+      "id": "ccch1mneyyy/dsh-TUI",
+      "name": "@deepseek-harness-tui/dsh-tui",
+      "displayName": "dsh-TUI",
+      "summary": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "repository": {
+        "url": "https://github.com/ccch1mneyyy/dsh-TUI"
+      },
+      "license": "MIT",
+      "keywords": [
+        "dsh",
+        "dsh-tui",
+        "dsh-plugin",
+        "deepseek",
+        "deepseek-harness",
+        "cordis",
+        "tui",
+        "terminal",
+        "cli",
+        "ink",
+        "agent",
+        "coding-agent"
+      ],
+      "updatedAt": "2026-12-23T21:23:28.000Z"
+    },
+    {
       "id": "plastic-labs/honcho",
       "name": "plastic-labs/honcho",
       "displayName": "honcho",
@@ -281,7 +306,7 @@
         "url": "https://github.com/plastic-labs/honcho"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-23T15:58:48.000Z"
+      "updatedAt": "2026-12-23T20:01:01.000Z"
     },
     {
       "id": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
@@ -356,7 +381,7 @@
         "diagram",
         "ste100"
       ],
-      "updatedAt": "2026-12-23T15:26:22.000Z"
+      "updatedAt": "2026-12-23T19:53:53.000Z"
     },
     {
       "id": "yjh051108/dsh-routing-suite",
@@ -415,7 +440,7 @@
         "token",
         "ui"
       ],
-      "updatedAt": "2026-12-23T17:10:55.000Z"
+      "updatedAt": "2026-12-23T21:50:56.000Z"
     },
     {
       "id": "omdsh-dev/DSH-better-sidebar",
@@ -706,7 +731,7 @@
         "skill",
         "modeling"
       ],
-      "updatedAt": "2026-12-23T15:35:42.000Z"
+      "updatedAt": "2026-12-23T22:49:41.000Z"
     },
     {
       "id": "DDDMUC/dsh-free-search",
@@ -899,7 +924,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-23T16:39:35.000Z"
+      "updatedAt": "2026-12-23T22:48:24.000Z"
     },
     {
       "id": "openartifactsai/open-artifacts",
@@ -963,7 +988,7 @@
         "history",
         "search"
       ],
-      "updatedAt": "2026-12-23T16:59:19.000Z"
+      "updatedAt": "2026-12-23T21:03:32.000Z"
     },
     {
       "id": "CallMeGuLab/dsh-purge-safe",
@@ -1047,26 +1072,6 @@
       "updatedAt": "2026-12-23T12:00:09.000Z"
     },
     {
-      "id": "uumit-ai/dsh-uumit-remote",
-      "name": "dsh-uumit-remote",
-      "displayName": "dsh-uumit-remote",
-      "summary": "DeepSeek Harness plugin hosted at uumit-ai/dsh-uumit-remote.",
-      "repository": {
-        "url": "https://github.com/uumit-ai/dsh-uumit-remote"
-      },
-      "license": "MIT",
-      "keywords": [
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "remote-access",
-        "uumit",
-        "tunnel",
-        "frp"
-      ],
-      "updatedAt": "2026-12-22T03:33:43.000Z"
-    },
-    {
       "id": "Ebony-Vinyl/EAC-Pack",
       "name": "eac-plugin-suite",
       "displayName": "EAC-Pack",
@@ -1124,6 +1129,26 @@
       },
       "license": "CC0-1.0",
       "updatedAt": "2026-12-21T06:22:39.000Z"
+    },
+    {
+      "id": "uumit-ai/dsh-uumit-remote",
+      "name": "dsh-uumit-remote",
+      "displayName": "dsh-uumit-remote",
+      "summary": "DeepSeek Harness plugin hosted at uumit-ai/dsh-uumit-remote.",
+      "repository": {
+        "url": "https://github.com/uumit-ai/dsh-uumit-remote"
+      },
+      "license": "MIT",
+      "keywords": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "remote-access",
+        "uumit",
+        "tunnel",
+        "frp"
+      ],
+      "updatedAt": "2026-12-22T03:33:43.000Z"
     },
     {
       "id": "liangmianya/dsh-synapse",
@@ -1278,7 +1303,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-23T09:09:52.000Z"
+      "updatedAt": "2026-12-23T22:27:05.000Z"
     },
     {
       "id": "fourzkw/dsh-drawai",
@@ -1385,7 +1410,7 @@
         "plugin",
         "ui"
       ],
-      "updatedAt": "2026-12-23T17:18:26.000Z"
+      "updatedAt": "2026-12-23T18:39:02.000Z"
     },
     {
       "id": "TencentCloudBase/CloudBase-AI-Toolkit",
@@ -1859,26 +1884,6 @@
         "dsh-plugin"
       ],
       "updatedAt": "2026-12-23T05:43:41.000Z"
-    },
-    {
-      "id": "dream-num/dsh-univer-office",
-      "name": "dsh-univer-office",
-      "displayName": "dsh-univer-office",
-      "summary": "Give DeepSeek Harness a real office environment.  Univer Office Plugin brings spreadsheets, docs, slides, canvases, relational tables, and more into one runtime — with connected data, validation, versioned changes, and isolated worktrees for multi-agent collaboration.",
-      "repository": {
-        "url": "https://github.com/dream-num/dsh-univer-office"
-      },
-      "license": "Apache-2.0",
-      "keywords": [
-        "dsh",
-        "dsh-plugin",
-        "deepseek-harness",
-        "univer",
-        "spreadsheet",
-        "preview",
-        "worktree"
-      ],
-      "updatedAt": "2026-12-21T10:17:00.000Z"
     }
   ],
   "page": {
