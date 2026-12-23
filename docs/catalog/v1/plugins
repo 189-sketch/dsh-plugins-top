@@ -10,7 +10,7 @@
         "url": "https://github.com/tt-a1i/archify"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-22T15:42:51.000Z"
+      "updatedAt": "2026-12-23T06:45:25.000Z"
     },
     {
       "id": "Ebony-Vinyl/dsh-our-free-model",
@@ -32,7 +32,7 @@
         "free-model",
         "llm-provider"
       ],
-      "updatedAt": "2026-12-22T16:20:43.000Z"
+      "updatedAt": "2026-12-23T08:38:53.000Z"
     },
     {
       "id": "tw93/Mole",
@@ -43,7 +43,7 @@
         "url": "https://github.com/tw93/Mole"
       },
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-23T00:02:17.000Z"
+      "updatedAt": "2026-12-23T06:27:11.000Z"
     },
     {
       "id": "alchaincyf/nuwa-skill",
@@ -106,7 +106,7 @@
         "locomo",
         "memory-benchmarks"
       ],
-      "updatedAt": "2026-12-22T21:56:23.000Z"
+      "updatedAt": "2026-12-23T00:56:17.000Z"
     },
     {
       "id": "awesome-dsh-plugin/awesome-dsh-plugin",
@@ -185,7 +185,7 @@
         "url": "https://github.com/EverMind-AI/EverOS"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-22T22:27:07.000Z"
+      "updatedAt": "2026-12-23T07:44:13.000Z"
     },
     {
       "id": "MemTensor/MemOS",
@@ -196,7 +196,7 @@
         "url": "https://github.com/MemTensor/MemOS"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-22T12:26:32.000Z"
+      "updatedAt": "2026-12-23T08:06:49.000Z"
     },
     {
       "id": "superdesigndev/treg",
@@ -217,7 +217,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-12-23T00:24:38.000Z"
+      "updatedAt": "2026-12-23T08:34:22.000Z"
     },
     {
       "id": "Tencent/BrowserSkill",
@@ -228,7 +228,7 @@
         "url": "https://github.com/Tencent/BrowserSkill"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-22T12:07:02.000Z"
+      "updatedAt": "2026-12-23T08:31:58.000Z"
     },
     {
       "id": "Fei-Craft/DS-Bot",
@@ -239,7 +239,7 @@
         "url": "https://github.com/Fei-Craft/DS-Bot"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-23T00:28:49.000Z"
+      "updatedAt": "2026-12-23T08:31:12.000Z"
     },
     {
       "id": "zhu1090093659/dsh-web",
@@ -250,7 +250,7 @@
         "url": "https://github.com/zhu1090093659/dsh-web"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-22T16:02:05.000Z"
+      "updatedAt": "2026-12-23T07:49:25.000Z"
     },
     {
       "id": "elysia395/dsh-wallpaper-engine",
@@ -295,7 +295,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-22T22:37:04.000Z"
+      "updatedAt": "2026-12-23T08:29:29.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -381,7 +381,7 @@
         "diagram",
         "ste100"
       ],
-      "updatedAt": "2026-12-18T08:05:12.000Z"
+      "updatedAt": "2026-12-23T06:00:32.000Z"
     },
     {
       "id": "yjh051108/dsh-routing-suite",
@@ -440,7 +440,7 @@
         "token",
         "ui"
       ],
-      "updatedAt": "2026-12-22T20:06:17.000Z"
+      "updatedAt": "2026-12-23T05:42:03.000Z"
     },
     {
       "id": "omdsh-dev/DSH-better-sidebar",
@@ -451,7 +451,7 @@
         "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-22T10:09:48.000Z"
+      "updatedAt": "2026-12-23T07:24:25.000Z"
     },
     {
       "id": "liustack/modlens",
@@ -495,7 +495,7 @@
         "end-to-end-encryption",
         "webrtc"
       ],
-      "updatedAt": "2026-12-22T18:08:57.000Z"
+      "updatedAt": "2026-12-23T07:44:34.000Z"
     },
     {
       "id": "lennney/stop-that-shit",
@@ -577,7 +577,7 @@
         "url": "https://github.com/agentscope-ai/ReMe"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T16:52:24.000Z"
+      "updatedAt": "2026-12-23T08:34:08.000Z"
     },
     {
       "id": "xiaobright/dsh-anchored-standard",
@@ -629,7 +629,7 @@
         "qr",
         "tunnel"
       ],
-      "updatedAt": "2026-12-22T06:37:02.000Z"
+      "updatedAt": "2026-12-23T07:36:54.000Z"
     },
     {
       "id": "poco-ai/Agentero",
@@ -640,7 +640,7 @@
         "url": "https://github.com/poco-ai/Agentero"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-22T14:41:00.000Z"
+      "updatedAt": "2026-12-23T05:17:39.000Z"
     },
     {
       "id": "Minglink/dsh-jailbreak-workflow",
@@ -710,7 +710,7 @@
         "goecs",
         "benchmark"
       ],
-      "updatedAt": "2026-12-21T03:20:57.000Z"
+      "updatedAt": "2026-12-23T02:54:07.000Z"
     },
     {
       "id": "sixtysevenlf/dsh-blender-plugin",
@@ -731,7 +731,7 @@
         "skill",
         "modeling"
       ],
-      "updatedAt": "2026-12-22T10:15:37.000Z"
+      "updatedAt": "2026-12-23T03:18:07.000Z"
     },
     {
       "id": "Jesseovo/last30days-skill-cn",
@@ -808,7 +808,7 @@
         "tencent",
         "wsa"
       ],
-      "updatedAt": "2026-12-22T20:22:34.000Z"
+      "updatedAt": "2026-12-23T07:38:33.000Z"
     },
     {
       "id": "Devin-AXIS/deepseek-design",
@@ -858,7 +858,7 @@
         "safety",
         "security"
       ],
-      "updatedAt": "2026-12-22T18:21:47.000Z"
+      "updatedAt": "2026-12-23T08:23:31.000Z"
     },
     {
       "id": "Ebony-Vinyl/EAC-design-world",
@@ -902,7 +902,7 @@
         "byok",
         "cordis"
       ],
-      "updatedAt": "2026-12-22T16:36:46.000Z"
+      "updatedAt": "2026-12-23T07:49:25.000Z"
     },
     {
       "id": "flizzywine/dsh-tavern",
@@ -913,7 +913,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-22T23:33:14.000Z"
+      "updatedAt": "2026-12-23T08:24:29.000Z"
     },
     {
       "id": "ADWMC/helm-d",
@@ -935,7 +935,7 @@
         "url": "https://github.com/openartifactsai/open-artifacts"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-23T00:18:10.000Z"
+      "updatedAt": "2026-12-23T07:33:51.000Z"
     },
     {
       "id": "woniuniuniu/dsh-media-desk",
@@ -988,7 +988,7 @@
         "history",
         "search"
       ],
-      "updatedAt": "2026-12-22T20:45:45.000Z"
+      "updatedAt": "2026-12-23T06:25:31.000Z"
     },
     {
       "id": "CallMeGuLab/dsh-purge-safe",
@@ -1082,6 +1082,26 @@
       "updatedAt": "2026-10-25T04:43:34.000Z"
     },
     {
+      "id": "uumit-ai/dsh-uumit-remote",
+      "name": "dsh-uumit-remote",
+      "displayName": "dsh-uumit-remote",
+      "summary": "DeepSeek Harness plugin hosted at uumit-ai/dsh-uumit-remote.",
+      "repository": {
+        "url": "https://github.com/uumit-ai/dsh-uumit-remote"
+      },
+      "license": "MIT",
+      "keywords": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "remote-access",
+        "uumit",
+        "tunnel",
+        "frp"
+      ],
+      "updatedAt": "2026-12-22T03:33:43.000Z"
+    },
+    {
       "id": "c1overzz/dsh-bili-scroll",
       "name": "dsh-bili-scroll",
       "displayName": "dsh-bili-scroll",
@@ -1117,7 +1137,7 @@
         "dsh-plugin",
         "deepseek-harness"
       ],
-      "updatedAt": "2026-12-21T16:08:19.000Z"
+      "updatedAt": "2026-12-23T01:39:30.000Z"
     },
     {
       "id": "0xsline/awesome-deepseek-harness",
@@ -1162,7 +1182,7 @@
         "screenshot",
         "plugin"
       ],
-      "updatedAt": "2026-12-22T17:11:29.000Z"
+      "updatedAt": "2026-12-23T03:29:15.000Z"
     },
     {
       "id": "omdsh-dev/dsh-mnemon",
@@ -1205,7 +1225,7 @@
         "byterover",
         "supermemory"
       ],
-      "updatedAt": "2026-12-22T20:11:39.000Z"
+      "updatedAt": "2026-12-23T08:33:35.000Z"
     },
     {
       "id": "op7418/dsh-guizang-design",
@@ -1283,7 +1303,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-22T23:42:48.000Z"
+      "updatedAt": "2026-12-23T08:32:13.000Z"
     },
     {
       "id": "fourzkw/dsh-drawai",
@@ -1375,17 +1395,6 @@
       "updatedAt": "2026-08-21T05:23:23.000Z"
     },
     {
-      "id": "TencentCloudBase/CloudBase-AI-Toolkit",
-      "name": "cloudbase-ai-toolkit",
-      "displayName": "CloudBase-AI-Toolkit",
-      "summary": "Backend for AI Agents — Database, Auth, Functions,Storage,Hosting via Plugin, Skills & MCP.",
-      "repository": {
-        "url": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-12-22T12:51:57.000Z"
-    },
-    {
       "id": "omdsh-dev/dsh-genui",
       "name": "@changfenhuang/dsh-genui",
       "displayName": "dsh-genui",
@@ -1402,6 +1411,17 @@
         "ui"
       ],
       "updatedAt": "2026-12-22T07:38:29.000Z"
+    },
+    {
+      "id": "TencentCloudBase/CloudBase-AI-Toolkit",
+      "name": "cloudbase-ai-toolkit",
+      "displayName": "CloudBase-AI-Toolkit",
+      "summary": "Backend for AI Agents — Database, Auth, Functions,Storage,Hosting via Plugin, Skills & MCP.",
+      "repository": {
+        "url": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-12-23T06:36:35.000Z"
     },
     {
       "id": "beiyege-01/dsh-voice-ai-girlfriend",
@@ -1439,7 +1459,7 @@
         "mobile",
         "https"
       ],
-      "updatedAt": "2026-12-22T14:24:39.000Z"
+      "updatedAt": "2026-12-23T07:39:18.000Z"
     },
     {
       "id": "LiPu-jpg/Openwrite",
@@ -1451,29 +1471,6 @@
       },
       "license": "Apache-2.0",
       "updatedAt": "2026-11-28T06:06:34.000Z"
-    },
-    {
-      "id": "liustack/modsearch",
-      "name": "@liustack/modsearch",
-      "displayName": "modsearch",
-      "summary": "🥇 The strongest free web search plugin for DeepSeek Harness, and the search bridge for every model without native web access. Free, no signup, no API key. Ask the web or X, get structured JSON evidence. | 🥇 全网最强的 DeepSeek Harness 免费联网搜索插件，免费免注册免 API key。为不能联网的模型补上搜索，问网页或 X，拿回结构化 JSON 证据（搜索、抓取、引用）。",
-      "repository": {
-        "url": "https://github.com/liustack/modsearch"
-      },
-      "license": "MIT",
-      "keywords": [
-        "search",
-        "web-fetch",
-        "cli",
-        "llm",
-        "agent",
-        "agent-skill",
-        "antigravity",
-        "modsearch",
-        "dsh-plugin",
-        "deepseek-harness"
-      ],
-      "updatedAt": "2026-11-25T19:12:24.000Z"
     },
     {
       "id": "ZXEB/dsh-purge",
@@ -1500,6 +1497,29 @@
       "updatedAt": "2026-12-19T19:15:23.000Z"
     },
     {
+      "id": "liustack/modsearch",
+      "name": "@liustack/modsearch",
+      "displayName": "modsearch",
+      "summary": "🥇 The strongest free web search plugin for DeepSeek Harness, and the search bridge for every model without native web access. Free, no signup, no API key. Ask the web or X, get structured JSON evidence. | 🥇 全网最强的 DeepSeek Harness 免费联网搜索插件，免费免注册免 API key。为不能联网的模型补上搜索，问网页或 X，拿回结构化 JSON 证据（搜索、抓取、引用）。",
+      "repository": {
+        "url": "https://github.com/liustack/modsearch"
+      },
+      "license": "MIT",
+      "keywords": [
+        "search",
+        "web-fetch",
+        "cli",
+        "llm",
+        "agent",
+        "agent-skill",
+        "antigravity",
+        "modsearch",
+        "dsh-plugin",
+        "deepseek-harness"
+      ],
+      "updatedAt": "2026-11-25T19:12:24.000Z"
+    },
+    {
       "id": "WNLUO/dsh-mobile-plugin",
       "name": "dsh-mobile-plugin",
       "displayName": "dsh-mobile-plugin",
@@ -1524,7 +1544,7 @@
         "android",
         "ios"
       ],
-      "updatedAt": "2026-12-22T23:56:56.000Z"
+      "updatedAt": "2026-12-23T07:51:41.000Z"
     },
     {
       "id": "Electricitysheep/dsh-handbook",
@@ -1585,6 +1605,26 @@
       "updatedAt": "2026-12-19T20:20:16.000Z"
     },
     {
+      "id": "SeaOf0/dsh-redteam-model",
+      "name": "@dsh-external/dsh-redteam-model",
+      "displayName": "dsh-redteam-model",
+      "summary": "基于dsh web实现的多种模式，目的是服务于redteam进行授权的安全研究，覆盖渗透测试、红队评估、代码审计等范围领域，请勿用于非法行为。（允许二开，赋予模块各位自己的业务逻辑，方法论只有自己熟练的才好用，好的方法论=好的生态）",
+      "repository": {
+        "url": "https://github.com/SeaOf0/dsh-redteam-model"
+      },
+      "license": "MIT",
+      "keywords": [
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-bundle",
+        "redteam",
+        "security"
+      ],
+      "updatedAt": "2026-10-27T02:05:14.000Z"
+    },
+    {
       "id": "Anionex/dsh-vision-toolkit",
       "name": "@anionex/dsh-vision-toolkit",
       "displayName": "dsh-vision-toolkit",
@@ -1609,46 +1649,6 @@
         "gui-automation"
       ],
       "updatedAt": "2026-12-19T15:14:04.000Z"
-    },
-    {
-      "id": "SeaOf0/dsh-redteam-model",
-      "name": "@dsh-external/dsh-redteam-model",
-      "displayName": "dsh-redteam-model",
-      "summary": "基于dsh web实现的多种模式，目的是服务于redteam进行授权的安全研究，覆盖渗透测试、红队评估、代码审计等范围领域，请勿用于非法行为。（允许二开，赋予模块各位自己的业务逻辑，方法论只有自己熟练的才好用，好的方法论=好的生态）",
-      "repository": {
-        "url": "https://github.com/SeaOf0/dsh-redteam-model"
-      },
-      "license": "MIT",
-      "keywords": [
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "dsh-bundle",
-        "redteam",
-        "security"
-      ],
-      "updatedAt": "2026-10-27T02:05:14.000Z"
-    },
-    {
-      "id": "uumit-ai/dsh-uumit-remote",
-      "name": "dsh-uumit-remote",
-      "displayName": "dsh-uumit-remote",
-      "summary": "DeepSeek Harness plugin hosted at uumit-ai/dsh-uumit-remote.",
-      "repository": {
-        "url": "https://github.com/uumit-ai/dsh-uumit-remote"
-      },
-      "license": "MIT",
-      "keywords": [
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "remote-access",
-        "uumit",
-        "tunnel",
-        "frp"
-      ],
-      "updatedAt": "2026-12-22T03:33:43.000Z"
     },
     {
       "id": "toby-bridges/api-relay-audit",
@@ -1812,7 +1812,7 @@
         "qq",
         "onebot"
       ],
-      "updatedAt": "2026-12-22T17:43:45.000Z"
+      "updatedAt": "2026-12-23T03:28:16.000Z"
     },
     {
       "id": "Han-1413141/dsh-cost-meter",
@@ -1839,7 +1839,7 @@
         "en",
         "language"
       ],
-      "updatedAt": "2026-12-17T12:44:00.000Z"
+      "updatedAt": "2026-12-23T05:39:36.000Z"
     },
     {
       "id": "chenxiachan/thoughtdag",
