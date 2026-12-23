@@ -43,7 +43,7 @@
         "url": "https://github.com/tw93/Mole"
       },
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-22T09:02:03.000Z"
+      "updatedAt": "2026-12-23T00:02:17.000Z"
     },
     {
       "id": "alchaincyf/nuwa-skill",
@@ -106,7 +106,7 @@
         "locomo",
         "memory-benchmarks"
       ],
-      "updatedAt": "2026-12-22T18:56:47.000Z"
+      "updatedAt": "2026-12-22T21:56:23.000Z"
     },
     {
       "id": "awesome-dsh-plugin/awesome-dsh-plugin",
@@ -125,7 +125,7 @@
         "deepseek-harness",
         "deepseek"
       ],
-      "updatedAt": "2026-12-22T17:05:19.000Z"
+      "updatedAt": "2026-12-22T22:50:47.000Z"
     },
     {
       "id": "kingcharleslzy-ai/dsh-purge",
@@ -185,7 +185,7 @@
         "url": "https://github.com/EverMind-AI/EverOS"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-22T07:46:54.000Z"
+      "updatedAt": "2026-12-22T22:27:07.000Z"
     },
     {
       "id": "MemTensor/MemOS",
@@ -217,7 +217,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-12-22T17:42:08.000Z"
+      "updatedAt": "2026-12-23T00:24:38.000Z"
     },
     {
       "id": "Tencent/BrowserSkill",
@@ -239,7 +239,7 @@
         "url": "https://github.com/Fei-Craft/DS-Bot"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-22T19:04:55.000Z"
+      "updatedAt": "2026-12-23T00:28:49.000Z"
     },
     {
       "id": "zhu1090093659/dsh-web",
@@ -295,7 +295,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-22T18:52:08.000Z"
+      "updatedAt": "2026-12-22T22:37:04.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -306,7 +306,7 @@
         "url": "https://github.com/plastic-labs/honcho"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-22T17:58:01.000Z"
+      "updatedAt": "2026-12-22T22:55:23.000Z"
     },
     {
       "id": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
@@ -440,7 +440,7 @@
         "token",
         "ui"
       ],
-      "updatedAt": "2026-12-22T18:24:09.000Z"
+      "updatedAt": "2026-12-22T20:06:17.000Z"
     },
     {
       "id": "omdsh-dev/DSH-better-sidebar",
@@ -808,7 +808,7 @@
         "tencent",
         "wsa"
       ],
-      "updatedAt": "2026-12-22T13:49:09.000Z"
+      "updatedAt": "2026-12-22T20:22:34.000Z"
     },
     {
       "id": "Devin-AXIS/deepseek-design",
@@ -913,7 +913,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-22T18:07:45.000Z"
+      "updatedAt": "2026-12-22T23:33:14.000Z"
     },
     {
       "id": "ADWMC/helm-d",
@@ -935,7 +935,7 @@
         "url": "https://github.com/openartifactsai/open-artifacts"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-22T17:37:21.000Z"
+      "updatedAt": "2026-12-23T00:18:10.000Z"
     },
     {
       "id": "woniuniuniu/dsh-media-desk",
@@ -988,7 +988,7 @@
         "history",
         "search"
       ],
-      "updatedAt": "2026-12-22T19:00:45.000Z"
+      "updatedAt": "2026-12-22T20:45:45.000Z"
     },
     {
       "id": "CallMeGuLab/dsh-purge-safe",
@@ -1205,7 +1205,7 @@
         "byterover",
         "supermemory"
       ],
-      "updatedAt": "2026-12-22T18:47:50.000Z"
+      "updatedAt": "2026-12-22T20:11:39.000Z"
     },
     {
       "id": "op7418/dsh-guizang-design",
@@ -1283,7 +1283,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-22T08:11:31.000Z"
+      "updatedAt": "2026-12-22T23:42:48.000Z"
     },
     {
       "id": "fourzkw/dsh-drawai",
@@ -1524,7 +1524,7 @@
         "android",
         "ios"
       ],
-      "updatedAt": "2026-12-22T18:29:30.000Z"
+      "updatedAt": "2026-12-22T23:56:56.000Z"
     },
     {
       "id": "Electricitysheep/dsh-handbook",
@@ -1631,6 +1631,26 @@
       "updatedAt": "2026-10-27T02:05:14.000Z"
     },
     {
+      "id": "uumit-ai/dsh-uumit-remote",
+      "name": "dsh-uumit-remote",
+      "displayName": "dsh-uumit-remote",
+      "summary": "DeepSeek Harness plugin hosted at uumit-ai/dsh-uumit-remote.",
+      "repository": {
+        "url": "https://github.com/uumit-ai/dsh-uumit-remote"
+      },
+      "license": "MIT",
+      "keywords": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "remote-access",
+        "uumit",
+        "tunnel",
+        "frp"
+      ],
+      "updatedAt": "2026-12-22T03:33:43.000Z"
+    },
+    {
       "id": "toby-bridges/api-relay-audit",
       "name": "dsh-api-relay-audit",
       "displayName": "api-relay-audit",
@@ -1730,26 +1750,6 @@
       },
       "license": "MIT",
       "updatedAt": "2026-12-20T13:48:10.000Z"
-    },
-    {
-      "id": "uumit-ai/dsh-uumit-remote",
-      "name": "dsh-uumit-remote",
-      "displayName": "dsh-uumit-remote",
-      "summary": "DeepSeek Harness plugin hosted at uumit-ai/dsh-uumit-remote.",
-      "repository": {
-        "url": "https://github.com/uumit-ai/dsh-uumit-remote"
-      },
-      "license": "MIT",
-      "keywords": [
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "remote-access",
-        "uumit",
-        "tunnel",
-        "frp"
-      ],
-      "updatedAt": "2026-12-22T03:33:43.000Z"
     },
     {
       "id": "SAOS-3624/dsh-see-now",
