@@ -10,7 +10,7 @@
         "url": "https://github.com/tt-a1i/archify"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-23T16:33:52.000Z"
+      "updatedAt": "2026-12-24T17:07:53.000Z"
     },
     {
       "id": "Ebony-Vinyl/dsh-our-free-model",
@@ -32,7 +32,7 @@
         "free-model",
         "llm-provider"
       ],
-      "updatedAt": "2026-12-24T09:07:51.000Z"
+      "updatedAt": "2026-12-24T13:37:53.000Z"
     },
     {
       "id": "tw93/Mole",
@@ -43,7 +43,7 @@
         "url": "https://github.com/tw93/Mole"
       },
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-24T12:02:52.000Z"
+      "updatedAt": "2026-12-24T16:29:46.000Z"
     },
     {
       "id": "alchaincyf/nuwa-skill",
@@ -125,7 +125,7 @@
         "deepseek-harness",
         "deepseek"
       ],
-      "updatedAt": "2026-12-24T01:15:50.000Z"
+      "updatedAt": "2026-12-24T20:01:54.000Z"
     },
     {
       "id": "kingcharleslzy-ai/dsh-purge",
@@ -174,7 +174,7 @@
         "market",
         "plugin-manager"
       ],
-      "updatedAt": "2026-12-24T09:45:04.000Z"
+      "updatedAt": "2026-12-24T16:17:03.000Z"
     },
     {
       "id": "EverMind-AI/EverOS",
@@ -196,7 +196,7 @@
         "url": "https://github.com/MemTensor/MemOS"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-24T13:05:35.000Z"
+      "updatedAt": "2026-12-24T16:08:21.000Z"
     },
     {
       "id": "superdesigndev/treg",
@@ -217,7 +217,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-12-24T13:21:06.000Z"
+      "updatedAt": "2026-12-24T15:25:07.000Z"
     },
     {
       "id": "Tencent/BrowserSkill",
@@ -239,7 +239,7 @@
         "url": "https://github.com/Fei-Craft/DS-Bot"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-24T13:33:01.000Z"
+      "updatedAt": "2026-12-24T20:07:13.000Z"
     },
     {
       "id": "zhu1090093659/dsh-web",
@@ -250,7 +250,7 @@
         "url": "https://github.com/zhu1090093659/dsh-web"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-24T13:21:44.000Z"
+      "updatedAt": "2026-12-24T15:49:48.000Z"
     },
     {
       "id": "elysia395/dsh-wallpaper-engine",
@@ -270,7 +270,7 @@
         "theme",
         "background"
       ],
-      "updatedAt": "2026-12-24T08:54:01.000Z"
+      "updatedAt": "2026-12-24T17:12:30.000Z"
     },
     {
       "id": "ccch1mneyyy/dsh-TUI",
@@ -295,7 +295,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-24T13:17:54.000Z"
+      "updatedAt": "2026-12-24T19:14:35.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -306,7 +306,7 @@
         "url": "https://github.com/plastic-labs/honcho"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-23T22:55:36.000Z"
+      "updatedAt": "2026-12-24T17:07:20.000Z"
     },
     {
       "id": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
@@ -440,7 +440,7 @@
         "token",
         "ui"
       ],
-      "updatedAt": "2026-12-24T12:14:14.000Z"
+      "updatedAt": "2026-12-24T16:36:49.000Z"
     },
     {
       "id": "omdsh-dev/DSH-better-sidebar",
@@ -495,7 +495,7 @@
         "end-to-end-encryption",
         "webrtc"
       ],
-      "updatedAt": "2026-12-24T10:55:57.000Z"
+      "updatedAt": "2026-12-24T14:05:40.000Z"
     },
     {
       "id": "lennney/stop-that-shit",
@@ -577,7 +577,7 @@
         "url": "https://github.com/agentscope-ai/ReMe"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-24T13:25:28.000Z"
+      "updatedAt": "2026-12-24T18:18:30.000Z"
     },
     {
       "id": "xiaobright/dsh-anchored-standard",
@@ -640,7 +640,7 @@
         "url": "https://github.com/poco-ai/Agentero"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-24T12:14:11.000Z"
+      "updatedAt": "2026-12-24T17:05:46.000Z"
     },
     {
       "id": "Minglink/dsh-jailbreak-workflow",
@@ -731,7 +731,7 @@
         "skill",
         "modeling"
       ],
-      "updatedAt": "2026-12-24T13:06:04.000Z"
+      "updatedAt": "2026-12-24T15:47:56.000Z"
     },
     {
       "id": "uumit-ai/dsh-uumit-remote",
@@ -878,7 +878,7 @@
         "safety",
         "security"
       ],
-      "updatedAt": "2026-12-24T13:19:17.000Z"
+      "updatedAt": "2026-12-24T17:33:47.000Z"
     },
     {
       "id": "shanliuling/dsh-image-gen",
@@ -911,7 +911,7 @@
         "byok",
         "cordis"
       ],
-      "updatedAt": "2026-12-23T15:29:28.000Z"
+      "updatedAt": "2026-12-24T15:42:04.000Z"
     },
     {
       "id": "Ebony-Vinyl/EAC-design-world",
@@ -944,7 +944,7 @@
         "url": "https://github.com/openartifactsai/open-artifacts"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-24T10:04:06.000Z"
+      "updatedAt": "2026-12-24T20:08:01.000Z"
     },
     {
       "id": "flizzywine/dsh-tavern",
@@ -955,7 +955,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-24T13:23:27.000Z"
+      "updatedAt": "2026-12-24T17:26:21.000Z"
     },
     {
       "id": "woniuniuniu/dsh-media-desk",
@@ -1008,7 +1008,7 @@
         "history",
         "search"
       ],
-      "updatedAt": "2026-12-24T10:28:58.000Z"
+      "updatedAt": "2026-12-24T17:41:22.000Z"
     },
     {
       "id": "CallMeGuLab/dsh-purge-safe",
@@ -1089,7 +1089,7 @@
         "pcb",
         "mcp"
       ],
-      "updatedAt": "2026-12-24T10:54:41.000Z"
+      "updatedAt": "2026-12-24T13:39:21.000Z"
     },
     {
       "id": "Ebony-Vinyl/EAC-Pack",
@@ -1182,7 +1182,7 @@
         "screenshot",
         "plugin"
       ],
-      "updatedAt": "2026-12-23T16:35:52.000Z"
+      "updatedAt": "2026-12-24T19:52:32.000Z"
     },
     {
       "id": "omdsh-dev/dsh-mnemon",
@@ -1225,7 +1225,7 @@
         "byterover",
         "supermemory"
       ],
-      "updatedAt": "2026-12-24T12:03:07.000Z"
+      "updatedAt": "2026-12-24T20:05:59.000Z"
     },
     {
       "id": "ZSeven-W/dsh-game-studio",
@@ -1292,7 +1292,7 @@
         "uia",
         "desktop-automation"
       ],
-      "updatedAt": "2026-12-23T17:03:34.000Z"
+      "updatedAt": "2026-12-24T19:31:59.000Z"
     },
     {
       "id": "fourzkw/dsh-drawai",
@@ -1333,7 +1333,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-24T11:12:53.000Z"
+      "updatedAt": "2026-12-24T18:18:51.000Z"
     },
     {
       "id": "kingcharleslzy-ai/DSH-Spicy",
@@ -1459,7 +1459,7 @@
         "mobile",
         "https"
       ],
-      "updatedAt": "2026-12-23T10:14:34.000Z"
+      "updatedAt": "2026-12-24T15:30:34.000Z"
     },
     {
       "id": "ZXEB/dsh-purge",
@@ -1517,7 +1517,7 @@
         "dsh-plugin",
         "deepseek-harness"
       ],
-      "updatedAt": "2026-11-25T19:12:24.000Z"
+      "updatedAt": "2026-12-24T19:54:55.000Z"
     },
     {
       "id": "WNLUO/dsh-mobile-plugin",
@@ -1684,6 +1684,27 @@
       "updatedAt": "2026-12-18T18:10:34.000Z"
     },
     {
+      "id": "modelgo/dsh-modelgo-provider",
+      "name": "@model-go/dsh-modelgo-provider",
+      "displayName": "dsh-modelgo-provider",
+      "summary": "ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key.",
+      "repository": {
+        "url": "https://github.com/modelgo/dsh-modelgo-provider"
+      },
+      "license": "MIT",
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "modelgo",
+        "llm-provider",
+        "openai-compatible",
+        "anthropic-compatible",
+        "gemini-api"
+      ],
+      "updatedAt": "2026-12-24T16:53:02.000Z"
+    },
+    {
       "id": "6shenhonghong9/dsh-startup-screen",
       "name": "dsh-startup-screen",
       "displayName": "dsh-startup-screen",
@@ -1728,28 +1749,7 @@
       "categories": [
         "skin"
       ],
-      "updatedAt": "2026-12-24T10:15:20.000Z"
-    },
-    {
-      "id": "modelgo/dsh-modelgo-provider",
-      "name": "@model-go/dsh-modelgo-provider",
-      "displayName": "dsh-modelgo-provider",
-      "summary": "ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key.",
-      "repository": {
-        "url": "https://github.com/modelgo/dsh-modelgo-provider"
-      },
-      "license": "MIT",
-      "keywords": [
-        "dsh",
-        "dsh-plugin",
-        "deepseek-harness",
-        "modelgo",
-        "llm-provider",
-        "openai-compatible",
-        "anthropic-compatible",
-        "gemini-api"
-      ],
-      "updatedAt": "2026-12-24T13:27:48.000Z"
+      "updatedAt": "2026-12-24T14:23:58.000Z"
     },
     {
       "id": "mindscale-noah/MindMemOS",
@@ -1810,7 +1810,7 @@
         "qq",
         "onebot"
       ],
-      "updatedAt": "2026-12-24T09:18:15.000Z"
+      "updatedAt": "2026-12-24T14:20:03.000Z"
     },
     {
       "id": "Jestions-dev/dsh-download-server",
@@ -1834,6 +1834,30 @@
         "dls"
       ],
       "updatedAt": "2026-12-23T13:40:07.000Z"
+    },
+    {
+      "id": "meka-im/google-trends-for-agent",
+      "name": "google-trends-for-agent",
+      "displayName": "google-trends-for-agent",
+      "summary": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
+      "repository": {
+        "url": "https://github.com/meka-im/google-trends-for-agent"
+      },
+      "license": "MIT",
+      "keywords": [
+        "agents",
+        "ai-agents",
+        "llm-tools",
+        "tool-calling",
+        "structured-output",
+        "google-trends",
+        "trends",
+        "search-interest",
+        "cli",
+        "mcp",
+        "dsh-plugin"
+      ],
+      "updatedAt": "2026-12-23T05:43:41.000Z"
     },
     {
       "id": "Han-1413141/dsh-cost-meter",
@@ -1860,27 +1884,7 @@
         "en",
         "language"
       ],
-      "updatedAt": "2026-12-24T12:18:06.000Z"
-    },
-    {
-      "id": "chenxiachan/thoughtdag",
-      "name": "thoughtdag",
-      "displayName": "thoughtdag",
-      "summary": "Your thinking deserves a map: an infinite canvas where LLM conversations grow into an editable thought graph. Wires are the context.",
-      "repository": {
-        "url": "https://github.com/chenxiachan/thoughtdag"
-      },
-      "license": "MIT",
-      "keywords": [
-        "llm",
-        "dag",
-        "canvas",
-        "react-flow",
-        "ai",
-        "knowledge-graph",
-        "research-tool"
-      ],
-      "updatedAt": "2026-12-08T23:20:57.000Z"
+      "updatedAt": "2026-12-24T14:52:15.000Z"
     }
   ],
   "page": {
