@@ -10,7 +10,7 @@
         "url": "https://github.com/tt-a1i/archify"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-24T17:07:53.000Z"
+      "updatedAt": "2026-12-25T03:05:38.000Z"
     },
     {
       "id": "Ebony-Vinyl/dsh-our-free-model",
@@ -43,7 +43,7 @@
         "url": "https://github.com/tw93/Mole"
       },
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-24T16:29:46.000Z"
+      "updatedAt": "2026-12-25T04:09:07.000Z"
     },
     {
       "id": "alchaincyf/nuwa-skill",
@@ -75,7 +75,7 @@
         "deepseek-harness",
         "agent-skill"
       ],
-      "updatedAt": "2026-12-23T11:16:05.000Z"
+      "updatedAt": "2026-12-25T02:53:19.000Z"
     },
     {
       "id": "rohitg00/agentmemory",
@@ -125,7 +125,7 @@
         "deepseek-harness",
         "deepseek"
       ],
-      "updatedAt": "2026-12-24T20:01:54.000Z"
+      "updatedAt": "2026-12-24T22:57:04.000Z"
     },
     {
       "id": "kingcharleslzy-ai/dsh-purge",
@@ -185,7 +185,7 @@
         "url": "https://github.com/EverMind-AI/EverOS"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-24T08:36:04.000Z"
+      "updatedAt": "2026-12-25T03:19:35.000Z"
     },
     {
       "id": "MemTensor/MemOS",
@@ -217,7 +217,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-12-24T15:25:07.000Z"
+      "updatedAt": "2026-12-25T04:26:15.000Z"
     },
     {
       "id": "Tencent/BrowserSkill",
@@ -239,7 +239,7 @@
         "url": "https://github.com/Fei-Craft/DS-Bot"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-24T20:07:13.000Z"
+      "updatedAt": "2026-12-25T04:45:29.000Z"
     },
     {
       "id": "zhu1090093659/dsh-web",
@@ -295,7 +295,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-24T19:14:35.000Z"
+      "updatedAt": "2026-12-25T04:46:38.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -420,7 +420,7 @@
         "deepseek-harness",
         "repository-tools"
       ],
-      "updatedAt": "2026-12-21T00:44:24.000Z"
+      "updatedAt": "2026-12-25T04:49:06.000Z"
     },
     {
       "id": "bowenliang123/dsh-context",
@@ -440,7 +440,7 @@
         "token",
         "ui"
       ],
-      "updatedAt": "2026-12-24T16:36:49.000Z"
+      "updatedAt": "2026-12-25T01:08:14.000Z"
     },
     {
       "id": "omdsh-dev/DSH-better-sidebar",
@@ -495,7 +495,7 @@
         "end-to-end-encryption",
         "webrtc"
       ],
-      "updatedAt": "2026-12-24T14:05:40.000Z"
+      "updatedAt": "2026-12-25T04:01:17.000Z"
     },
     {
       "id": "lennney/stop-that-shit",
@@ -509,7 +509,31 @@
       "keywords": [
         "pi-package"
       ],
-      "updatedAt": "2026-12-23T16:55:23.000Z"
+      "updatedAt": "2026-12-25T01:54:52.000Z"
+    },
+    {
+      "id": "helloHub1212/dsh-windows-mcp",
+      "name": "dsh-windows-mcp",
+      "displayName": "dsh-windows-mcp",
+      "summary": "Windows desktop automation for DeepSeek Harness: the in-box MCP client bridge mounted against CursorTouch/Windows-MCP, with an off-by-default Computer Use switch and an in-app dependency installer.",
+      "repository": {
+        "url": "https://github.com/helloHub1212/dsh-windows-mcp"
+      },
+      "license": "MIT",
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "mcp",
+        "model-context-protocol",
+        "windows",
+        "windows-mcp",
+        "automation",
+        "computer-use",
+        "ui-automation",
+        "screenshot"
+      ],
+      "updatedAt": "2026-12-17T02:29:33.000Z"
     },
     {
       "id": "xmanrui/dsh-im",
@@ -545,30 +569,6 @@
       "updatedAt": "2026-12-14T18:32:26.000Z"
     },
     {
-      "id": "helloHub1212/dsh-windows-mcp",
-      "name": "dsh-windows-mcp",
-      "displayName": "dsh-windows-mcp",
-      "summary": "Windows desktop automation for DeepSeek Harness: the in-box MCP client bridge mounted against CursorTouch/Windows-MCP, with an off-by-default Computer Use switch and an in-app dependency installer.",
-      "repository": {
-        "url": "https://github.com/helloHub1212/dsh-windows-mcp"
-      },
-      "license": "MIT",
-      "keywords": [
-        "dsh",
-        "dsh-plugin",
-        "deepseek-harness",
-        "mcp",
-        "model-context-protocol",
-        "windows",
-        "windows-mcp",
-        "automation",
-        "computer-use",
-        "ui-automation",
-        "screenshot"
-      ],
-      "updatedAt": "2026-12-17T02:29:33.000Z"
-    },
-    {
       "id": "agentscope-ai/ReMe",
       "name": "agentscope-ai/ReMe",
       "displayName": "ReMe",
@@ -577,7 +577,7 @@
         "url": "https://github.com/agentscope-ai/ReMe"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-24T18:18:30.000Z"
+      "updatedAt": "2026-12-25T04:40:10.000Z"
     },
     {
       "id": "xiaobright/dsh-anchored-standard",
@@ -640,7 +640,7 @@
         "url": "https://github.com/poco-ai/Agentero"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-24T17:05:46.000Z"
+      "updatedAt": "2026-12-25T02:54:19.000Z"
     },
     {
       "id": "Minglink/dsh-jailbreak-workflow",
@@ -693,7 +693,7 @@
         "model-provider",
         "credits"
       ],
-      "updatedAt": "2026-12-24T10:46:05.000Z"
+      "updatedAt": "2026-12-24T21:33:03.000Z"
     },
     {
       "id": "oneclickvirt/ecs",
@@ -731,7 +731,7 @@
         "skill",
         "modeling"
       ],
-      "updatedAt": "2026-12-24T15:47:56.000Z"
+      "updatedAt": "2026-12-25T03:41:13.000Z"
     },
     {
       "id": "uumit-ai/dsh-uumit-remote",
@@ -803,7 +803,7 @@
         "tencent",
         "wsa"
       ],
-      "updatedAt": "2026-12-24T09:59:19.000Z"
+      "updatedAt": "2026-12-25T04:42:15.000Z"
     },
     {
       "id": "Jesseovo/last30days-skill-cn",
@@ -944,7 +944,7 @@
         "url": "https://github.com/openartifactsai/open-artifacts"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-24T20:08:01.000Z"
+      "updatedAt": "2026-12-25T02:28:14.000Z"
     },
     {
       "id": "flizzywine/dsh-tavern",
@@ -955,7 +955,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-24T17:26:21.000Z"
+      "updatedAt": "2026-12-25T03:57:58.000Z"
     },
     {
       "id": "woniuniuniu/dsh-media-desk",
@@ -1008,7 +1008,7 @@
         "history",
         "search"
       ],
-      "updatedAt": "2026-12-24T17:41:22.000Z"
+      "updatedAt": "2026-12-25T03:50:13.000Z"
     },
     {
       "id": "CallMeGuLab/dsh-purge-safe",
@@ -1137,7 +1137,7 @@
         "dsh-plugin",
         "deepseek-harness"
       ],
-      "updatedAt": "2026-12-23T01:39:30.000Z"
+      "updatedAt": "2026-12-25T03:34:31.000Z"
     },
     {
       "id": "0xsline/awesome-deepseek-harness",
@@ -1225,7 +1225,7 @@
         "byterover",
         "supermemory"
       ],
-      "updatedAt": "2026-12-24T20:05:59.000Z"
+      "updatedAt": "2026-12-25T02:05:04.000Z"
     },
     {
       "id": "ZSeven-W/dsh-game-studio",
@@ -1333,7 +1333,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-24T18:18:51.000Z"
+      "updatedAt": "2026-12-25T00:52:17.000Z"
     },
     {
       "id": "kingcharleslzy-ai/DSH-Spicy",
@@ -1421,7 +1421,7 @@
         "url": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-24T12:16:53.000Z"
+      "updatedAt": "2026-12-25T04:24:33.000Z"
     },
     {
       "id": "beiyege-01/dsh-voice-ai-girlfriend",
@@ -1544,7 +1544,7 @@
         "android",
         "ios"
       ],
-      "updatedAt": "2026-12-24T10:42:39.000Z"
+      "updatedAt": "2026-12-25T04:43:53.000Z"
     },
     {
       "id": "Electricitysheep/dsh-handbook",
@@ -1565,7 +1565,7 @@
         "url": "https://github.com/Alice-Marx/dsh-model-router"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-18T11:18:17.000Z"
+      "updatedAt": "2026-12-25T04:39:09.000Z"
     },
     {
       "id": "csyangwen/dsh-memory-evolve",
@@ -1577,6 +1577,27 @@
       },
       "license": "MIT",
       "updatedAt": "2026-10-29T14:45:44.000Z"
+    },
+    {
+      "id": "modelgo/dsh-modelgo-provider",
+      "name": "@model-go/dsh-modelgo-provider",
+      "displayName": "dsh-modelgo-provider",
+      "summary": "ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key.",
+      "repository": {
+        "url": "https://github.com/modelgo/dsh-modelgo-provider"
+      },
+      "license": "MIT",
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "modelgo",
+        "llm-provider",
+        "openai-compatible",
+        "anthropic-compatible",
+        "gemini-api"
+      ],
+      "updatedAt": "2026-12-25T04:30:36.000Z"
     },
     {
       "id": "c3cvld7aag/fujiang-dsh",
@@ -1684,27 +1705,6 @@
       "updatedAt": "2026-12-18T18:10:34.000Z"
     },
     {
-      "id": "modelgo/dsh-modelgo-provider",
-      "name": "@model-go/dsh-modelgo-provider",
-      "displayName": "dsh-modelgo-provider",
-      "summary": "ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key.",
-      "repository": {
-        "url": "https://github.com/modelgo/dsh-modelgo-provider"
-      },
-      "license": "MIT",
-      "keywords": [
-        "dsh",
-        "dsh-plugin",
-        "deepseek-harness",
-        "modelgo",
-        "llm-provider",
-        "openai-compatible",
-        "anthropic-compatible",
-        "gemini-api"
-      ],
-      "updatedAt": "2026-12-24T16:53:02.000Z"
-    },
-    {
       "id": "6shenhonghong9/dsh-startup-screen",
       "name": "dsh-startup-screen",
       "displayName": "dsh-startup-screen",
@@ -1749,7 +1749,7 @@
       "categories": [
         "skin"
       ],
-      "updatedAt": "2026-12-24T14:23:58.000Z"
+      "updatedAt": "2026-12-25T04:35:23.000Z"
     },
     {
       "id": "mindscale-noah/MindMemOS",
@@ -1796,6 +1796,30 @@
       "updatedAt": "2026-12-15T09:56:01.000Z"
     },
     {
+      "id": "meka-im/google-trends-for-agent",
+      "name": "google-trends-for-agent",
+      "displayName": "google-trends-for-agent",
+      "summary": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
+      "repository": {
+        "url": "https://github.com/meka-im/google-trends-for-agent"
+      },
+      "license": "MIT",
+      "keywords": [
+        "agents",
+        "ai-agents",
+        "llm-tools",
+        "tool-calling",
+        "structured-output",
+        "google-trends",
+        "trends",
+        "search-interest",
+        "cli",
+        "mcp",
+        "dsh-plugin"
+      ],
+      "updatedAt": "2026-12-23T05:43:41.000Z"
+    },
+    {
       "id": "aureth-labs/dsh-aurabot",
       "name": "dsh-aurabot-qq",
       "displayName": "dsh-aurabot",
@@ -1836,30 +1860,6 @@
       "updatedAt": "2026-12-23T13:40:07.000Z"
     },
     {
-      "id": "meka-im/google-trends-for-agent",
-      "name": "google-trends-for-agent",
-      "displayName": "google-trends-for-agent",
-      "summary": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
-      "repository": {
-        "url": "https://github.com/meka-im/google-trends-for-agent"
-      },
-      "license": "MIT",
-      "keywords": [
-        "agents",
-        "ai-agents",
-        "llm-tools",
-        "tool-calling",
-        "structured-output",
-        "google-trends",
-        "trends",
-        "search-interest",
-        "cli",
-        "mcp",
-        "dsh-plugin"
-      ],
-      "updatedAt": "2026-12-23T05:43:41.000Z"
-    },
-    {
       "id": "Han-1413141/dsh-cost-meter",
       "name": "dsh-cost-meter",
       "displayName": "dsh-cost-meter",
@@ -1884,7 +1884,7 @@
         "en",
         "language"
       ],
-      "updatedAt": "2026-12-24T14:52:15.000Z"
+      "updatedAt": "2026-12-25T03:48:47.000Z"
     }
   ],
   "page": {
