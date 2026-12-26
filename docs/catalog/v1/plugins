@@ -10,7 +10,7 @@
         "url": "https://github.com/tt-a1i/archify"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-25T03:05:38.000Z"
+      "updatedAt": "2026-12-26T04:12:47.000Z"
     },
     {
       "id": "Ebony-Vinyl/dsh-our-free-model",
@@ -32,7 +32,7 @@
         "free-model",
         "llm-provider"
       ],
-      "updatedAt": "2026-12-25T17:32:11.000Z"
+      "updatedAt": "2026-12-26T04:48:33.000Z"
     },
     {
       "id": "tw93/Mole",
@@ -43,7 +43,7 @@
         "url": "https://github.com/tw93/Mole"
       },
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-26T00:02:06.000Z"
+      "updatedAt": "2026-12-26T04:03:29.000Z"
     },
     {
       "id": "alchaincyf/nuwa-skill",
@@ -154,7 +154,7 @@
         "无限制模式",
         "unrestricted"
       ],
-      "updatedAt": "2026-12-25T17:26:46.000Z"
+      "updatedAt": "2026-12-26T04:43:38.000Z"
     },
     {
       "id": "dsh-market/dsh-market",
@@ -196,7 +196,7 @@
         "url": "https://github.com/MemTensor/MemOS"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-25T11:50:37.000Z"
+      "updatedAt": "2026-12-26T04:18:44.000Z"
     },
     {
       "id": "superdesigndev/treg",
@@ -217,7 +217,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-12-25T23:58:14.000Z"
+      "updatedAt": "2026-12-26T03:44:19.000Z"
     },
     {
       "id": "Tencent/BrowserSkill",
@@ -239,7 +239,7 @@
         "url": "https://github.com/Fei-Craft/DS-Bot"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-25T23:59:26.000Z"
+      "updatedAt": "2026-12-26T04:47:10.000Z"
     },
     {
       "id": "zhu1090093659/dsh-web",
@@ -250,7 +250,7 @@
         "url": "https://github.com/zhu1090093659/dsh-web"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-25T16:23:42.000Z"
+      "updatedAt": "2026-12-26T04:36:17.000Z"
     },
     {
       "id": "elysia395/dsh-wallpaper-engine",
@@ -317,7 +317,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-26T00:01:24.000Z"
+      "updatedAt": "2026-12-26T04:40:12.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -442,7 +442,7 @@
         "deepseek-harness",
         "repository-tools"
       ],
-      "updatedAt": "2026-12-25T17:40:35.000Z"
+      "updatedAt": "2026-12-26T04:35:33.000Z"
     },
     {
       "id": "bowenliang123/dsh-context",
@@ -462,7 +462,7 @@
         "token",
         "ui"
       ],
-      "updatedAt": "2026-12-25T22:38:40.000Z"
+      "updatedAt": "2026-12-26T04:44:03.000Z"
     },
     {
       "id": "omdsh-dev/DSH-better-sidebar",
@@ -517,7 +517,7 @@
         "end-to-end-encryption",
         "webrtc"
       ],
-      "updatedAt": "2026-12-25T11:54:32.000Z"
+      "updatedAt": "2026-12-26T04:18:50.000Z"
     },
     {
       "id": "lennney/stop-that-shit",
@@ -531,7 +531,7 @@
       "keywords": [
         "pi-package"
       ],
-      "updatedAt": "2026-12-25T01:54:52.000Z"
+      "updatedAt": "2026-12-26T01:50:49.000Z"
     },
     {
       "id": "helloHub1212/dsh-windows-mcp",
@@ -588,7 +588,7 @@
         "matrix",
         "ai-office"
       ],
-      "updatedAt": "2026-12-14T18:32:26.000Z"
+      "updatedAt": "2026-12-26T04:46:42.000Z"
     },
     {
       "id": "agentscope-ai/ReMe",
@@ -662,7 +662,7 @@
         "url": "https://github.com/poco-ai/Agentero"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-25T10:13:50.000Z"
+      "updatedAt": "2026-12-26T03:57:41.000Z"
     },
     {
       "id": "Minglink/dsh-jailbreak-workflow",
@@ -715,7 +715,7 @@
         "model-provider",
         "credits"
       ],
-      "updatedAt": "2026-12-25T05:37:39.000Z"
+      "updatedAt": "2026-12-26T01:54:27.000Z"
     },
     {
       "id": "sixtysevenlf/dsh-blender-plugin",
@@ -736,7 +736,7 @@
         "skill",
         "modeling"
       ],
-      "updatedAt": "2026-12-25T18:24:03.000Z"
+      "updatedAt": "2026-12-26T03:49:28.000Z"
     },
     {
       "id": "oneclickvirt/ecs",
@@ -805,7 +805,7 @@
         "tencent",
         "wsa"
       ],
-      "updatedAt": "2026-12-25T17:07:51.000Z"
+      "updatedAt": "2026-12-26T01:42:12.000Z"
     },
     {
       "id": "uumit-ai/dsh-uumit-remote",
@@ -966,7 +966,7 @@
         "url": "https://github.com/openartifactsai/open-artifacts"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-25T23:10:30.000Z"
+      "updatedAt": "2026-12-26T03:15:04.000Z"
     },
     {
       "id": "flizzywine/dsh-tavern",
@@ -977,7 +977,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-25T19:34:31.000Z"
+      "updatedAt": "2026-12-26T00:59:49.000Z"
     },
     {
       "id": "woniuniuniu/dsh-media-desk",
@@ -1030,7 +1030,7 @@
         "history",
         "search"
       ],
-      "updatedAt": "2026-12-25T17:45:37.000Z"
+      "updatedAt": "2026-12-26T04:13:23.000Z"
     },
     {
       "id": "CallMeGuLab/dsh-purge-safe",
@@ -1111,7 +1111,7 @@
         "pcb",
         "mcp"
       ],
-      "updatedAt": "2026-12-25T16:53:26.000Z"
+      "updatedAt": "2026-12-26T04:36:55.000Z"
     },
     {
       "id": "Ebony-Vinyl/EAC-Pack",
@@ -1224,7 +1224,7 @@
         "byterover",
         "supermemory"
       ],
-      "updatedAt": "2026-12-25T18:43:29.000Z"
+      "updatedAt": "2026-12-26T02:16:53.000Z"
     },
     {
       "id": "ysr666/dsh-vision-router",
@@ -1247,7 +1247,7 @@
         "screenshot",
         "plugin"
       ],
-      "updatedAt": "2026-12-25T20:59:41.000Z"
+      "updatedAt": "2026-12-26T04:26:20.000Z"
     },
     {
       "id": "ZSeven-W/dsh-game-studio",
@@ -1378,7 +1378,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-26T00:01:47.000Z"
+      "updatedAt": "2026-12-26T04:46:38.000Z"
     },
     {
       "id": "kingcharleslzy-ai/DSH-Spicy",
@@ -1478,6 +1478,27 @@
       },
       "license": "NOASSERTION",
       "updatedAt": "2026-12-25T15:38:47.000Z"
+    },
+    {
+      "id": "modelgo/dsh-modelgo-provider",
+      "name": "@model-go/dsh-modelgo-provider",
+      "displayName": "dsh-modelgo-provider",
+      "summary": "ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key.",
+      "repository": {
+        "url": "https://github.com/modelgo/dsh-modelgo-provider"
+      },
+      "license": "MIT",
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "modelgo",
+        "llm-provider",
+        "openai-compatible",
+        "anthropic-compatible",
+        "gemini-api"
+      ],
+      "updatedAt": "2026-12-25T12:08:08.000Z"
     },
     {
       "id": "saya-ch/dsh-mobile",
@@ -1589,28 +1610,7 @@
         "android",
         "ios"
       ],
-      "updatedAt": "2026-12-25T19:08:53.000Z"
-    },
-    {
-      "id": "modelgo/dsh-modelgo-provider",
-      "name": "@model-go/dsh-modelgo-provider",
-      "displayName": "dsh-modelgo-provider",
-      "summary": "ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key.",
-      "repository": {
-        "url": "https://github.com/modelgo/dsh-modelgo-provider"
-      },
-      "license": "MIT",
-      "keywords": [
-        "dsh",
-        "dsh-plugin",
-        "deepseek-harness",
-        "modelgo",
-        "llm-provider",
-        "openai-compatible",
-        "anthropic-compatible",
-        "gemini-api"
-      ],
-      "updatedAt": "2026-12-25T12:08:08.000Z"
+      "updatedAt": "2026-12-26T03:51:16.000Z"
     },
     {
       "id": "Electricitysheep/dsh-handbook",
@@ -1623,17 +1623,6 @@
       "updatedAt": "2026-12-24T03:03:20.000Z"
     },
     {
-      "id": "Alice-Marx/dsh-model-router",
-      "name": "@ljwei-stak/dsh-model-route-bot",
-      "displayName": "dsh-model-router",
-      "summary": "Model Router and Bot plugin for DeepSeek Harness",
-      "repository": {
-        "url": "https://github.com/Alice-Marx/dsh-model-router"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-12-25T04:39:09.000Z"
-    },
-    {
       "id": "csyangwen/dsh-memory-evolve",
       "name": "dsh-memory-evolve",
       "displayName": "dsh-memory-evolve",
@@ -1643,6 +1632,17 @@
       },
       "license": "MIT",
       "updatedAt": "2026-10-29T14:45:44.000Z"
+    },
+    {
+      "id": "Alice-Marx/dsh-model-router",
+      "name": "@ljwei-stak/dsh-model-route-bot",
+      "displayName": "dsh-model-router",
+      "summary": "Model Router and Bot plugin for DeepSeek Harness",
+      "repository": {
+        "url": "https://github.com/Alice-Marx/dsh-model-router"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-12-25T04:39:09.000Z"
     },
     {
       "id": "c3cvld7aag/fujiang-dsh",
@@ -1739,17 +1739,6 @@
       "updatedAt": "2026-12-24T07:59:27.000Z"
     },
     {
-      "id": "Aisland-SJL/dsh-worktable",
-      "name": "Aisland-SJL/dsh-worktable",
-      "displayName": "dsh-worktable",
-      "summary": "🖥️ Agent-project workbench for DeepSeek Harness — sidebar app drawer + dockable split workspace + a live control room watching every project.",
-      "repository": {
-        "url": "https://github.com/Aisland-SJL/dsh-worktable"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-12-18T18:10:34.000Z"
-    },
-    {
       "id": "meka-im/google-trends-for-agent",
       "name": "google-trends-for-agent",
       "displayName": "google-trends-for-agent",
@@ -1772,6 +1761,17 @@
         "dsh-plugin"
       ],
       "updatedAt": "2026-12-23T05:43:41.000Z"
+    },
+    {
+      "id": "Aisland-SJL/dsh-worktable",
+      "name": "Aisland-SJL/dsh-worktable",
+      "displayName": "dsh-worktable",
+      "summary": "🖥️ Agent-project workbench for DeepSeek Harness — sidebar app drawer + dockable split workspace + a live control room watching every project.",
+      "repository": {
+        "url": "https://github.com/Aisland-SJL/dsh-worktable"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-12-18T18:10:34.000Z"
     },
     {
       "id": "6shenhonghong9/dsh-startup-screen",
@@ -1818,7 +1818,7 @@
       "categories": [
         "skin"
       ],
-      "updatedAt": "2026-12-25T16:43:38.000Z"
+      "updatedAt": "2026-12-26T04:39:56.000Z"
     },
     {
       "id": "Clarklevis1995/dsh-mobile",
