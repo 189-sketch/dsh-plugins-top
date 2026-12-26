@@ -43,7 +43,7 @@
         "url": "https://github.com/tw93/Mole"
       },
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-25T16:06:12.000Z"
+      "updatedAt": "2026-12-26T00:02:06.000Z"
     },
     {
       "id": "alchaincyf/nuwa-skill",
@@ -106,7 +106,7 @@
         "locomo",
         "memory-benchmarks"
       ],
-      "updatedAt": "2026-12-25T16:04:43.000Z"
+      "updatedAt": "2026-12-25T20:02:17.000Z"
     },
     {
       "id": "awesome-dsh-plugin/awesome-dsh-plugin",
@@ -125,7 +125,7 @@
         "deepseek-harness",
         "deepseek"
       ],
-      "updatedAt": "2026-12-25T19:54:38.000Z"
+      "updatedAt": "2026-12-25T22:52:56.000Z"
     },
     {
       "id": "kingcharleslzy-ai/dsh-purge",
@@ -174,7 +174,7 @@
         "market",
         "plugin-manager"
       ],
-      "updatedAt": "2026-12-25T18:15:43.000Z"
+      "updatedAt": "2026-12-25T20:09:33.000Z"
     },
     {
       "id": "EverMind-AI/EverOS",
@@ -217,7 +217,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-12-25T15:39:39.000Z"
+      "updatedAt": "2026-12-25T23:58:14.000Z"
     },
     {
       "id": "Tencent/BrowserSkill",
@@ -229,6 +229,17 @@
       },
       "license": "MIT",
       "updatedAt": "2026-12-24T12:39:32.000Z"
+    },
+    {
+      "id": "Fei-Craft/DS-Bot",
+      "name": "Fei-Craft/DS-Bot",
+      "displayName": "DS-Bot",
+      "summary": "A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.",
+      "repository": {
+        "url": "https://github.com/Fei-Craft/DS-Bot"
+      },
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-25T23:59:26.000Z"
     },
     {
       "id": "zhu1090093659/dsh-web",
@@ -281,7 +292,7 @@
         "deepseek-harness",
         "dsh-plugin"
       ],
-      "updatedAt": "2026-12-25T17:21:31.000Z"
+      "updatedAt": "2026-12-25T21:54:00.000Z"
     },
     {
       "id": "ccch1mneyyy/dsh-TUI",
@@ -306,7 +317,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-25T19:53:43.000Z"
+      "updatedAt": "2026-12-26T00:01:24.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -317,7 +328,7 @@
         "url": "https://github.com/plastic-labs/honcho"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-25T19:18:09.000Z"
+      "updatedAt": "2026-12-25T23:04:28.000Z"
     },
     {
       "id": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
@@ -451,7 +462,7 @@
         "token",
         "ui"
       ],
-      "updatedAt": "2026-12-25T15:13:29.000Z"
+      "updatedAt": "2026-12-25T22:38:40.000Z"
     },
     {
       "id": "omdsh-dev/DSH-better-sidebar",
@@ -947,6 +958,17 @@
       "updatedAt": "2026-12-24T09:20:52.000Z"
     },
     {
+      "id": "openartifactsai/open-artifacts",
+      "name": "open-artifacts-workspace",
+      "displayName": "open-artifacts",
+      "summary": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "repository": {
+        "url": "https://github.com/openartifactsai/open-artifacts"
+      },
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-25T23:10:30.000Z"
+    },
+    {
       "id": "flizzywine/dsh-tavern",
       "name": "dsh-profile-tavern",
       "displayName": "dsh-tavern",
@@ -1225,7 +1247,7 @@
         "screenshot",
         "plugin"
       ],
-      "updatedAt": "2026-12-25T19:34:04.000Z"
+      "updatedAt": "2026-12-25T20:59:41.000Z"
     },
     {
       "id": "ZSeven-W/dsh-game-studio",
@@ -1356,7 +1378,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-25T19:52:59.000Z"
+      "updatedAt": "2026-12-26T00:01:47.000Z"
     },
     {
       "id": "kingcharleslzy-ai/DSH-Spicy",
@@ -1703,7 +1725,7 @@
         "url": "https://github.com/zenstory-ai/oh-story-dsh"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-25T19:53:57.000Z"
+      "updatedAt": "2026-12-25T20:00:05.000Z"
     },
     {
       "id": "toby-bridges/api-relay-audit",
@@ -1726,6 +1748,30 @@
       },
       "license": "MIT",
       "updatedAt": "2026-12-18T18:10:34.000Z"
+    },
+    {
+      "id": "meka-im/google-trends-for-agent",
+      "name": "google-trends-for-agent",
+      "displayName": "google-trends-for-agent",
+      "summary": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
+      "repository": {
+        "url": "https://github.com/meka-im/google-trends-for-agent"
+      },
+      "license": "MIT",
+      "keywords": [
+        "agents",
+        "ai-agents",
+        "llm-tools",
+        "tool-calling",
+        "structured-output",
+        "google-trends",
+        "trends",
+        "search-interest",
+        "cli",
+        "mcp",
+        "dsh-plugin"
+      ],
+      "updatedAt": "2026-12-23T05:43:41.000Z"
     },
     {
       "id": "6shenhonghong9/dsh-startup-screen",
@@ -1773,30 +1819,6 @@
         "skin"
       ],
       "updatedAt": "2026-12-25T16:43:38.000Z"
-    },
-    {
-      "id": "meka-im/google-trends-for-agent",
-      "name": "google-trends-for-agent",
-      "displayName": "google-trends-for-agent",
-      "summary": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
-      "repository": {
-        "url": "https://github.com/meka-im/google-trends-for-agent"
-      },
-      "license": "MIT",
-      "keywords": [
-        "agents",
-        "ai-agents",
-        "llm-tools",
-        "tool-calling",
-        "structured-output",
-        "google-trends",
-        "trends",
-        "search-interest",
-        "cli",
-        "mcp",
-        "dsh-plugin"
-      ],
-      "updatedAt": "2026-12-23T05:43:41.000Z"
     },
     {
       "id": "Clarklevis1995/dsh-mobile",
@@ -1858,56 +1880,6 @@
         "onebot"
       ],
       "updatedAt": "2026-12-24T14:20:03.000Z"
-    },
-    {
-      "id": "Jestions-dev/dsh-download-server",
-      "name": "dsh-dl-server",
-      "displayName": "dsh-download-server",
-      "summary": "DLS — DSH Download Server: a global, session-aware, persistent download queue for DeepSeek Harness.",
-      "repository": {
-        "url": "https://github.com/Jestions-dev/dsh-download-server"
-      },
-      "license": "MIT",
-      "keywords": [
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "download",
-        "downloader",
-        "queue",
-        "segmented",
-        "resume",
-        "aria2",
-        "dls"
-      ],
-      "updatedAt": "2026-12-25T05:55:51.000Z"
-    },
-    {
-      "id": "Han-1413141/dsh-cost-meter",
-      "name": "dsh-cost-meter",
-      "displayName": "dsh-cost-meter",
-      "summary": "Cost tracking for DeepSeek Harness: session and model costs, token usage, budgets, provider balances, and coding-plan quotas. Bilingual English/Chinese UI.",
-      "repository": {
-        "url": "https://github.com/Han-1413141/dsh-cost-meter"
-      },
-      "license": "MIT",
-      "keywords": [
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "client-plugin",
-        "cost",
-        "usage",
-        "billing",
-        "budget",
-        "i18n",
-        "bilingual",
-        "zh",
-        "en",
-        "language"
-      ],
-      "updatedAt": "2026-12-25T03:48:47.000Z"
     }
   ],
   "page": {
