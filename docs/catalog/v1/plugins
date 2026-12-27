@@ -106,7 +106,7 @@
         "locomo",
         "memory-benchmarks"
       ],
-      "updatedAt": "2026-12-27T18:31:28.000Z"
+      "updatedAt": "2026-12-27T23:09:39.000Z"
     },
     {
       "id": "awesome-dsh-plugin/awesome-dsh-plugin",
@@ -125,7 +125,7 @@
         "deepseek-harness",
         "deepseek"
       ],
-      "updatedAt": "2026-12-27T16:46:46.000Z"
+      "updatedAt": "2026-12-27T22:50:50.000Z"
     },
     {
       "id": "kingcharleslzy-ai/dsh-purge",
@@ -154,7 +154,7 @@
         "无限制模式",
         "unrestricted"
       ],
-      "updatedAt": "2026-12-27T15:22:43.000Z"
+      "updatedAt": "2026-12-27T23:44:33.000Z"
     },
     {
       "id": "dsh-market/dsh-market",
@@ -217,7 +217,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-12-27T14:49:31.000Z"
+      "updatedAt": "2026-12-27T23:46:05.000Z"
     },
     {
       "id": "Tencent/BrowserSkill",
@@ -259,7 +259,7 @@
         "url": "https://github.com/Fei-Craft/DS-Bot"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T19:02:28.000Z"
+      "updatedAt": "2026-12-27T23:49:25.000Z"
     },
     {
       "id": "zhu1090093659/dsh-web",
@@ -317,7 +317,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-27T19:03:15.000Z"
+      "updatedAt": "2026-12-27T22:11:40.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -699,25 +699,6 @@
       "updatedAt": "2026-12-27T07:51:27.000Z"
     },
     {
-      "id": "dingminhua/dsh-connect-workbuddy",
-      "name": "dsh-connect-workbuddy",
-      "displayName": "dsh-connect-workbuddy",
-      "summary": "Connect locally signed-in WorkBuddy models to DeepSeek Harness with a read-only credits overview and model management.",
-      "repository": {
-        "url": "https://github.com/dingminhua/dsh-connect-workbuddy"
-      },
-      "license": "MIT",
-      "keywords": [
-        "dsh-plugin",
-        "deepseek-harness",
-        "workbuddy",
-        "codebuddy",
-        "model-provider",
-        "credits"
-      ],
-      "updatedAt": "2026-12-27T16:15:34.000Z"
-    },
-    {
       "id": "uumit-ai/dsh-uumit-remote",
       "name": "dsh-uumit-remote",
       "displayName": "dsh-uumit-remote",
@@ -736,6 +717,25 @@
         "frp"
       ],
       "updatedAt": "2026-12-25T09:28:45.000Z"
+    },
+    {
+      "id": "dingminhua/dsh-connect-workbuddy",
+      "name": "dsh-connect-workbuddy",
+      "displayName": "dsh-connect-workbuddy",
+      "summary": "Connect locally signed-in WorkBuddy models to DeepSeek Harness with a read-only credits overview and model management.",
+      "repository": {
+        "url": "https://github.com/dingminhua/dsh-connect-workbuddy"
+      },
+      "license": "MIT",
+      "keywords": [
+        "dsh-plugin",
+        "deepseek-harness",
+        "workbuddy",
+        "codebuddy",
+        "model-provider",
+        "credits"
+      ],
+      "updatedAt": "2026-12-27T16:15:34.000Z"
     },
     {
       "id": "DDDMUC/dsh-free-search",
@@ -787,7 +787,7 @@
         "tencent",
         "wsa"
       ],
-      "updatedAt": "2026-12-27T17:51:39.000Z"
+      "updatedAt": "2026-12-27T20:04:03.000Z"
     },
     {
       "id": "sixtysevenlf/dsh-blender-plugin",
@@ -808,7 +808,7 @@
         "skill",
         "modeling"
       ],
-      "updatedAt": "2026-12-27T15:44:16.000Z"
+      "updatedAt": "2026-12-27T19:52:05.000Z"
     },
     {
       "id": "oneclickvirt/ecs",
@@ -967,7 +967,7 @@
         "url": "https://github.com/openartifactsai/open-artifacts"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T10:36:35.000Z"
+      "updatedAt": "2026-12-27T23:00:41.000Z"
     },
     {
       "id": "flizzywine/dsh-tavern",
@@ -978,7 +978,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-27T18:05:08.000Z"
+      "updatedAt": "2026-12-27T22:16:12.000Z"
     },
     {
       "id": "vshulcz/deja-vu",
@@ -1015,7 +1015,7 @@
         "history",
         "search"
       ],
-      "updatedAt": "2026-12-27T18:24:10.000Z"
+      "updatedAt": "2026-12-27T19:51:18.000Z"
     },
     {
       "id": "woniuniuniu/dsh-media-desk",
@@ -1228,6 +1228,27 @@
       "updatedAt": "2026-12-27T13:47:49.000Z"
     },
     {
+      "id": "modelgo/dsh-modelgo-provider",
+      "name": "@model-go/dsh-modelgo-provider",
+      "displayName": "dsh-modelgo-provider",
+      "summary": "ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key.",
+      "repository": {
+        "url": "https://github.com/modelgo/dsh-modelgo-provider"
+      },
+      "license": "MIT",
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "modelgo",
+        "llm-provider",
+        "openai-compatible",
+        "anthropic-compatible",
+        "gemini-api"
+      ],
+      "updatedAt": "2026-12-26T14:09:04.000Z"
+    },
+    {
       "id": "ZSeven-W/dsh-game-studio",
       "name": "@zseven-w/dsh-game-studio",
       "displayName": "dsh-game-studio",
@@ -1254,27 +1275,6 @@
       "updatedAt": "2026-12-16T16:48:49.000Z"
     },
     {
-      "id": "modelgo/dsh-modelgo-provider",
-      "name": "@model-go/dsh-modelgo-provider",
-      "displayName": "dsh-modelgo-provider",
-      "summary": "ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key.",
-      "repository": {
-        "url": "https://github.com/modelgo/dsh-modelgo-provider"
-      },
-      "license": "MIT",
-      "keywords": [
-        "dsh",
-        "dsh-plugin",
-        "deepseek-harness",
-        "modelgo",
-        "llm-provider",
-        "openai-compatible",
-        "anthropic-compatible",
-        "gemini-api"
-      ],
-      "updatedAt": "2026-12-26T14:09:04.000Z"
-    },
-    {
       "id": "ysr666/dsh-vision-router",
       "name": "dsh-vision-router",
       "displayName": "dsh-vision-router",
@@ -1295,7 +1295,7 @@
         "screenshot",
         "plugin"
       ],
-      "updatedAt": "2026-12-27T17:50:26.000Z"
+      "updatedAt": "2026-12-27T23:37:31.000Z"
     },
     {
       "id": "Yu-tao-Li/dsh-computer-use-win",
@@ -1400,7 +1400,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-27T19:03:45.000Z"
+      "updatedAt": "2026-12-27T23:46:52.000Z"
     },
     {
       "id": "kingcharleslzy-ai/DSH-Spicy",
@@ -1587,7 +1587,7 @@
         "android",
         "ios"
       ],
-      "updatedAt": "2026-12-27T17:41:44.000Z"
+      "updatedAt": "2026-12-27T19:44:09.000Z"
     },
     {
       "id": "LiPu-jpg/Openwrite",
