@@ -10,7 +10,7 @@
         "url": "https://github.com/tt-a1i/archify"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T16:48:14.000Z"
+      "updatedAt": "2026-12-28T04:37:57.000Z"
     },
     {
       "id": "Ebony-Vinyl/dsh-our-free-model",
@@ -32,7 +32,7 @@
         "free-model",
         "llm-provider"
       ],
-      "updatedAt": "2026-12-27T08:31:15.000Z"
+      "updatedAt": "2026-12-28T04:38:52.000Z"
     },
     {
       "id": "tw93/Mole",
@@ -43,7 +43,7 @@
         "url": "https://github.com/tw93/Mole"
       },
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-27T12:40:55.000Z"
+      "updatedAt": "2026-12-28T02:05:37.000Z"
     },
     {
       "id": "alchaincyf/nuwa-skill",
@@ -106,7 +106,7 @@
         "locomo",
         "memory-benchmarks"
       ],
-      "updatedAt": "2026-12-27T23:09:39.000Z"
+      "updatedAt": "2026-12-28T00:55:01.000Z"
     },
     {
       "id": "awesome-dsh-plugin/awesome-dsh-plugin",
@@ -154,7 +154,7 @@
         "无限制模式",
         "unrestricted"
       ],
-      "updatedAt": "2026-12-27T23:44:33.000Z"
+      "updatedAt": "2026-12-28T02:31:18.000Z"
     },
     {
       "id": "dsh-market/dsh-market",
@@ -185,7 +185,7 @@
         "url": "https://github.com/EverMind-AI/EverOS"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T08:13:17.000Z"
+      "updatedAt": "2026-12-28T03:04:57.000Z"
     },
     {
       "id": "MemTensor/MemOS",
@@ -196,7 +196,7 @@
         "url": "https://github.com/MemTensor/MemOS"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-26T10:55:06.000Z"
+      "updatedAt": "2026-12-28T02:42:52.000Z"
     },
     {
       "id": "superdesigndev/treg",
@@ -217,7 +217,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-12-27T23:46:05.000Z"
+      "updatedAt": "2026-12-28T04:49:17.000Z"
     },
     {
       "id": "Tencent/BrowserSkill",
@@ -259,18 +259,7 @@
         "url": "https://github.com/Fei-Craft/DS-Bot"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T23:49:25.000Z"
-    },
-    {
-      "id": "zhu1090093659/dsh-web",
-      "name": "dsh-web",
-      "displayName": "dsh-web",
-      "summary": "DeepSeek Harness (DSH) Web 插件聚合生态 · 万物皆插件，通过创意工坊分发｜｜DeepSeek Harness (DSH) Web Plugin Aggregation Ecosystem · Everything is a plugin, distributed via the Creative Workshop",
-      "repository": {
-        "url": "https://github.com/zhu1090093659/dsh-web"
-      },
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T13:58:06.000Z"
+      "updatedAt": "2026-12-28T04:47:05.000Z"
     },
     {
       "id": "DeadInternetStudios/100x-engineer-skill",
@@ -295,6 +284,17 @@
       "updatedAt": "2026-12-27T05:23:20.000Z"
     },
     {
+      "id": "zhu1090093659/dsh-web",
+      "name": "dsh-web",
+      "displayName": "dsh-web",
+      "summary": "DeepSeek Harness (DSH) Web 插件聚合生态 · 万物皆插件，通过创意工坊分发｜｜DeepSeek Harness (DSH) Web Plugin Aggregation Ecosystem · Everything is a plugin, distributed via the Creative Workshop",
+      "repository": {
+        "url": "https://github.com/zhu1090093659/dsh-web"
+      },
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-28T04:35:11.000Z"
+    },
+    {
       "id": "ccch1mneyyy/dsh-TUI",
       "name": "@deepseek-harness-tui/dsh-tui",
       "displayName": "dsh-TUI",
@@ -317,7 +317,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-27T22:11:40.000Z"
+      "updatedAt": "2026-12-28T04:43:21.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -494,7 +494,7 @@
         "end-to-end-encryption",
         "webrtc"
       ],
-      "updatedAt": "2026-12-27T18:09:13.000Z"
+      "updatedAt": "2026-12-28T02:08:06.000Z"
     },
     {
       "id": "liustack/modlens",
@@ -591,17 +591,6 @@
       "updatedAt": "2026-12-27T03:52:40.000Z"
     },
     {
-      "id": "agentscope-ai/ReMe",
-      "name": "agentscope-ai/ReMe",
-      "displayName": "ReMe",
-      "summary": "A shared memory and context layer for AI agents. Store memories as Markdown files, search them with shell commands, and reuse context across sessions.",
-      "repository": {
-        "url": "https://github.com/agentscope-ai/ReMe"
-      },
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T16:42:57.000Z"
-    },
-    {
       "id": "xiaobright/dsh-anchored-standard",
       "name": "dsh-anchored-standard",
       "displayName": "dsh-anchored-standard",
@@ -642,7 +631,7 @@
         "url": "https://github.com/poco-ai/Agentero"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-27T15:57:36.000Z"
+      "updatedAt": "2026-12-28T03:04:08.000Z"
     },
     {
       "id": "shaobeichen/dsh-pocket",
@@ -688,21 +677,10 @@
       "updatedAt": "2026-12-22T08:12:53.000Z"
     },
     {
-      "id": "Small-tailqwq/dsh-deep-whale",
-      "name": "Small-tailqwq/dsh-deep-whale",
-      "displayName": "dsh-deep-whale",
-      "summary": "Whale Girl skin series for DeepSeek Harness. 适用于 DeepSeek Harness 的，鲸鱼娘系列皮肤。",
-      "repository": {
-        "url": "https://github.com/Small-tailqwq/dsh-deep-whale"
-      },
-      "license": "NOASSERTION",
-      "updatedAt": "2026-12-27T07:51:27.000Z"
-    },
-    {
       "id": "uumit-ai/dsh-uumit-remote",
       "name": "dsh-uumit-remote",
       "displayName": "dsh-uumit-remote",
-      "summary": "DeepSeek Harness plugin hosted at uumit-ai/dsh-uumit-remote.",
+      "summary": "在手机上连接你的DeepSeek Harness！",
       "repository": {
         "url": "https://github.com/uumit-ai/dsh-uumit-remote"
       },
@@ -717,6 +695,17 @@
         "frp"
       ],
       "updatedAt": "2026-12-25T09:28:45.000Z"
+    },
+    {
+      "id": "Small-tailqwq/dsh-deep-whale",
+      "name": "Small-tailqwq/dsh-deep-whale",
+      "displayName": "dsh-deep-whale",
+      "summary": "Whale Girl skin series for DeepSeek Harness. 适用于 DeepSeek Harness 的，鲸鱼娘系列皮肤。",
+      "repository": {
+        "url": "https://github.com/Small-tailqwq/dsh-deep-whale"
+      },
+      "license": "NOASSERTION",
+      "updatedAt": "2026-12-27T07:51:27.000Z"
     },
     {
       "id": "dingminhua/dsh-connect-workbuddy",
@@ -808,7 +797,7 @@
         "skill",
         "modeling"
       ],
-      "updatedAt": "2026-12-27T19:52:05.000Z"
+      "updatedAt": "2026-12-28T04:03:38.000Z"
     },
     {
       "id": "oneclickvirt/ecs",
@@ -825,7 +814,7 @@
         "goecs",
         "benchmark"
       ],
-      "updatedAt": "2026-12-27T11:22:17.000Z"
+      "updatedAt": "2026-12-28T02:10:08.000Z"
     },
     {
       "id": "Jesseovo/last30days-skill-cn",
@@ -967,7 +956,7 @@
         "url": "https://github.com/openartifactsai/open-artifacts"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T23:00:41.000Z"
+      "updatedAt": "2026-12-28T04:16:37.000Z"
     },
     {
       "id": "flizzywine/dsh-tavern",
@@ -978,7 +967,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-27T22:16:12.000Z"
+      "updatedAt": "2026-12-28T03:33:56.000Z"
     },
     {
       "id": "vshulcz/deja-vu",
@@ -1112,7 +1101,7 @@
         "pcb",
         "mcp"
       ],
-      "updatedAt": "2026-12-27T16:15:38.000Z"
+      "updatedAt": "2026-12-28T02:21:31.000Z"
     },
     {
       "id": "Ebony-Vinyl/EAC-Pack",
@@ -1185,6 +1174,27 @@
       "updatedAt": "2026-12-18T12:40:53.000Z"
     },
     {
+      "id": "modelgo/dsh-modelgo-provider",
+      "name": "@model-go/dsh-modelgo-provider",
+      "displayName": "dsh-modelgo-provider",
+      "summary": "ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key.",
+      "repository": {
+        "url": "https://github.com/modelgo/dsh-modelgo-provider"
+      },
+      "license": "MIT",
+      "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "modelgo",
+        "llm-provider",
+        "openai-compatible",
+        "anthropic-compatible",
+        "gemini-api"
+      ],
+      "updatedAt": "2026-12-28T04:53:11.000Z"
+    },
+    {
       "id": "omdsh-dev/dsh-mnemon",
       "name": "dsh-mnemon",
       "displayName": "dsh-mnemon",
@@ -1226,27 +1236,6 @@
         "supermemory"
       ],
       "updatedAt": "2026-12-27T13:47:49.000Z"
-    },
-    {
-      "id": "modelgo/dsh-modelgo-provider",
-      "name": "@model-go/dsh-modelgo-provider",
-      "displayName": "dsh-modelgo-provider",
-      "summary": "ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key.",
-      "repository": {
-        "url": "https://github.com/modelgo/dsh-modelgo-provider"
-      },
-      "license": "MIT",
-      "keywords": [
-        "dsh",
-        "dsh-plugin",
-        "deepseek-harness",
-        "modelgo",
-        "llm-provider",
-        "openai-compatible",
-        "anthropic-compatible",
-        "gemini-api"
-      ],
-      "updatedAt": "2026-12-26T14:09:04.000Z"
     },
     {
       "id": "ZSeven-W/dsh-game-studio",
@@ -1295,7 +1284,7 @@
         "screenshot",
         "plugin"
       ],
-      "updatedAt": "2026-12-27T23:37:31.000Z"
+      "updatedAt": "2026-12-28T01:47:34.000Z"
     },
     {
       "id": "Yu-tao-Li/dsh-computer-use-win",
@@ -1316,7 +1305,7 @@
         "uia",
         "desktop-automation"
       ],
-      "updatedAt": "2026-12-27T16:37:04.000Z"
+      "updatedAt": "2026-12-28T04:44:05.000Z"
     },
     {
       "id": "op7418/dsh-guizang-design",
@@ -1389,7 +1378,7 @@
         "motion-graphics",
         "video-remake"
       ],
-      "updatedAt": "2026-12-25T09:10:31.000Z"
+      "updatedAt": "2026-12-28T03:15:33.000Z"
     },
     {
       "id": "agentrq/agentrq",
@@ -1400,7 +1389,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-27T23:46:52.000Z"
+      "updatedAt": "2026-12-28T04:55:53.000Z"
     },
     {
       "id": "kingcharleslzy-ai/DSH-Spicy",
@@ -1477,7 +1466,7 @@
         "plugin",
         "ui"
       ],
-      "updatedAt": "2026-12-27T09:53:51.000Z"
+      "updatedAt": "2026-12-28T02:06:17.000Z"
     },
     {
       "id": "ZXEB/dsh-purge",
@@ -1523,7 +1512,7 @@
         "url": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-27T09:15:25.000Z"
+      "updatedAt": "2026-12-28T03:45:35.000Z"
     },
     {
       "id": "saya-ch/dsh-mobile",
@@ -1587,7 +1576,7 @@
         "android",
         "ios"
       ],
-      "updatedAt": "2026-12-27T19:44:09.000Z"
+      "updatedAt": "2026-12-28T04:07:45.000Z"
     },
     {
       "id": "LiPu-jpg/Openwrite",
@@ -1798,7 +1787,7 @@
       "categories": [
         "skin"
       ],
-      "updatedAt": "2026-12-27T10:17:27.000Z"
+      "updatedAt": "2026-12-28T01:33:24.000Z"
     },
     {
       "id": "Aisland-SJL/dsh-worktable",
@@ -1840,7 +1829,7 @@
         "url": "https://github.com/Clarklevis1995/dsh-mobile"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-27T13:11:18.000Z"
+      "updatedAt": "2026-12-28T02:44:06.000Z"
     },
     {
       "id": "mindscale-noah/MindMemOS",
@@ -1890,7 +1879,30 @@
         "qq",
         "onebot"
       ],
-      "updatedAt": "2026-12-27T18:02:20.000Z"
+      "updatedAt": "2026-12-28T04:47:10.000Z"
+    },
+    {
+      "id": "Jestions-dev/dsh-download-server",
+      "name": "dsh-dl-server",
+      "displayName": "dsh-download-server",
+      "summary": "DLS — DSH Download Server: a global, session-aware, persistent download queue for DeepSeek Harness.",
+      "repository": {
+        "url": "https://github.com/Jestions-dev/dsh-download-server"
+      },
+      "license": "MIT",
+      "keywords": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "download",
+        "downloader",
+        "queue",
+        "segmented",
+        "resume",
+        "aria2",
+        "dls"
+      ],
+      "updatedAt": "2026-12-28T04:52:49.000Z"
     }
   ],
   "page": {
