@@ -10,7 +10,7 @@
         "url": "https://github.com/tt-a1i/archify"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-28T05:21:03.000Z"
+      "updatedAt": "2026-12-29T09:18:08.000Z"
     },
     {
       "id": "Ebony-Vinyl/dsh-our-free-model",
@@ -43,7 +43,7 @@
         "url": "https://github.com/tw93/Mole"
       },
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-28T18:14:04.000Z"
+      "updatedAt": "2026-12-29T07:31:34.000Z"
     },
     {
       "id": "alchaincyf/nuwa-skill",
@@ -75,7 +75,7 @@
         "deepseek-harness",
         "agent-skill"
       ],
-      "updatedAt": "2026-12-27T09:16:38.000Z"
+      "updatedAt": "2026-12-29T09:23:24.000Z"
     },
     {
       "id": "rohitg00/agentmemory",
@@ -106,7 +106,7 @@
         "locomo",
         "memory-benchmarks"
       ],
-      "updatedAt": "2026-12-28T21:59:36.000Z"
+      "updatedAt": "2026-12-29T09:23:11.000Z"
     },
     {
       "id": "awesome-dsh-plugin/awesome-dsh-plugin",
@@ -154,7 +154,7 @@
         "无限制模式",
         "unrestricted"
       ],
-      "updatedAt": "2026-12-28T16:13:27.000Z"
+      "updatedAt": "2026-12-29T02:42:00.000Z"
     },
     {
       "id": "dsh-market/dsh-market",
@@ -174,7 +174,7 @@
         "market",
         "plugin-manager"
       ],
-      "updatedAt": "2026-12-28T16:11:29.000Z"
+      "updatedAt": "2026-12-29T07:55:34.000Z"
     },
     {
       "id": "EverMind-AI/EverOS",
@@ -185,7 +185,7 @@
         "url": "https://github.com/EverMind-AI/EverOS"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-28T08:37:05.000Z"
+      "updatedAt": "2026-12-29T09:19:23.000Z"
     },
     {
       "id": "MemTensor/MemOS",
@@ -196,7 +196,7 @@
         "url": "https://github.com/MemTensor/MemOS"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-28T13:20:17.000Z"
+      "updatedAt": "2026-12-29T09:11:17.000Z"
     },
     {
       "id": "superdesigndev/treg",
@@ -217,7 +217,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-12-29T00:46:44.000Z"
+      "updatedAt": "2026-12-29T08:26:15.000Z"
     },
     {
       "id": "DeadInternetStudios/100x-engineer-skill",
@@ -259,7 +259,7 @@
         "theme",
         "background"
       ],
-      "updatedAt": "2026-12-28T16:09:42.000Z"
+      "updatedAt": "2026-12-29T09:12:31.000Z"
     },
     {
       "id": "Tencent/BrowserSkill",
@@ -270,7 +270,7 @@
         "url": "https://github.com/Tencent/BrowserSkill"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T13:28:31.000Z"
+      "updatedAt": "2026-12-29T07:34:50.000Z"
     },
     {
       "id": "Fei-Craft/DS-Bot",
@@ -281,7 +281,7 @@
         "url": "https://github.com/Fei-Craft/DS-Bot"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-29T00:40:49.000Z"
+      "updatedAt": "2026-12-29T07:25:08.000Z"
     },
     {
       "id": "zhu1090093659/dsh-web",
@@ -292,7 +292,7 @@
         "url": "https://github.com/zhu1090093659/dsh-web"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-28T17:55:43.000Z"
+      "updatedAt": "2026-12-29T09:20:22.000Z"
     },
     {
       "id": "ccch1mneyyy/dsh-TUI",
@@ -317,7 +317,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-29T00:44:15.000Z"
+      "updatedAt": "2026-12-29T09:24:43.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -442,7 +442,7 @@
         "deepseek-harness",
         "repository-tools"
       ],
-      "updatedAt": "2026-12-28T06:59:51.000Z"
+      "updatedAt": "2026-12-29T05:36:29.000Z"
     },
     {
       "id": "bowenliang123/dsh-context",
@@ -462,7 +462,7 @@
         "token",
         "ui"
       ],
-      "updatedAt": "2026-12-28T15:16:10.000Z"
+      "updatedAt": "2026-12-29T07:51:58.000Z"
     },
     {
       "id": "omdsh-dev/DSH-better-sidebar",
@@ -494,7 +494,7 @@
         "end-to-end-encryption",
         "webrtc"
       ],
-      "updatedAt": "2026-12-28T23:50:44.000Z"
+      "updatedAt": "2026-12-29T02:50:55.000Z"
     },
     {
       "id": "liustack/modlens",
@@ -588,7 +588,7 @@
         "matrix",
         "ai-office"
       ],
-      "updatedAt": "2026-12-28T18:11:05.000Z"
+      "updatedAt": "2026-12-29T02:27:55.000Z"
     },
     {
       "id": "uumit-ai/dsh-uumit-remote",
@@ -608,7 +608,7 @@
         "tunnel",
         "frp"
       ],
-      "updatedAt": "2026-12-28T11:11:30.000Z"
+      "updatedAt": "2026-12-29T07:51:47.000Z"
     },
     {
       "id": "xiaobright/dsh-anchored-standard",
@@ -643,17 +643,6 @@
       "updatedAt": "2026-12-22T14:22:01.000Z"
     },
     {
-      "id": "poco-ai/Agentero",
-      "name": "agentero",
-      "displayName": "Agentero",
-      "summary": "Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。",
-      "repository": {
-        "url": "https://github.com/poco-ai/Agentero"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-12-28T17:10:23.000Z"
-    },
-    {
       "id": "Minglink/dsh-jailbreak-workflow",
       "name": "@minglink/dsh-jailbreak-workflow",
       "displayName": "dsh-jailbreak-workflow",
@@ -675,6 +664,17 @@
         "ai-safety"
       ],
       "updatedAt": "2026-12-22T08:12:53.000Z"
+    },
+    {
+      "id": "poco-ai/Agentero",
+      "name": "agentero",
+      "displayName": "Agentero",
+      "summary": "Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。",
+      "repository": {
+        "url": "https://github.com/poco-ai/Agentero"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-12-29T06:05:35.000Z"
     },
     {
       "id": "shaobeichen/dsh-pocket",
@@ -724,7 +724,7 @@
         "model-provider",
         "credits"
       ],
-      "updatedAt": "2026-12-27T16:15:34.000Z"
+      "updatedAt": "2026-12-29T06:44:56.000Z"
     },
     {
       "id": "DDDMUC/dsh-free-search",
@@ -776,7 +776,7 @@
         "tencent",
         "wsa"
       ],
-      "updatedAt": "2026-12-28T10:26:14.000Z"
+      "updatedAt": "2026-12-29T07:58:53.000Z"
     },
     {
       "id": "sixtysevenlf/dsh-blender-plugin",
@@ -797,7 +797,7 @@
         "skill",
         "modeling"
       ],
-      "updatedAt": "2026-12-28T18:06:23.000Z"
+      "updatedAt": "2026-12-29T06:01:38.000Z"
     },
     {
       "id": "oneclickvirt/ecs",
@@ -879,7 +879,7 @@
         "safety",
         "security"
       ],
-      "updatedAt": "2026-12-28T20:12:45.000Z"
+      "updatedAt": "2026-12-29T08:48:17.000Z"
     },
     {
       "id": "zhuyansen/new-term-radar",
@@ -891,6 +891,17 @@
       },
       "license": "MIT",
       "updatedAt": "2026-12-14T07:05:05.000Z"
+    },
+    {
+      "id": "openartifactsai/open-artifacts",
+      "name": "open-artifacts-workspace",
+      "displayName": "open-artifacts",
+      "summary": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "repository": {
+        "url": "https://github.com/openartifactsai/open-artifacts"
+      },
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-29T07:37:41.000Z"
     },
     {
       "id": "shanliuling/dsh-image-gen",
@@ -923,7 +934,7 @@
         "byok",
         "cordis"
       ],
-      "updatedAt": "2026-12-28T16:21:35.000Z"
+      "updatedAt": "2026-12-29T01:01:56.000Z"
     },
     {
       "id": "Ebony-Vinyl/EAC-design-world",
@@ -948,17 +959,6 @@
       "updatedAt": "2026-12-24T09:20:52.000Z"
     },
     {
-      "id": "openartifactsai/open-artifacts",
-      "name": "open-artifacts-workspace",
-      "displayName": "open-artifacts",
-      "summary": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-      "repository": {
-        "url": "https://github.com/openartifactsai/open-artifacts"
-      },
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-28T23:21:20.000Z"
-    },
-    {
       "id": "flizzywine/dsh-tavern",
       "name": "dsh-profile-tavern",
       "displayName": "dsh-tavern",
@@ -967,7 +967,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-29T00:04:56.000Z"
+      "updatedAt": "2026-12-29T07:32:21.000Z"
     },
     {
       "id": "vshulcz/deja-vu",
@@ -1004,7 +1004,7 @@
         "history",
         "search"
       ],
-      "updatedAt": "2026-12-28T23:32:55.000Z"
+      "updatedAt": "2026-12-29T08:48:49.000Z"
     },
     {
       "id": "woniuniuniu/dsh-media-desk",
@@ -1101,7 +1101,7 @@
         "pcb",
         "mcp"
       ],
-      "updatedAt": "2026-12-28T11:50:57.000Z"
+      "updatedAt": "2026-12-29T07:25:21.000Z"
     },
     {
       "id": "Ebony-Vinyl/EAC-Pack",
@@ -1152,17 +1152,6 @@
       "updatedAt": "2026-12-25T03:34:31.000Z"
     },
     {
-      "id": "0xsline/awesome-deepseek-harness",
-      "name": "0xsline/awesome-deepseek-harness",
-      "displayName": "awesome-deepseek-harness",
-      "summary": "DeepSeek Harness (DSH) ecosystem: curated plugins, tools, and infrastructure from dsh-external/hub and the public dsh-plugin topic.",
-      "repository": {
-        "url": "https://github.com/0xsline/awesome-deepseek-harness"
-      },
-      "license": "CC0-1.0",
-      "updatedAt": "2026-12-21T06:22:39.000Z"
-    },
-    {
       "id": "modelgo/dsh-modelgo-provider",
       "name": "@model-go/dsh-modelgo-provider",
       "displayName": "dsh-modelgo-provider",
@@ -1181,7 +1170,18 @@
         "anthropic-compatible",
         "gemini-api"
       ],
-      "updatedAt": "2026-12-28T17:38:20.000Z"
+      "updatedAt": "2026-12-29T07:44:08.000Z"
+    },
+    {
+      "id": "0xsline/awesome-deepseek-harness",
+      "name": "0xsline/awesome-deepseek-harness",
+      "displayName": "awesome-deepseek-harness",
+      "summary": "DeepSeek Harness (DSH) ecosystem: curated plugins, tools, and infrastructure from dsh-external/hub and the public dsh-plugin topic.",
+      "repository": {
+        "url": "https://github.com/0xsline/awesome-deepseek-harness"
+      },
+      "license": "CC0-1.0",
+      "updatedAt": "2026-12-21T06:22:39.000Z"
     },
     {
       "id": "liangmianya/dsh-synapse",
@@ -1235,7 +1235,7 @@
         "byterover",
         "supermemory"
       ],
-      "updatedAt": "2026-12-28T18:41:02.000Z"
+      "updatedAt": "2026-12-29T03:46:41.000Z"
     },
     {
       "id": "ZSeven-W/dsh-game-studio",
@@ -1305,7 +1305,7 @@
         "uia",
         "desktop-automation"
       ],
-      "updatedAt": "2026-12-28T18:23:59.000Z"
+      "updatedAt": "2026-12-29T04:59:38.000Z"
     },
     {
       "id": "op7418/dsh-guizang-design",
@@ -1378,7 +1378,7 @@
         "motion-graphics",
         "video-remake"
       ],
-      "updatedAt": "2026-12-28T11:01:15.000Z"
+      "updatedAt": "2026-12-29T06:21:33.000Z"
     },
     {
       "id": "agentrq/agentrq",
@@ -1389,7 +1389,27 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-29T00:43:30.000Z"
+      "updatedAt": "2026-12-29T09:21:38.000Z"
+    },
+    {
+      "id": "superdesigndev/superdesign-skill",
+      "name": "superdesign-dsh",
+      "displayName": "superdesign-skill",
+      "summary": "The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install: npx skills add superdesigndev/superdesign-skill. Powered by superdesign.dev",
+      "repository": {
+        "url": "https://github.com/superdesigndev/superdesign-skill"
+      },
+      "license": "MIT",
+      "keywords": [
+        "dsh-plugin",
+        "deepseek-harness",
+        "design",
+        "ui-design",
+        "presentations",
+        "slide-decks",
+        "infinite-canvas"
+      ],
+      "updatedAt": "2026-08-21T05:23:23.000Z"
     },
     {
       "id": "kingcharleslzy-ai/DSH-Spicy",
@@ -1431,26 +1451,6 @@
       "updatedAt": "2026-11-13T18:57:12.000Z"
     },
     {
-      "id": "superdesigndev/superdesign-skill",
-      "name": "superdesign-dsh",
-      "displayName": "superdesign-skill",
-      "summary": "The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install: npx skills add superdesigndev/superdesign-skill. Powered by superdesign.dev",
-      "repository": {
-        "url": "https://github.com/superdesigndev/superdesign-skill"
-      },
-      "license": "MIT",
-      "keywords": [
-        "dsh-plugin",
-        "deepseek-harness",
-        "design",
-        "ui-design",
-        "presentations",
-        "slide-decks",
-        "infinite-canvas"
-      ],
-      "updatedAt": "2026-08-21T05:23:23.000Z"
-    },
-    {
       "id": "ZXEB/dsh-purge",
       "name": "dsh-purge",
       "displayName": "dsh-purge",
@@ -1490,7 +1490,7 @@
         "plugin",
         "ui"
       ],
-      "updatedAt": "2026-12-28T02:06:17.000Z"
+      "updatedAt": "2026-12-29T09:23:21.000Z"
     },
     {
       "id": "beiyege-01/dsh-voice-ai-girlfriend",
@@ -1512,7 +1512,7 @@
         "url": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-28T12:29:06.000Z"
+      "updatedAt": "2026-12-29T08:04:15.000Z"
     },
     {
       "id": "saya-ch/dsh-mobile",
@@ -1549,7 +1549,7 @@
         "https",
         "windows"
       ],
-      "updatedAt": "2026-12-28T15:13:35.000Z"
+      "updatedAt": "2026-12-29T09:09:44.000Z"
     },
     {
       "id": "WNLUO/dsh-mobile-plugin",
@@ -1576,7 +1576,7 @@
         "android",
         "ios"
       ],
-      "updatedAt": "2026-12-28T15:58:49.000Z"
+      "updatedAt": "2026-12-29T07:43:36.000Z"
     },
     {
       "id": "LiPu-jpg/Openwrite",
@@ -1613,16 +1613,6 @@
       "updatedAt": "2026-12-28T18:23:04.000Z"
     },
     {
-      "id": "Electricitysheep/dsh-handbook",
-      "name": "Electricitysheep/dsh-handbook",
-      "displayName": "dsh-handbook",
-      "summary": "DeepSeek Harness (dsh) 从 0 到 1 深度手册：安装/插件开发/性能调优/实测案例/同模型多 Agent 实测对比（中文 + 英文 PDF）",
-      "repository": {
-        "url": "https://github.com/Electricitysheep/dsh-handbook"
-      },
-      "updatedAt": "2026-12-24T03:03:20.000Z"
-    },
-    {
       "id": "meka-im/google-trends-for-agent",
       "name": "google-trends-for-agent",
       "displayName": "google-trends-for-agent",
@@ -1645,6 +1635,16 @@
         "dsh-plugin"
       ],
       "updatedAt": "2026-12-27T03:47:41.000Z"
+    },
+    {
+      "id": "Electricitysheep/dsh-handbook",
+      "name": "Electricitysheep/dsh-handbook",
+      "displayName": "dsh-handbook",
+      "summary": "DeepSeek Harness (dsh) 从 0 到 1 深度手册：安装/插件开发/性能调优/实测案例/同模型多 Agent 实测对比（中文 + 英文 PDF）",
+      "repository": {
+        "url": "https://github.com/Electricitysheep/dsh-handbook"
+      },
+      "updatedAt": "2026-12-24T03:03:20.000Z"
     },
     {
       "id": "c3cvld7aag/fujiang-dsh",
@@ -1787,7 +1787,7 @@
       "categories": [
         "skin"
       ],
-      "updatedAt": "2026-12-28T09:38:56.000Z"
+      "updatedAt": "2026-12-29T01:59:29.000Z"
     },
     {
       "id": "Aisland-SJL/dsh-worktable",
@@ -1798,7 +1798,7 @@
         "url": "https://github.com/Aisland-SJL/dsh-worktable"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-18T18:10:34.000Z"
+      "updatedAt": "2026-12-29T09:17:04.000Z"
     },
     {
       "id": "6shenhonghong9/dsh-startup-screen",
@@ -1865,23 +1865,6 @@
       "updatedAt": "2026-12-26T10:44:00.000Z"
     },
     {
-      "id": "aureth-labs/dsh-aurabot",
-      "name": "dsh-aurabot-qq",
-      "displayName": "dsh-aurabot",
-      "summary": "运行在 DeepSeek Harness 上的机器人框架：可以为机器人设定性格和声音，在 QQ、B站等平台和大家聊天。",
-      "repository": {
-        "url": "https://github.com/aureth-labs/dsh-aurabot"
-      },
-      "license": "MIT",
-      "keywords": [
-        "deepseek-harness",
-        "dsh-plugin",
-        "qq",
-        "onebot"
-      ],
-      "updatedAt": "2026-12-28T06:10:56.000Z"
-    },
-    {
       "id": "Jestions-dev/dsh-download-server",
       "name": "dsh-dl-server",
       "displayName": "dsh-download-server",
@@ -1903,6 +1886,23 @@
         "dls"
       ],
       "updatedAt": "2026-12-28T04:52:49.000Z"
+    },
+    {
+      "id": "aureth-labs/dsh-aurabot",
+      "name": "dsh-aurabot-qq",
+      "displayName": "dsh-aurabot",
+      "summary": "运行在 DeepSeek Harness 上的机器人框架：可以为机器人设定性格和声音，在 QQ、B站等平台和大家聊天。",
+      "repository": {
+        "url": "https://github.com/aureth-labs/dsh-aurabot"
+      },
+      "license": "MIT",
+      "keywords": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "qq",
+        "onebot"
+      ],
+      "updatedAt": "2026-12-28T06:10:56.000Z"
     }
   ],
   "page": {
