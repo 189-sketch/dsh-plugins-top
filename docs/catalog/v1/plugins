@@ -32,7 +32,7 @@
         "free-model",
         "llm-provider"
       ],
-      "updatedAt": "2026-12-31T19:31:17.000Z"
+      "updatedAt": "2026-12-31T19:59:30.000Z"
     },
     {
       "id": "tw93/Mole",
@@ -43,7 +43,7 @@
         "url": "https://github.com/tw93/Mole"
       },
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-31T16:02:14.000Z"
+      "updatedAt": "2026-12-31T21:02:56.000Z"
     },
     {
       "id": "alchaincyf/nuwa-skill",
@@ -94,7 +94,7 @@
         "deepseek-harness",
         "deepseek"
       ],
-      "updatedAt": "2026-12-31T19:50:41.000Z"
+      "updatedAt": "2026-12-31T22:53:48.000Z"
     },
     {
       "id": "kingcharleslzy-ai/dsh-purge",
@@ -143,7 +143,7 @@
         "market",
         "plugin-manager"
       ],
-      "updatedAt": "2026-12-31T19:44:17.000Z"
+      "updatedAt": "2026-12-31T20:02:13.000Z"
     },
     {
       "id": "EverMind-AI/EverOS",
@@ -208,7 +208,7 @@
         "enrichment",
         "scraping"
       ],
-      "updatedAt": "2026-12-31T18:27:23.000Z"
+      "updatedAt": "2027-01-01T00:43:52.000Z"
     },
     {
       "id": "elysia395/dsh-wallpaper-engine",
@@ -286,7 +286,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2026-12-31T17:16:13.000Z"
+      "updatedAt": "2026-12-31T23:59:21.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -643,7 +643,7 @@
         "url": "https://github.com/poco-ai/Agentero"
       },
       "license": "MIT",
-      "updatedAt": "2026-12-31T18:07:18.000Z"
+      "updatedAt": "2026-12-31T23:01:15.000Z"
     },
     {
       "id": "shaobeichen/dsh-pocket",
@@ -841,7 +841,7 @@
         "url": "https://github.com/openartifactsai/open-artifacts"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-31T18:52:38.000Z"
+      "updatedAt": "2026-12-31T21:19:05.000Z"
     },
     {
       "id": "kenryu42/cc-safety-net",
@@ -870,7 +870,7 @@
         "safety",
         "security"
       ],
-      "updatedAt": "2026-12-31T13:11:01.000Z"
+      "updatedAt": "2027-01-01T01:04:04.000Z"
     },
     {
       "id": "zhuyansen/new-term-radar",
@@ -984,7 +984,7 @@
         "history",
         "search"
       ],
-      "updatedAt": "2026-12-31T19:50:32.000Z"
+      "updatedAt": "2027-01-01T01:26:52.000Z"
     },
     {
       "id": "woniuniuniu/dsh-media-desk",
@@ -1262,7 +1262,7 @@
         "uia",
         "desktop-automation"
       ],
-      "updatedAt": "2026-12-31T16:45:37.000Z"
+      "updatedAt": "2026-12-31T22:45:16.000Z"
     },
     {
       "id": "ysr666/dsh-vision-router",
@@ -1413,7 +1413,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-31T18:51:46.000Z"
+      "updatedAt": "2027-01-01T01:05:44.000Z"
     },
     {
       "id": "kingcharleslzy-ai/DSH-Spicy",
@@ -1545,7 +1545,7 @@
         "https",
         "windows"
       ],
-      "updatedAt": "2026-12-30T12:02:48.000Z"
+      "updatedAt": "2027-01-01T00:13:57.000Z"
     },
     {
       "id": "TencentCloudBase/CloudBase-AI-Toolkit",
@@ -1785,7 +1785,7 @@
       "categories": [
         "skin"
       ],
-      "updatedAt": "2026-12-31T13:38:47.000Z"
+      "updatedAt": "2027-01-01T01:33:11.000Z"
     },
     {
       "id": "toby-bridges/api-relay-audit",
@@ -1797,17 +1797,6 @@
       },
       "license": "AGPL-3.0",
       "updatedAt": "2026-12-27T17:30:55.000Z"
-    },
-    {
-      "id": "Aisland-SJL/dsh-worktable",
-      "name": "Aisland-SJL/dsh-worktable",
-      "displayName": "dsh-worktable",
-      "summary": "🖥️ Agent-project workbench for DeepSeek Harness — sidebar app drawer + dockable split workspace + a live control room watching every project.",
-      "repository": {
-        "url": "https://github.com/Aisland-SJL/dsh-worktable"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-12-30T08:10:24.000Z"
     },
     {
       "id": "Jestions-dev/dsh-download-server",
@@ -1831,6 +1820,17 @@
         "dls"
       ],
       "updatedAt": "2026-12-30T08:18:24.000Z"
+    },
+    {
+      "id": "Aisland-SJL/dsh-worktable",
+      "name": "Aisland-SJL/dsh-worktable",
+      "displayName": "dsh-worktable",
+      "summary": "🖥️ Agent-project workbench for DeepSeek Harness — sidebar app drawer + dockable split workspace + a live control room watching every project.",
+      "repository": {
+        "url": "https://github.com/Aisland-SJL/dsh-worktable"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-12-30T08:10:24.000Z"
     },
     {
       "id": "6shenhonghong9/dsh-startup-screen",
