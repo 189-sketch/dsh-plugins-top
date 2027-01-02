@@ -21,7 +21,7 @@
         "free-model",
         "llm-provider"
       ],
-      "updatedAt": "2027-01-01T10:36:36.000Z"
+      "updatedAt": "2027-01-02T04:35:55.000Z"
     },
     {
       "id": "tw93/Mole",
@@ -32,7 +32,7 @@
         "url": "https://github.com/tw93/Mole"
       },
       "license": "GPL-3.0",
-      "updatedAt": "2027-01-01T21:03:14.000Z"
+      "updatedAt": "2027-01-02T04:32:27.000Z"
     },
     {
       "id": "alchaincyf/nuwa-skill",
@@ -83,7 +83,7 @@
         "deepseek-harness",
         "deepseek"
       ],
-      "updatedAt": "2027-01-01T22:50:36.000Z"
+      "updatedAt": "2027-01-01T23:52:25.000Z"
     },
     {
       "id": "kingcharleslzy-ai/dsh-purge",
@@ -112,7 +112,7 @@
         "无限制模式",
         "unrestricted"
       ],
-      "updatedAt": "2027-01-01T19:06:11.000Z"
+      "updatedAt": "2027-01-02T04:21:31.000Z"
     },
     {
       "id": "dsh-market/dsh-market",
@@ -239,7 +239,7 @@
         "url": "https://github.com/Fei-Craft/DS-Bot"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2027-01-01T14:53:09.000Z"
+      "updatedAt": "2027-01-02T04:51:53.000Z"
     },
     {
       "id": "zhu1090093659/dsh-web",
@@ -250,7 +250,7 @@
         "url": "https://github.com/zhu1090093659/dsh-web"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2027-01-01T15:54:09.000Z"
+      "updatedAt": "2027-01-02T03:15:07.000Z"
     },
     {
       "id": "ccch1mneyyy/dsh-TUI",
@@ -275,7 +275,7 @@
         "agent",
         "coding-agent"
       ],
-      "updatedAt": "2027-01-01T19:16:43.000Z"
+      "updatedAt": "2027-01-02T04:48:45.000Z"
     },
     {
       "id": "plastic-labs/honcho",
@@ -400,7 +400,7 @@
         "deepseek-harness",
         "repository-tools"
       ],
-      "updatedAt": "2027-01-01T16:48:31.000Z"
+      "updatedAt": "2027-01-02T04:34:29.000Z"
     },
     {
       "id": "bowenliang123/dsh-context",
@@ -632,7 +632,7 @@
         "url": "https://github.com/poco-ai/Agentero"
       },
       "license": "MIT",
-      "updatedAt": "2027-01-01T15:36:25.000Z"
+      "updatedAt": "2027-01-02T05:05:15.000Z"
     },
     {
       "id": "shaobeichen/dsh-pocket",
@@ -704,7 +704,7 @@
         "tencent",
         "wsa"
       ],
-      "updatedAt": "2027-01-01T15:11:42.000Z"
+      "updatedAt": "2027-01-02T04:48:21.000Z"
     },
     {
       "id": "Small-tailqwq/dsh-deep-whale",
@@ -755,7 +755,7 @@
         "skill",
         "modeling"
       ],
-      "updatedAt": "2026-12-30T20:33:52.000Z"
+      "updatedAt": "2027-01-02T04:40:50.000Z"
     },
     {
       "id": "everyinfra/everyinfra-agent-plugins",
@@ -766,7 +766,7 @@
         "url": "https://github.com/everyinfra/everyinfra-agent-plugins"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2027-01-01T17:41:28.000Z"
+      "updatedAt": "2027-01-02T03:41:22.000Z"
     },
     {
       "id": "oneclickvirt/ecs",
@@ -830,7 +830,7 @@
         "url": "https://github.com/openartifactsai/open-artifacts"
       },
       "license": "Apache-2.0",
-      "updatedAt": "2027-01-01T23:24:20.000Z"
+      "updatedAt": "2027-01-02T04:36:34.000Z"
     },
     {
       "id": "kenryu42/cc-safety-net",
@@ -937,7 +937,7 @@
         "url": "https://github.com/flizzywine/dsh-tavern"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2027-01-01T17:06:42.000Z"
+      "updatedAt": "2027-01-02T05:05:47.000Z"
     },
     {
       "id": "vshulcz/deja-vu",
@@ -1140,7 +1140,7 @@
         "dsh-plugin",
         "deepseek-harness"
       ],
-      "updatedAt": "2027-01-01T15:28:04.000Z"
+      "updatedAt": "2027-01-02T04:19:26.000Z"
     },
     {
       "id": "liangmianya/dsh-synapse",
@@ -1205,7 +1205,7 @@
         "byterover",
         "supermemory"
       ],
-      "updatedAt": "2027-01-01T14:12:53.000Z"
+      "updatedAt": "2027-01-02T02:32:36.000Z"
     },
     {
       "id": "ZSeven-W/dsh-game-studio",
@@ -1232,6 +1232,27 @@
         "github-pages"
       ],
       "updatedAt": "2026-12-30T19:37:05.000Z"
+    },
+    {
+      "id": "SenmuuuuW/dsh-Grind",
+      "name": "dsh-grind",
+      "displayName": "dsh-Grind",
+      "summary": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。",
+      "repository": {
+        "url": "https://github.com/SenmuuuuW/dsh-Grind"
+      },
+      "license": "MIT",
+      "keywords": [
+        "dsh-plugin",
+        "deepseek-harness",
+        "dsh",
+        "ai-tutor",
+        "ai-education",
+        "learning",
+        "typescript",
+        "diagnostic"
+      ],
+      "updatedAt": "2027-01-02T04:04:03.000Z"
     },
     {
       "id": "Yu-tao-Li/dsh-computer-use-win",
@@ -1298,6 +1319,26 @@
       "updatedAt": "2026-11-30T05:29:50.000Z"
     },
     {
+      "id": "superdesigndev/superdesign-skill",
+      "name": "superdesign-dsh",
+      "displayName": "superdesign-skill",
+      "summary": "The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install: npx skills add superdesigndev/superdesign-skill. Powered by superdesign.dev",
+      "repository": {
+        "url": "https://github.com/superdesigndev/superdesign-skill"
+      },
+      "license": "MIT",
+      "keywords": [
+        "dsh-plugin",
+        "deepseek-harness",
+        "design",
+        "ui-design",
+        "presentations",
+        "slide-decks",
+        "infinite-canvas"
+      ],
+      "updatedAt": "2026-08-21T05:23:23.000Z"
+    },
+    {
       "id": "fourzkw/dsh-drawai",
       "name": "dsh-drawai",
       "displayName": "dsh-drawai",
@@ -1326,47 +1367,6 @@
         "ai-video"
       ],
       "updatedAt": "2026-12-29T17:35:58.000Z"
-    },
-    {
-      "id": "superdesigndev/superdesign-skill",
-      "name": "superdesign-dsh",
-      "displayName": "superdesign-skill",
-      "summary": "The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install: npx skills add superdesigndev/superdesign-skill. Powered by superdesign.dev",
-      "repository": {
-        "url": "https://github.com/superdesigndev/superdesign-skill"
-      },
-      "license": "MIT",
-      "keywords": [
-        "dsh-plugin",
-        "deepseek-harness",
-        "design",
-        "ui-design",
-        "presentations",
-        "slide-decks",
-        "infinite-canvas"
-      ],
-      "updatedAt": "2026-08-21T05:23:23.000Z"
-    },
-    {
-      "id": "SenmuuuuW/dsh-Grind",
-      "name": "dsh-grind",
-      "displayName": "dsh-Grind",
-      "summary": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。",
-      "repository": {
-        "url": "https://github.com/SenmuuuuW/dsh-Grind"
-      },
-      "license": "MIT",
-      "keywords": [
-        "dsh-plugin",
-        "deepseek-harness",
-        "dsh",
-        "ai-tutor",
-        "ai-education",
-        "learning",
-        "typescript",
-        "diagnostic"
-      ],
-      "updatedAt": "2027-01-01T16:02:47.000Z"
     },
     {
       "id": "ZXEB/dsh-purge",
@@ -1424,7 +1424,7 @@
         "url": "https://github.com/agentrq/agentrq"
       },
       "license": "AGPL-3.0",
-      "updatedAt": "2027-01-01T23:30:32.000Z"
+      "updatedAt": "2027-01-02T04:19:06.000Z"
     },
     {
       "id": "kingcharleslzy-ai/DSH-Spicy",
@@ -1715,17 +1715,6 @@
       "updatedAt": "2026-12-19T20:20:16.000Z"
     },
     {
-      "id": "zenstory-ai/oh-story-dsh",
-      "name": "oh-story-dsh",
-      "displayName": "oh-story-dsh",
-      "summary": "DeepSeek Harness 故事创作插件：集成网文写作、短剧漫剧、小说改游戏与视频解说四个可视化工作台 ｜ DeepSeek Harness plugin for novels, short dramas, games & video recaps",
-      "repository": {
-        "url": "https://github.com/zenstory-ai/oh-story-dsh"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-12-31T19:30:29.000Z"
-    },
-    {
       "id": "Jestions-dev/dsh-download-server",
       "name": "dsh-dl-server",
       "displayName": "dsh-download-server",
@@ -1747,6 +1736,17 @@
         "dls"
       ],
       "updatedAt": "2026-12-30T08:18:24.000Z"
+    },
+    {
+      "id": "zenstory-ai/oh-story-dsh",
+      "name": "oh-story-dsh",
+      "displayName": "oh-story-dsh",
+      "summary": "DeepSeek Harness 故事创作插件：集成网文写作、短剧漫剧、小说改游戏与视频解说四个可视化工作台 ｜ DeepSeek Harness plugin for novels, short dramas, games & video recaps",
+      "repository": {
+        "url": "https://github.com/zenstory-ai/oh-story-dsh"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-12-31T19:30:29.000Z"
     },
     {
       "id": "SeaOf0/dsh-redteam-model",
@@ -1864,17 +1864,6 @@
       "updatedAt": "2026-11-18T09:17:18.000Z"
     },
     {
-      "id": "Clarklevis1995/dsh-mobile",
-      "name": "Clarklevis1995/dsh-mobile",
-      "displayName": "dsh-mobile",
-      "summary": "DeepSeek Harness Mobile 是一个面向 DeepSeek Harness 的原生移动端客户端。它通过 dsh-plugin-mobile-gateway 与 Harness 建立 WebSocket 连接，将工作区、会话、实时回复和 Agent 执行轨迹带到 iPhone，同时延续 DeepSeek WebUI 克制、清晰的视觉语言",
-      "repository": {
-        "url": "https://github.com/Clarklevis1995/dsh-mobile"
-      },
-      "license": "MIT",
-      "updatedAt": "2026-12-31T13:49:17.000Z"
-    },
-    {
       "id": "SAOS-3624/dsh-see-now",
       "name": "dsh-see-now",
       "displayName": "dsh-see-now",
@@ -1896,6 +1885,17 @@
         "multimodal"
       ],
       "updatedAt": "2026-12-29T13:11:21.000Z"
+    },
+    {
+      "id": "Clarklevis1995/dsh-mobile",
+      "name": "Clarklevis1995/dsh-mobile",
+      "displayName": "dsh-mobile",
+      "summary": "DeepSeek Harness Mobile 是一个面向 DeepSeek Harness 的原生移动端客户端。它通过 dsh-plugin-mobile-gateway 与 Harness 建立 WebSocket 连接，将工作区、会话、实时回复和 Agent 执行轨迹带到 iPhone，同时延续 DeepSeek WebUI 克制、清晰的视觉语言",
+      "repository": {
+        "url": "https://github.com/Clarklevis1995/dsh-mobile"
+      },
+      "license": "MIT",
+      "updatedAt": "2026-12-31T13:49:17.000Z"
     },
     {
       "id": "mindscale-noah/MindMemOS",
